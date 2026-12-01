@@ -8,3 +8,6 @@ __pycache__/
 # Local editor/OS files
 .vscode/
 .DS_Store
+
+# TutorABC lesson data
+/TutorABC/dsh-tutorabc-lesson/web/data/
