@@ -1,0 +1,273 @@
+[
+ {
+  "id": "C17-3-1",
+  "book": 17,
+  "test": 3,
+  "task": 1,
+  "source_file": "cam17-3-1.typ",
+  "text": "The bar chart compares the weekly relative expenditures of families in one country in the years 1968 and 2018.\n\nAcross the 8 categories of goods and services, food was by far the dominant cost for a family in 1968, but which had greatly declined in importance by 2018. In contrast, leisure had seen the fastest growth in relative spending between 1968 and 2018.\n\nFood used to be the indisputable number one cost for a family, accounting for 35% of its weekly income in 1968. This figure had almost halved by 2018. The same was true for clothing (including footwear) and personal goods: both had dropped to 5% and 4% respectively by 2018, half of their original percentages in 1968. Fuel and power also decreased in importance over the years, though not as dramatically, from 6% to 4%.\n\nAmong the categories that had seen a significant rise between the two years as a proportion of weekly spending, leisure had made the largest growth from 9% to 22%. A close second was housing, jumping from 10% to 19%. Transport also grew considerably from 8% to 14%, while household goods remained the same at 8% of weekly spending for both years.",
+  "meta": {},
+  "bands": null
+ },
+ {
+  "id": "C17-3-2",
+  "book": 17,
+  "test": 3,
+  "task": 2,
+  "source_file": "cam17-3-2.typ",
+  "text": "It is true that people hold different views on whether professionals should be restricted to work in their home country where they were educated. Personally, I believe that these professionals should, all things considered, be allowed to work abroad if they choose to.\n\nSome people argue, with good reason, that experts such as doctors, scientists, and engineers should not be allowed to work in another country. This is primarily because the education and training of these experts usually incur a huge cost to the home country, mainly in the form of education subsidies or special training programs -- in other words taxpayer money shouldered by the whole nation. Therefore it is only fair that the beneficiaries of these government-sponsored programs should contribute back to the homeland and not elsewhere. Contrarily, some of the poorest provinces in China remain relatively poor due in large part to brain drain. Moreover, the incoming workers are often met with hostility in the receiving country, seen as there to take jobs away from local professionals.\n\nHowever, the free flow of labour is an imperative of market economies, so it cannot be stopped if we still wish to enjoy the efficiencies of free markets and globalization. The talents will flourish career-wise in a country that is more conducive to their work. A case in point is the famous Albert Einstein, a German physicist by training but who had made most of his scientific contributions in the US -- contributions to the whole of mankind, including Germany. Another, more recent example is that (I've heard it in the news) some European doctors have moved to China because there are so few patients in Europe with the illness they specialize in; and they can treat in Chinese hospitals in a month what must be years worth of patients in Europe: a much greater contribution to mankind as a whole. Indeed, if we go back to the brain drain example in China, we can see that even the poorer provinces have been growing substantially in absolute terms, thanks to a more optimal use of talents nationwide.\n\nIn conclusion, I contend that the overall benefits to humanity is greatest when highly skilled people are allowed to choose the country in which to work.",
+  "meta": {},
+  "bands": null
+ },
+ {
+  "id": "C17-4-1",
+  "book": 17,
+  "test": 4,
+  "task": 1,
+  "source_file": "cam17-4-1.typ",
+  "text": "The line graph compares the number of shop openings and closures in one country, for a period starting from 2011 until 2018.\n\nOverall, both the openings and closures displayed a roughly downward trend over the whole period shown. Also, for most years (6 out of 8), there were more shops closed than new shops opened.\n\nIn 2011, 8500 shops started business, a figure never surpassed later in the period. The number dropped sharply next year, to about 4000, before it climbed up steadily for the next 2 years, arriving at a local peak of a little over 6000 in 2014. After that, the number of new shops was generally downhill, decreasing to 4000 in 2015 and stayed there without much change for the next 2 years, then down again to 3000 in 2018, the end of the period.\n\nAs for the closures, about 6400 shops closed down in 2011, well below the number of new shops in the same year. The closures stayed in the 6000-7000 range for the next 3 years with some variation. The most dramatic change happened in 2015, when as few as 600 stores went out of business, a mere fraction of the new openings. This number rebounded quickly in the next year to 5000 and stayed there throughout the rest of the period.",
+  "meta": {},
+  "bands": null
+ },
+ {
+  "id": "C17-4-2",
+  "book": 17,
+  "test": 4,
+  "task": 2,
+  "source_file": "cam17-4-2.typ",
+  "text": "These days, alternative medicine and treatments have become increasingly popular, and people have mixed views about them. Personally, I believe this is a largely positive development while also recognizing the health risks that come with these alternatives.\n\nAlternative medicine and treatments often provide inexpensive and accessible solutions to people with a specific need that's hard to be addressed otherwise. Cupping, for example, effectively enhances the blood circulation and relaxes fascias in a way that mainstream medicine cannot. That's why it's adopted worldwide -- I still remember with amusement the red circles on the back of Michael Phelps when he appeared in the Olympic Games. On another note, alternatives like palliative care shed a different light on how to approach certain health issues: some patients do not necessarily want to \"cure\" the disease given the cost and prognosis; instead they may choose to simply live in peace with it.\n\nOf course, it is crucial to be aware of the health risks involved with any treatment. Alternative medicines are especially susceptible to these risks because they often have a long history going back thousands of years in some cases when medical science was unheard of. Cow's urine is a case in point. In India it's used as a traditional tonic for a wide range of applications, but its efficacy is quite dubious outside that culture. A much more unfortunate example is the untimely death of Steve Jobs: reports say he had been treating his cancer on his own, using some method involving meditation and what not, rejecting standard medical advice. Therefore, beware of snake oil.\n\nIn conclusion, the popularity of alternative medicine as a complementary to mainstream treatments is a boon to people who need them, provided the associated risks be carefully examined.",
+  "meta": {},
+  "bands": null
+ },
+ {
+  "id": "C18-1-1",
+  "book": 18,
+  "test": 1,
+  "task": 1,
+  "source_file": "cam18-1.typ",
+  "text": "This is a line chart of the percentages of urban population of four South East Asian countries (the Philippines, Malaysia, Thailand, and Indonesia) from 1970 to 2040, with predictions for 2030 and 2040. An overall upward trend of urbanization is apparent.\n\nMalaysia's percentage of population living in the cities started at 30% in 1970 (a close second next to the Philippines) and grew fast and steady to 75% in 2020. At this rate, it is predicted that 85% of Malaysians will be living in cities in 2040, by far the highest of the four.\n\nIn contrast to Malysia, the urbanization rate of the Philippines has a somewhat uneven journey. It began at just over 30% and fell just short of 50% in 1990, when it encounterd a downward turn which lasted until 2010, to about 42%. In 2020, the percentage was restored to 45%, and is predicted to rise steadily to about 55% in 2040.\n\nFor Thailand and Indonesia, their growth story is less dramatic. They started at 18% and 14% and grew to 30% and 50% in 2020, respectively, with Indonesia surpassing Thailand in 2000. In 2040, 48% of Thailanders and 62% of Indonesians are predicted to live in cities.",
+  "meta": {
+   "date": "2025-12-20",
+   "words": 200,
+   "timing": 35
+  },
+  "bands": {
+   "ta": 7,
+   "cc": 7,
+   "lr": 6.5,
+   "gra": 7
+  }
+ },
+ {
+  "id": "C18-1-2",
+  "book": 18,
+  "test": 1,
+  "task": 2,
+  "source_file": "cam18-1.typ",
+  "text": "There are those who believe that the most important aim of science should be to improve people's lives. In my opinion, this is a misguided view: science should first and foremost be focused on exploring the unkown, and not directly confined to the betterment of everyday livelihood.\n\nIf you look at history, the spearhead of scientific discoveries has never been aimed at practical matters. Be it the revelation of DNA's mythical double helix structure or the successful proof of Fermat's last theorem, the problems that drive the scientifc mind are \"what is there\" and \"what is possible\", as opposed to an urge to produce some specific utility. This is manefested by the fact that most of science's achievements do not have immediate applications -- it is often after years have past that a scientific discovery has inspired some tools to be made.\n\nThat is why science and engineering are saperate deciplines taught at universities. Indeed, engineering is what looks after our practical needs and gives us the railway, the washing machine, the internet, and most recently AI. That said, engineers often employ scientific theories or perspectives -- their sharpest tool, some of which developped long ago -- to conquer the technical difficulties.\n\nTo conclude, science is the vanguard of human creativity, a trailblazer forever illuminating the murky terrians of the unkown. If forced to aim at improving people's lives, science would soon loose its lustre and simply disappear behind engineering.",
+  "meta": {
+   "timing": 50,
+   "words": 240,
+   "date": "2025-12-22"
+  },
+  "bands": {
+   "tr": 7,
+   "cc": 7.5,
+   "lr": 6.5,
+   "gra": 7
+  }
+ },
+ {
+  "id": "C19-1-1",
+  "book": 19,
+  "test": 1,
+  "task": 1,
+  "source_file": "cam19-1-1.typ",
+  "text": "The line graph shows the number of people participating in 5 activities at one social centre in Melbourne for a period of 20 years.\n\nIn overview, the film club attracted the highest number of participants throughout the period shown. Moreover, the number of people interested in table tennis saw a sharp increase in the recent decade.\n\nIn 2000, the film club already enjoyed a membership of 65 people, while the figure of the other three activities -- martial arts, amateur dramatics, and table tennis -- stayed well behind at 36, 27, and 16 respectively. As the years progressed, the membership of the film club and martial arts held roughly stable.\n\nOn the other hand, the figure for table tennis began to rise dramatically after 2010, reaching a peak of 53 in 2020. In contrast, the participants of amateur dramatics has been steadily declining since 2005, to only under 10 people in 2020. Musical performances, a new activity that began in 2005 and has been gaining popularity, enjoyed a membership of 9 people in 2020.",
+  "meta": {},
+  "bands": null
+ },
+ {
+  "id": "C19-1-2",
+  "book": 19,
+  "test": 1,
+  "task": 2,
+  "source_file": "cam19-1-2.typ",
+  "text": "While there is no denying that competition is regarded by many as a panacea to boost efficiency in multiple aspects of social life, there are also those who argue that cooperation should be the primary mode of operation when it comes to conducting human affairs. One may easily find truth to both of these views.\n\nThe notion that competition delivers good results is fairly ancient and intuitive. In the work place, for example, a healthy rivalry among employees as well as departments translates to added efforts to \"pull one's weight\", resulting in maximum productivity for the company. In schools, students compete for academic excellence, each bent on beating the other in study hours and high grades; as a result everybody learns much more effectively. In general, competition serves as a catalyst in our daily life, helping to bring forth the best potential out of every individual.\n\nOn the other hand, the intuition of cooperation is equally old and indispensable. Just think of a mammoth hunt back when we were hunter-gatherers, where the survival of our race depended on teamwork and trust. The spirit of cooperation manifests itself everywhere: be it in the basketball court, during a rescue scenario in the aftermath of an earthquake, or more mundanely in a central kitchen where everyone must work in tandem with the team. It's not an exaggeration to say that cooperation is in our DNA.\n\nHowever, both competition and cooperation can be counter productive if carried to the extreme. Excess competition may lead to high pressure and ill-will among individuals, sometimes to a point where cooperation is impossible, ultimately hurting production. By the same token, too much cooperation may give rise to a tolerance of impotence or even nepotism. Therefore, I believe it is important to strike a right balance between the two, so that the value of both would be maximized.",
+  "meta": {},
+  "bands": null
+ },
+ {
+  "id": "C19-2-1",
+  "book": 19,
+  "test": 2,
+  "task": 1,
+  "source_file": "cam19-2-1.typ",
+  "text": "Porth Harbour lies to the east of the main road. The plans juxtapose the harbour's layout in 2000 and today.\n\nIt is apparent from the plans that, with the exception of the addition of one dock, the harbour's outline has not changed much over the years. Some renovations have also taken place on the spit of land in the southern part of the harbour.\n\nIn 2000, Porth Harbour consisted of two docks on the north coast, two rectangular marinas on the west coast (the small one for private yachts and the big one for fishing boats), and two car parks and a shed for showers and toilets just between the main road and the marinas. In the south, a spit of land extends into the sea on which stood a disused castle with a public beach.\n\nToday, a new dock has been added next to the older two. Also, the castle is converted to a hotel with its private beach. Another change is that the use of the two marinas has switched place: the big one is used for fishing boats now.",
+  "meta": {},
+  "bands": null
+ },
+ {
+  "id": "C19-2-2",
+  "book": 19,
+  "test": 2,
+  "task": 2,
+  "source_file": "cam19-2-2.typ",
+  "text": "It has been argued that the working week has too many work days and too few weekend days. I largely agree with this proposal, while also acknowledging that the work-rest balance should reflect economic realities.\n\nTo my mind, it is the trend of history that working days should gradually diminish as the means of production advances. Indeed, work is only a means of subsistence for most people, not life itself, and it is only right that working people should enjoy the fruit of progress in technologies, such as AI, robotics, and automation, most notably by reducing the work days and spending more quality time enjoying themselves -- with families and friends, on a trip, or reading books -- the possibilities are endless. This trend is evidenced, for example, when Saturday was officially recognized as a weekend day in China in the 1990s, and I see no reason why the same trend cannot continue.\n\nOn the other hand, it is also naive to ignore the economic conditions on the ground of each country when making such far-reaching decisions as reducing the work days in a week. One must be fully aware that radically cutting work days may lead to a decrease in production output, under-employment, and other unforeseen social upheavals. Therefore meticulous care must be taken to ensure accurate measurement and analysis before going forward with a new national work-rest balance.\n\nTo conclude, I look forward with optimism to a 3-holiday week provided the decision is made after a thorough study of the macro-economic conditions.",
+  "meta": {},
+  "bands": null
+ },
+ {
+  "id": "C19-4-2",
+  "book": 19,
+  "test": 4,
+  "task": 2,
+  "source_file": "cam19-4-2.typ",
+  "text": "With the prevalence of smartphones nowadays, it's becoming increasingly common for children to spend several hours each day on their phones. Given the powerful technological, social, and psychological underpinnings to this development, I believe the increased screen time is a net positive, all things considered.\n\nA number of factors have contributed to the popularity of smartphones. For starters, their splendid visual-interactive interface is unparalleled by other gadgets, to which children are especially susceptible because of their natural curiosity and lack of self-control. Moreover, many people, young and old, have discovered in the online world offered by these handheld devices a sense of community and inclusiveness often lacking in real life. Indeed, the smartphones have so profoundly transformed how people interact with each other that they have simply become the embodiment of modern life itself.\n\nGiven the above, is it any wonder that some children seem to get glued to their phones? To my mind, a couple of hours' worth of screen time is no big surprise, even necessary, in this day and age just to stay connected and well informed. It can give hope when hope is hard to come by elsewhere. For example, using a smartphone, teenagers confused by their gender identity can often seek refuge in specific online chat rooms or programmes, where like-minded friends show genuine care and encouragement. On the other hand, there can be too much of a good thing. Excessive use is clearly problematic for young children, hurting their eye development and taking away time for physical exercises. Perhaps more importantly, children who stare at their phones all day may lose touch with the real world, ignoring their family and friends. All these negative effects, however, can be mitigated with the right parental guidance.\n\nIn conclusion, the success of the mobile phone is profound and its potential for good is immense. Parents should keep an open mind with their children's access to these smart devices to take full advantage of them, provided appropriate measures be taken to prevent overuse.",
+  "meta": {},
+  "bands": null
+ },
+ {
+  "id": "C20-1-1",
+  "book": 20,
+  "test": 1,
+  "task": 1,
+  "source_file": "cam20-1-1.typ",
+  "text": "The population of New York City has increased greatly. It had around 80 thousand residents in the year 1800. The population more than quadrupled to over 3 million in 1900, then to just above 8 million in 2000.\n\nIf we breakdown the increase into the different districts, a pattern emerges: that of the bulk of the population flowing out of Manhatten to the other districts (Brooklyn, Bronx, Queens, and Staten Island), porportionally speaking. Specifically, in 1800, the population of Manhattan accounted for 76% of all population in New York. That number decreased to 54% in 1900, and then to only 19% at the turn of the century.\n\nIn absolute terms however, the trend is less clear. Manhattan's population went up from 60 thousand in 1800 to 1,850 thousand in 1900, then down again to 1,588 thousand in 2000. In the same period, the population in the other 4 cities had been increasing steadily. It is apparent that the rate at which people had been moving out of Manhattan was increasing from 1900 to 2000, even as the overall population increase had somewhat slowed.",
+  "meta": {
+   "timing": 36,
+   "words": 183,
+   "date": "2025-11-21"
+  },
+  "bands": {
+   "tr": 6.0,
+   "cc": 6.5,
+   "lr": 6.0,
+   "gra": 6.0
+  }
+ },
+ {
+  "id": "C20-1-2",
+  "book": 20,
+  "test": 1,
+  "task": 2,
+  "source_file": "cam20-1-2.typ",
+  "text": "Just because access to clean water is a basic human right doesn't mean that every home's water supply should be provided free of charge.\n\nThis is simply because clean water, like electricity, gas, central heating, and many other utilities, comes at a cost, regardless of it being a basic human right or not: water has to be collected, treated and processed to remove germs and toxic chemicals until it is clean and safe for everyday use, to which end large water treatment plants have to be built and run. Who should bear the cost? The comsumers naturally. So it is only right that households pay a fee for their use of clean water, or gas or electricity etc. for that matter.\n\nNow consider the opposite: when clean water is forced to be free of charge -- by law for example -- then no water treatment plants can run at a profit, and that means nobody will go to the water treatment business, so no clean water will be provided, and everybody will lose. Paid water is better than no water.\n\nA case can be made of government subsidies. In consideration of the paramount importance of clean water, some governments may choose to heavily subsidize the water development and treatment sector, or even nationalize it. Even in this case, water is not free, for consumers still pay, though indirectly, through taxes. For poorer countries, this is not even an option.\n\nIn conclusion, to argue for free clean water based on human rights is igorrant of economic realities and therefore doomed to fail. If such bad policies are carried out, they will certainly lead to disastrous outcomes.",
+  "meta": {
+   "words": 340,
+   "timing": 48,
+   "date": "2025-11-22"
+  },
+  "bands": {
+   "tr": 6.5,
+   "cc": 7,
+   "lr": 6.5,
+   "gra": 6.5
+  }
+ },
+ {
+  "id": "C20-2-1",
+  "book": 20,
+  "test": 2,
+  "task": 1,
+  "source_file": "cam20-2-1.typ",
+  "text": "Beechwood Farm is surrounded by country road to the north-west and a winding river in the south, which crosses the coutry road and flows south-east ward before it bends up north again.\n\nIn the 1950s, the farm was divided by a field track in the middle. Between the track and the river lied, from west to the east, a fruit trees field, a soft fruits field, a vegetables field, and a living area which contained a chikens pen, a farmhouse, and a barn by the side of the track. To the north of the track is a pasture for sheep.\n\nBut today, Beechwood Farm has changed in quite a few places. First, the field track is upgraded to become roads. There is a new farm shop in the fruit trees field just beside the road. The old barn is converted to holiday cottages, and a new, smaller barn is added, connecting to the road. In what used to be the sheep pasture lie a camping field in the west where tents are made under the shade of a nice groove, and a power field in the east where many solar panels are erected. Both new fields come with a parking lot connected to the road.",
+  "meta": {
+   "timing": 50,
+   "words": 205,
+   "date": "2025-12-08"
+  },
+  "bands": null
+ },
+ {
+  "id": "C20-2-2",
+  "book": 20,
+  "test": 2,
+  "task": 2,
+  "source_file": "cam20-2-2.typ",
+  "text": "In many countries, mine included, schools close for about two months in the summer to give us the cherished \"summer holidays\". We also have the \"winter holidays\", too, though for a shorter length of time. These holidays have been taken for granted. But come to think of it, what is their value?\n\nThe first reason that comes to mind is that students need a respite from their arduous study. As the saying goes, \"all work and no play makes Jack a dull boy\", so the summer holidays serve as interludeds between periods of intense study, in which students can go abroad, to the beach, hiking or swimming, for a bit of adventure, or just some fresh air. The brain is in desperate need of a change of scene after months of immersing itself in knowledge.\n\nWhat's more, some countries have the hottest summers on earth (think of the insane temperatures in India) and the heat becomes physically unbearable to stay in school buildings, especially if air conditioning is not available. For the same reason, adults customarily leave office to enjoy vacations in the summer, too, including teachers and school staff. In this case, summer holidays are practically mandatory.\n\nThe schools can use this time for renovations, organize teacher training, and run other repairatory operations that wouldn't be possible during the semesters. That's a third value.\n\nThis is all well and nice, but does the holidy really need to last for as long as two months, and in some cases even longer? It is a valid argument that's often heard, mostly from parents. Indeed, parents do not usually have long summer holidays, and it becomes some sort of an \"inconvenience\", to say the least, when they have to go to work and nobody was around to look after their naughty children who, left to their own devices, are prone to look for all sorts of trouble. So perhaps shorter summer holidays? My guess is that this proposal will meet with tremendous opposition from the students, so good luck with that:)",
+  "meta": {
+   "timing": 45,
+   "words": 340,
+   "date": "2025-12-08"
+  },
+  "bands": {
+   "tr": 7,
+   "cc": 6.5,
+   "lr": 7,
+   "gra": 6,
+   "ai": "深度求索"
+  }
+ },
+ {
+  "id": "C20-3-1",
+  "book": 20,
+  "test": 3,
+  "task": 1,
+  "source_file": "cam20-3-1.typ",
+  "text": "The charts give 3 kind of information about Little Chalfont Library.\n\n1. Membership breakdown by age group. As of 2016, more than half (51%) of the library's members are adults from 18 to 64 years of age. The next largest group is children under 13 which takes up 22% of total membership, followed by teenagers under 18 (15%), then older adults over 64 (12%).\n\n2. Book loans breakdown by category. In accordance with the age group breakdown of the same year, the most popular loans are adult fiction and children's fiction, each taking 38% of total loans. For adults, the next favorable categories are adult non-fiction (13%) and adult audio books (2%). As for children, they also prefer non-fiction (6%), followed by children's DVDs (1%). The young adults category only account for 2% of the total loans, much less than their membership proportion, in contrast to children whose loans exceed by far their membership.\n\n3. Total number of loans from 2007 to 2016. We can see from the bar chart that the library's total loans grew from a bit over 15,000 in 2007 to just above 20,000 in 2011 before it declined somewhat to under 20,000 in 2013. Then the loans increased again steadily up until 2016 at around 22,000, where the data is truncated.",
+  "meta": {
+   "words": 215,
+   "timing": 40,
+   "date": "2025-12-09"
+  },
+  "bands": {
+   "ta": 7,
+   "cc": 7,
+   "lr": 7,
+   "gra": 7
+  }
+ },
+ {
+  "id": "C20-3-2",
+  "book": 20,
+  "test": 3,
+  "task": 2,
+  "source_file": "cam20-3-2.typ",
+  "text": "To reduce carbon emission, some environmentally concerned people have decided to limit their flights or even give up flying altogether. While this is laudable to put the environment before one's own expediency, the actual benefits might be minimal.\n\nFirstly, it's not immediately clear that other means of transportation effectively emit less carbon than airplanes. The extra carbon incurred by driving, for example, in lieu of flying, may collectively surpass by far the amount of petroline saved in the plane's oil tank: a flight will still take off in spite of a few cancellations. Indeed, only a tiny fraction of people will opt out of a flight in reality for environmental reasons, and the net effect may well be more carbon released.\n\nIt's only when flight reductions reaches a critical mass can we start to talk about its environmental benefits, but at what costs? For starters, some long distance travels are only practical by air -- its timeliness is essential for global business travels. Even at the individual level, a flight's ease and efficiency is so taken for granted that its absence is enough to put a top to a holidy plan. In other words, the cost of a significant reduction in air travel is stalled businesses and frastrated people that may drastically outweigh the environmental benefits. After all, protecting the environment is a means to produce healthy businesses and happy people.\n\nIn summary, the environmental benefits of limited flights are dubious at best, but their practical impact on business and individuals are detrimental.",
+  "meta": {
+   "timing": 58,
+   "words": 253,
+   "date": "2025-12-11"
+  },
+  "bands": {
+   "tr": 6,
+   "cc": 7,
+   "lr": 6,
+   "gra": 6
+  }
+ },
+ {
+  "id": "C20-4-1",
+  "book": 20,
+  "test": 4,
+  "task": 1,
+  "source_file": "cam20-4-1.typ",
+  "text": "The flow chart depicts the end-to-end process of how bamboo fabric is made, from plant to garment.\n\nFirst, bamboo sprouts are planted in spring and grow to appropriate heights in autum, when they are harvested and sent to the factory where they get cut into strips, stems and leaves. Next, these strips are crushed into a liquid pulp, from which long fibres are then filtered out and then softened by mixing them with water and amine oxide.\n\nSo far, the process is not too different from that of making paper. But what comes next departs from that impression and merges with the process of making silk. A machine extracts thin threads from the fibre mixture and spin them to make spindles of yarn, which are subsequently get woven into bolts of fabric. And from these fabric, all kinds of end product are made: T-shirts, socks, shorts, and so on.\n\nIsn't it amazing, that a seemingly useless bamboo plant, after going through this complex yet orderly pipeline, is transformed into the clothes we wear everyday!",
+  "meta": {
+   "timing": 35,
+   "words": 173,
+   "date": "2025-12-16"
+  },
+  "bands": {
+   "tr": 7,
+   "cc": 7,
+   "lr": 7,
+   "gra": 7
+  }
+ },
+ {
+  "id": "C20-4-2",
+  "book": 20,
+  "test": 4,
+  "task": 2,
+  "source_file": "cam20-4-2.typ",
+  "text": "What are you wearing today? Chances are, no matter where you come from, you are wearing in a style that's readily recognizable and more or less just like everybody else: a suit and tie, or jeans and shirt, a hoodied outfit, or perhaps carrying a Gucci handbag and a pair of chic sunglasses to match: all dress codes molded by global fashion trends. It's amazing, isn't it, that a world of people so diverse in culture and traditions and indeed historical dressing designs, should in the end converge to really only one style in their choice of clothing: the style of consumerism.\n\nThat's it. Consumerism is the reason why a Chinese, an Indian, or a Turk are all dressed like an urban yuppie in San Francisco. Nobody can really escape, because the power of consumerism is all too great. You can wear the Chinese traditional garment when you feel like it, with its long sleeves and ornate headdress, while taking a measured walk in an ancient temple, posing for pictures. But try going to work with that -- more than a few eyebrows will be raised, to say the least. As the global population are united under capitalism and consumerism is king, there is little doubt that people should dress accordingly.\n\nConsumerism as the global fashion trend has its benefits: it's efficient, flexible, and still leaves enough room for individual expression, though always with a commercial undertone. Instead of spending half an hour perfecting the twines of the toga, a baseball cap would suffice. Also, traditional clothing is admittedly often cumbersome for modern life -- think of how many cups of coffee and stacks of files would be knocked over by that watery, folded sleeve of the Chinese traditional garment. These benefits make it hard to go back to the traditional garments.\n\nTherefore, with modernity and practicality in mind, most people would vote for the consumerism trend in clothing design.",
+  "meta": {
+   "words": 320,
+   "timing": 50,
+   "date": "2025-12-16"
+  },
+  "bands": null
+ }
+]

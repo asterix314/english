@@ -1,0 +1,131 @@
+#import "@preview/bookly:5.2.0": *
+#import "utils.typ": *
+
+#let config-colors = (
+  primary: rgb("#1d90d0"),
+  secondary: rgb("#dddddd").darken(15%)
+)
+
+#let version-usage = [
+  #set text(size: 0.75em)
+  最近更新：2026年11月9日
+]
+
+#show: bookly.with(
+  title: "雅思学术写作梳理（草稿）",
+  author: "张晨晖",
+  fonts: (
+    size: 11pt,
+    body: "Noto Sans SC",
+    //  math: ("Fira Math", "LXGW WenKai"),
+    raw: ("Fira Code", "LXGW WenKai Mono"),
+  ),
+  // theme: custom,
+  // theme: classic,
+  theme: fancy,
+  // theme: modern,
+  // theme: obook,
+  // theme: orly,
+  // theme: pretty,
+  // tufte: true,
+  lang: "zh",
+  // colors: config-colors,
+  title-page: book-title-page(
+    series: none, //"华华雅思系列",
+    institution: "华华留美",
+    subtitle: "范文、词汇、句型",
+    edition: none, // "2026年11月9日更新",
+    // logo: image("images/typst-logo.svg"),
+    // cover: image("images/book-cover.jpg", width: 45%),
+    show-cover-author: false,
+    version-usage: version-usage,
+    copyright: "张晨晖" // "© 2024 Author Name. All rights reserved."
+  ),
+  config-options: (
+    open-right: false,
+    // par-indent: true,
+    // show-cover-author: true,
+    // paper-size: "a4",
+    // alt-margins: true,
+    part-numbering: none
+  )
+)
+
+#set page(background: rotate(-24deg,
+  text(72pt, fill: color.red.lighten(80%))[
+    *CONFIDENTIAL*
+  ]
+))
+
+// #set figure(placement: auto)
+#set ref(supplement: auto)
+
+#show heading.where(level: 2): it => pagebreak(weak: true) + it
+
+
+// #show: front-matter
+
+// #include "front_matter/front_main.typ"
+
+#show: main-matter
+
+#tableofcontents
+
+#listoftables
+
+#listoffigures
+
+#part([内功篇])
+
+todo
+
+// #include "chapters/备考路线.typ"
+
+// #include "chapters/词汇搭配.typ"
+
+#part([招式篇])
+
+
+// #include "chapters/游戏规则.typ"
+
+#include "chapters/小作文.typ"
+
+#include "chapters/大作文.typ"
+
+#show: appendix
+
+#include "appendix/精选词汇搭配.typ"
+
+#include "appendix/雅思考试简介.typ"
+
+
+// #bibliography("bibliography/sample.yml")
+// #bibliography("bibliography/sample.bib")
+
+// #let abstracts-fr-en = (
+//   (
+//     title: [#set text(lang: "fr"); Résumé :],
+//     text: [#lorem(100)]
+//   ),
+//   (
+//     title: [#set text(lang: "en", region: "gb"); Abstract:],
+//     text: [#lorem(100)]
+//   ),
+// )
+
+// #let logos = (
+//   image("images/typst-logo.svg", width: 75%),
+//   image("images/typst-logo.svg", width: 75%)
+// )
+
+// #back-cover(abstracts: abstracts-fr-en, logo: logos)
+
+
+
+
+
+
+
+
+
+
