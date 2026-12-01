@@ -1,0 +1,10 @@
+# Typst temporary check files
+**/.typst-check-*/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local editor/OS files
+.vscode/
+.DS_Store
