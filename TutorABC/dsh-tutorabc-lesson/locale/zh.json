@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TutorABC",
+    "description": "用 moli 复用浏览器登录态读取 TutorABC 近期课表，把 sessionSn 和 materialId 直接交给 agent，不用再手动从网页里复制。"
+  }
+}

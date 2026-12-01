@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TutorABC",
+    "description": "Reads your TutorABC teaching schedule through a reusable moli browser profile, so the agent can fetch sessionSn and materialId without you copying them out of the page."
+  }
+}

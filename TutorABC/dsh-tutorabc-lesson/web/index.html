@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TutorABC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">TutorABC</div>
+  <div class="spacer"></div>
+  <span class="state" id="authState">检查登录态…</span>
+  <button class="btn" id="monitorToggle" title="查看 AI 调用的输入 / 输出">AI 监视器</button>
+</header>
+
+<!-- AI 调用监视器：浮窗，显示讲稿生成/改编时发给模型的输入与模型返回 -->
+<div id="monitorPanel" class="monitor-panel" hidden>
+  <div class="monitor-head">
+    <strong>AI 监视器</strong>
+    <span class="hint">最近 60 条 · 每 3 秒刷新</span>
+    <span class="spacer"></span>
+    <button class="btn" id="monitorRefresh">刷新</button>
+    <button class="btn" id="monitorClear">清空</button>
+    <button class="btn" id="monitorClose">关闭</button>
+  </div>
+  <div class="monitor-body" id="monitorBody"><span class="hint">（暂无记录）</span></div>
+</div>
+
+<main class="wrap">
+
+  <!-- 选课 -->
+  <section class="panel">
+    <div class="panel-head">
+      <h2>选择课程</h2>
+      <button class="btn" id="reloadSessions">刷新课表</button>
+    </div>
+    <div class="row">
+      <label>课程</label>
+      <select id="sessionSelect"><option value="">（载入中…）</option></select>
+      <span class="hint" id="sessionHint"></span>
+    </div>
+    <div class="row">
+      <span class="hint">课表查询范围：过去两周 + 未来一周（含已上完、尚未写报告的课）。点「刷新课表」重新拉取。</span>
+    </div>
+  </section>
+
+  <!-- 主导航：备课资料 / 课后报告 互斥。点 tab 即触发对应功能（抓取/读取），
+       初始显示上次编辑的缓存结果。 -->
+  <div class="view-switch" id="viewSwitch">
+    <button class="view-btn active" data-view="material">备课</button>
+    <button class="view-btn" data-view="report">报告</button>
+    <span class="hint" id="viewHint"></span>
+  </div>
+
+  <div id="viewMaterial" class="work-view">
+  <!-- 备课资料：学生信息 / 教师评价 / 课件 三个 tab，统一高度以课件为限 -->
+  <section class="panel" id="materialPanel" hidden>
+    <div class="panel-head tab-head">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="student" role="tab">学生信息</button>
+        <button class="tab" data-tab="reviews" role="tab">教师评价</button>
+        <button class="tab" data-tab="courseware" role="tab">课件</button>
+      </div>
+      <button class="btn" id="reloadMaterial" title="重新抓取课件与学生档案">刷新资料</button>
+    </div>
+    <div class="tab-content">
+      <!-- tab1 学生信息 -->
+      <div class="tab-pane active" id="tabStudent">
+        <div id="studentBody" class="student-body"></div>
+      </div>
+      <!-- tab2 教师评价（往期评语 + TA 内部备注） -->
+      <div class="tab-pane" id="tabReviews">
+        <div id="reviewsBody" class="student-body"></div>
+      </div>
+      <!-- tab3 课件：左幻灯片 + 右讲稿（并排）。讲稿内含 "TutorABC teaching guides" 小节 -->
+      <div class="tab-pane courseware-pane" id="tabCourseware">
+        <div class="courseware-split">
+          <!-- 左：幻灯片 -->
+          <div class="courseware-slides">
+            <div class="gallery">
+              <button class="gallery-nav" id="galleryPrev" title="上一页（←）">‹</button>
+              <div class="gallery-stage"><img id="galleryImg" alt="课件图片"></div>
+              <button class="gallery-nav" id="galleryNext" title="下一页（→）">›</button>
+            </div>
+            <div class="gallery-meta">
+              <span class="hint" id="galleryCounter"></span>
+              <span class="hint" id="scriptTime" hidden></span>
+            </div>
+            <div class="audio-bar" id="audioBar" hidden>
+              <span class="audio-label">🔊 本页音频</span>
+              <audio id="audioPlayer" controls preload="none"></audio>
+            </div>
+            <div class="gallery-thumbs" id="galleryThumbs"></div>
+          </div>
+          <!-- 右：逐页讲稿（含 TutorABC teaching guides） -->
+          <div class="courseware-script">
+            <div class="script-head">
+              <span class="script-head-title">Teacher Script</span>
+              <span id="scriptPageLabel" class="muted"></span>
+              <button class="btn" id="genScriptBtn" title="用视觉 AI 通读真实课件，生成或重新生成整篇讲稿">生成讲稿</button>
+              <button class="btn" id="adaptToggle" title="让 AI 改编整篇讲稿">AI 改编</button>
+            </div>
+            <div class="hint" id="scriptStatus" style="padding:0 12px 6px"></div>
+            <div class="adapt-box" id="adaptBox" hidden>
+              <div class="adapt-presets" id="adaptPresets">
+                <button class="preset" data-preset="examples">加例句</button>
+                <button class="preset" data-preset="answerAsk">自动回答 Ask 中的问题</button>
+                <button class="preset" data-preset="moreSpeaking">多给学生开口机会</button>
+                <button class="preset" data-preset="simplify">简化词汇</button>
+                <button class="preset" data-preset="boardwords">补充音标/板书词</button>
+              </div>
+              <textarea id="adaptInstruction" rows="3" placeholder="点上面的预设，或自己写指令（例如：多给明甜开口的机会，每个 question 后加一个 follow-up）…"></textarea>
+              <div class="adapt-actions">
+                <span class="hint" id="adaptStatus">只改编讲稿文字，不改动课件/学生/报告等其它内容。</span>
+                <button class="btn primary" id="adaptBtn">改编全部讲稿</button>
+              </div>
+            </div>
+            <div id="scriptBody" class="script-body"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div><!-- /viewMaterial -->
+
+  <div id="viewReport" class="work-view" hidden>
+  <section class="panel" id="reportToolbar">
+    <div class="row">
+      <button class="btn" id="reloadReport" title="重新读取站点上的报告表单（会覆盖未提交的编辑）">刷新报告</button>
+      <button class="btn" id="draftBtn">AI 起草</button>
+      <span class="hint" id="reportHint"></span>
+    </div>
+  </section>
+  <!-- Session Report -->
+  <section class="panel" id="sessionReportPanel" hidden>
+    <h2 class="banner">Session Report</h2>
+    <table class="form-table rating-table">
+      <colgroup>
+        <col class="col-label"><col class="col-meta"><col class="col-meta">
+        <col class="col-rate"><col class="col-rate"><col class="col-rate"><col class="col-rate"><col class="col-rate">
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Date</th><th>Time</th><th>Room</th>
+          <th colspan="5">Lesson Plan Rating</th>
+        </tr>
+        <tr class="sub">
+          <th></th><th></th><th></th>
+          <th>Outstanding</th><th>Excellent</th><th>Great</th><th>Good</th><th>Fair</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-meta>
+          <td id="metaDate">—</td>
+          <td id="metaTime">—</td>
+          <td id="metaRoom">—</td>
+          <td colspan="5" class="muted">（课程信息从课表读取）</td>
+        </tr>
+        <tr>
+          <td colspan="3"></td>
+          <td colspan="5" class="lbl-cell">Lesson Plan Rating</td>
+        </tr>
+        <tr data-rating="length"><td colspan="3" class="lbl-cell">Length</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="purpose"><td colspan="3" class="lbl-cell">Purpose</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="usability"><td colspan="3" class="lbl-cell">Usability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr>
+          <td colspan="3" class="lbl-cell">Does the lesson contain any errors?</td>
+          <td class="radio-cell" data-boolean="containsError"><label><input type="radio" name="containsError" value="true"> Yes</label></td>
+          <td class="radio-cell"><label><input type="radio" name="containsError" value="false" checked> No</label></td>
+          <td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td>
+        </tr>
+        <tr>
+          <td colspan="8" class="muted small">Please note the errors in the comments box to help speed up the correction process.</td>
+        </tr>
+        <tr>
+          <td colspan="8">
+            <div class="box-title">Comments on the lesson plan</div>
+            <textarea id="materialComments" rows="4"></textarea>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Customer Progress Report -->
+  <section class="panel" id="customerPanel" hidden>
+    <h2 class="banner dark">Customer Progress Report</h2>
+    <p class="note">(Please fill out the form completely, as it will be shown directly to the client)</p>
+
+    <div class="client-head">
+      <strong id="clientName">—</strong>
+      <span>level <span id="clientLevel">—</span></span>
+      <span class="spacer"></span>
+      <label class="inline"><input type="radio" name="presence" value="onTime" checked> On time</label>
+      <label class="inline"><input type="radio" name="presence" value="late"> Late</label>
+      <label class="inline"><input type="radio" name="presence" value="missed"> Missed</label>
+      <span class="spacer"></span>
+      <label class="inline red"><input type="checkbox" id="techProblem"> Did the student have technical problems during session?</label>
+    </div>
+
+    <table class="form-table rating-table">
+      <colgroup>
+        <col class="col-label">
+        <col class="col-rate"><col class="col-rate"><col class="col-rate"><col class="col-rate"><col class="col-rate">
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Performance Rating</th>
+          <th>Outstanding</th><th>Excellent</th><th>Great</th><th>Good</th><th>Fair</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-rating="participation"><td class="lbl-cell">Participation and Interaction</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="pronunciation"><td class="lbl-cell">Pronunciation</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="comprehension"><td class="lbl-cell">Comprehension</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="listening"><td class="lbl-cell">Listening and Responding</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="fluency"><td class="lbl-cell">Fluency</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+      </tbody>
+    </table>
+
+    <table class="form-table rating-table">
+      <colgroup>
+        <col class="col-label">
+        <col class="col-rate"><col class="col-rate"><col class="col-rate"><col class="col-rate"><col class="col-rate">
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Learning Goals</th>
+          <th>Outstanding</th><th>Excellent</th><th>Great</th><th>Good</th><th>Fair</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-rating="listeningAbility"><td class="lbl-cell">Listening Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="speakingAbility"><td class="lbl-cell">Speaking Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="readingAbility"><td class="lbl-cell">Reading Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="writingAbility"><td class="lbl-cell">Writing Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="vocabularyAbility"><td class="lbl-cell">Vocabulary Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="sentencesAbility"><td class="lbl-cell">Sentences Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr>
+          <td class="lbl-cell">Not Applicable</td>
+          <td colspan="5" class="radio-cell"><label><input type="radio" name="goalsNA" value="true"> 勾选表示本节课未涉及语法点</label></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="banner light">Client's Progress</div>
+    <textarea id="clientProgress" rows="12" maxlength="950"></textarea>
+    <div class="counter"><span id="charCount">0</span>/950 characters (50 ~ 950 characters)</div>
+
+    <div class="banner light">Teachers' Note for the student. (Optional and Visible only to Teachers and Internal Staff)</div>
+    <div class="tags">
+      <label><input type="checkbox" name="tag" value="parentalInvolvement"> Excessive parental involvement</label>
+      <label><input type="checkbox" name="tag" value="backgroundNoise"> Background noise</label>
+      <label><input type="checkbox" name="tag" value="inappropriateBehavior"> Inappropriate behavior</label>
+      <label><input type="checkbox" name="tag" value="concentration"> Concentration difficulty</label>
+      <label><input type="checkbox" name="tag" value="accountSharing"> Account sharing anomaly</label>
+      <label><input type="checkbox" name="tag" value="learningDifficulty"> Student learning difficulty - set goal</label>
+      <label><input type="checkbox" name="tag" value="outperforming"> Student outperforming - set higher goal</label>
+      <label><input type="checkbox" name="tag" value="other"> Other</label>
+    </div>
+    <textarea id="teachersNote" rows="5"></textarea>
+
+    <div class="upgrade">
+      <span>Upgrade recommended</span>
+      <label><input type="radio" name="upgrade" value="agree"> Agree</label>
+      <label><input type="radio" name="upgrade" value="no" checked> Do not recommend</label>
+      <span class="muted small">Recommendation results are not viewable by clients</span>
+    </div>
+  </section>
+
+  <!-- 素材与档案（AI 起草后出现） -->
+  <section class="panel" id="contextPanel" hidden>
+    <div class="panel-head">
+      <h2>AI 起草依据</h2>
+      <button class="btn" id="toggleContext">收起</button>
+    </div>
+    <div id="contextBody" class="context-body"></div>
+  </section>
+
+  <div class="actions" id="actions" hidden>
+    <button class="btn" id="dryRun">校验（不提交）</button>
+    <button class="btn primary" id="submitBtn">提交报告</button>
+    <span class="hint" id="actionHint"></span>
+  </div>
+
+  <pre class="output" id="output" hidden></pre>
+  </div><!-- /viewReport -->
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,635 @@
+{
+  "meta": {
+    "title": "Wildfire Chaos: 5,000 Flee Crete’s Burning Shores",
+    "sub": "BBC – Daily Life · A2 / Level 4–5",
+    "student": "明甜 Ming Tian",
+    "duration": 45,
+    "article": "https://www.bbc.com/news/articles/cd0vdkry307o",
+    "note": "One script page per slide. talk = target minutes the student speaks on that page; total ≈ 29/45 min. Chinese is used sparingly, only where it saves time."
+  },
+  "pages": [
+    {
+      "slide": 1,
+      "short": "Title + warm-up",
+      "t0": 0,
+      "t1": 4,
+      "talk": 2.5,
+      "role": "warm-up",
+      "title": "Title & hello — fire near your home",
+      "say": [
+        "Hi Tian, it is nice to see you!",
+        "Today, we will read a BBC news story about a fire on Crete, Greece.",
+        "First, I will ask you two quick questions about fire."
+      ],
+      "ask": [
+        {
+          "q": "What do you do if there is a fire near your home?",
+          "wait": "leave · call for help · stay calm"
+        },
+        {
+          "q": "Have you ever seen smoke or fire outside?",
+          "wait": "yes/no + one detail"
+        },
+        {
+          "q": "How are you today? Anything new?",
+          "wait": "let her run about 45 seconds"
+        },
+        {
+          "q": "Say one word about fire.",
+          "wait": "hot · dangerous · scary"
+        }
+      ],
+      "cn": "Crete 克里特岛；BBC 英国广播公司。",
+      "ipa": [
+        [
+          "smoke",
+          "/sməʊk/"
+        ],
+        [
+          "flame",
+          "/fleɪm/"
+        ],
+        [
+          "heat",
+          "/hiːt/"
+        ],
+        [
+          "Crete",
+          "/kriːt/"
+        ],
+        [
+          "Greece",
+          "/ˈgriːs/"
+        ]
+      ],
+      "watch": "Crete /kriːt/ has long /iː/. Prompt full sentence: I would leave quickly.",
+      "notes": "Warm-up answers: Leave the area quickly · Call for help · Stay calm. Smoke/fire: lots of smoke · flames and heat."
+    },
+    {
+      "slide": 2,
+      "short": "Phrase",
+      "t0": 4,
+      "t1": 7,
+      "talk": 2,
+      "role": "elicit",
+      "title": "Phrase of the day — “Burning Shores”",
+      "say": [
+        "The pink phrase is “burning shores.”",
+        "A shore is the land next to the sea.",
+        "This phrase sounds like a news headline."
+      ],
+      "ask": [
+        {
+          "q": "What does burning shores mean in your own words?",
+          "wait": "the coast is on fire"
+        },
+        {
+          "q": "How does hot weather affect people? Give me three things.",
+          "wait": "tired · drink water · stay inside"
+        },
+        {
+          "q": "Use shore in a short sentence.",
+          "wait": "The shore is..."
+        },
+        {
+          "q": "Where in China have you seen a shore?",
+          "wait": "Qingdao · Xiamen · Sanya · a lake"
+        }
+      ],
+      "cn": "shore 海岸／岸边；burning shores 新闻标题：海岸在燃烧。",
+      "ipa": [
+        [
+          "shore",
+          "/ʃɔː/"
+        ],
+        [
+          "burning",
+          "/ˈbɜːnɪŋ/"
+        ],
+        [
+          "boiling hot",
+          "/ˈbɔɪlɪŋ hɒt/"
+        ]
+      ],
+      "watch": "shore /ʃɔː/: /ʃ/, not /s/. Keep article: the coast is on fire.",
+      "notes": "Heat answers: People feel tired · drink more water · stay inside to cool down."
+    },
+    {
+      "slide": 3,
+      "short": "Warm-up",
+      "t0": 7,
+      "t1": 10,
+      "talk": 2,
+      "role": "personal",
+      "title": "Warm-up — forest, mountains, homes",
+      "say": [
+        "I have two quick questions for you.",
+        "You can say, “Yes, I have.” or “No, I haven’t.”",
+        "Now it is your turn."
+      ],
+      "ask": [
+        {
+          "q": "Have you ever seen a forest or a mountain?",
+          "wait": "Yes, I have · No, I haven’t"
+        },
+        {
+          "q": "Where was it? What did it look like?",
+          "wait": "30–40 seconds"
+        },
+        {
+          "q": "What can make people leave their homes?",
+          "wait": "fire · flood · storm · earthquake"
+        },
+        {
+          "q": "Finish: I have seen ...",
+          "wait": "a forest · a mountain"
+        },
+        {
+          "q": "Which place is safer in bad weather: home or outside? Why?",
+          "wait": "one reason"
+        }
+      ],
+      "cn": "Have you ever...? = 你有没有……过？答 Yes, I have. / No, I haven’t.",
+      "ipa": [
+        [
+          "forest",
+          "/ˈfɒrɪst/"
+        ],
+        [
+          "mountain",
+          "/ˈmaʊntən/"
+        ],
+        [
+          "flood",
+          "/flʌd/"
+        ],
+        [
+          "storm",
+          "/stɔːm/"
+        ],
+        [
+          "earthquake",
+          "/ˈɜːθkweɪk/"
+        ],
+        [
+          "drought",
+          "/draʊt/"
+        ]
+      ],
+      "pair": {
+        "a": {
+          "w": "drought",
+          "ipa": "/draʊt/",
+          "cn": "干旱",
+          "gloss": "a long period with no rain"
+        },
+        "b": {
+          "w": "draught",
+          "ipa": "/drɑːft/",
+          "cn": "穿堂风；生啤",
+          "gloss": "a cold current of air, or beer from a barrel"
+        },
+        "tip": "差一个字母，意思完全不同。drought 读 /draʊt/（像 drowt）；draught 读 /drɑːft/（像 draft）。"
+      },
+      "watch": "Avoid “Yes, I have seen” alone; say “Yes, I have.” or “Yes, I have seen a forest.” homes plural.",
+      "notes": "Answers: Yes, I have / No, I haven’t. Reasons to leave: fire, flood, storm, earthquake."
+    },
+    {
+      "slide": 4,
+      "short": "Reading 1",
+      "t0": 10,
+      "t1": 18,
+      "talk": 5,
+      "role": "reading",
+      "title": "Reading, part 1 — the fire starts",
+      "say": [
+        "In part one, please read aloud from “A big fire” to “working hard.”",
+        "I will listen carefully.",
+        "I will correct two or three points after you finish."
+      ],
+      "ask": [
+        {
+          "q": "Read the paragraph aloud.",
+          "wait": "no interruption"
+        },
+        {
+          "q": "Read it again a little faster.",
+          "wait": "smooth reading"
+        },
+        {
+          "q": "Where did the fire start?",
+          "wait": "near Achlia"
+        },
+        {
+          "q": "Who left their homes?",
+          "wait": "about 5,000 people; many tourists"
+        },
+        {
+          "q": "How are firefighters fighting it?",
+          "wait": "helicopters / flying machines"
+        },
+        {
+          "q": "Tell me one fact you remember.",
+          "wait": "5,000 · tourists · helicopters"
+        }
+      ],
+      "cn": "Achlia 阿赫利亚；Ferma 费尔马；Ierapetra 耶拉佩特拉。读前先给地名。",
+      "ipa": [
+        [
+          "Achlia",
+          "/ˈækliə/"
+        ],
+        [
+          "Ferma",
+          "/ˈfɜːmə/"
+        ],
+        [
+          "Ierapetra",
+          "/ˌjerəˈpetrə/"
+        ],
+        [
+          "tourists",
+          "/ˈtʊərɪsts/"
+        ],
+        [
+          "helicopters",
+          "/ˈhelɪkɒptəz/"
+        ]
+      ],
+      "watch": "five thousand people, not five thousands. people are; the wind is pushing. Correct only 2–3 after reading.",
+      "notes": "T/F: started near Achlia — T; 2,000 left — F (5,000); many tourists — T; helicopters — T. Board: evacuation, helicopters."
+    },
+    {
+      "slide": 5,
+      "short": "Reading 2",
+      "t0": 18,
+      "t1": 25,
+      "talk": 4.5,
+      "role": "reading",
+      "title": "Reading, part 2 — smoke, power, Europe",
+      "say": [
+        "In part two, please skim the text for one answer.",
+        "Please think before you read aloud.",
+        "Then please read the paragraph aloud."
+      ],
+      "ask": [
+        {
+          "q": "Why can’t people use the main road near Agia Fotia?",
+          "wait": "too much smoke"
+        },
+        {
+          "q": "What happened to the power in Agia Fotia?",
+          "wait": "there is no power"
+        },
+        {
+          "q": "What are people in dangerous areas getting?",
+          "wait": "warning messages"
+        },
+        {
+          "q": "Where else are there fires?",
+          "wait": "Turkey"
+        },
+        {
+          "q": "How many people died in Europe because of the heat?",
+          "wait": "six"
+        },
+        {
+          "q": "What summer temperatures can affected countries reach?",
+          "wait": "38–40°C"
+        },
+        {
+          "q": "Name one problem in this part.",
+          "wait": "smoke · no power · heat"
+        }
+      ],
+      "cn": "Agia Fotia 阿吉亚福蒂亚；Turkey 土耳其；Italy 意大利。",
+      "ipa": [
+        [
+          "Agia Fotia",
+          "/ˌɑːˈjiːə ˈfəʊtiə/"
+        ],
+        [
+          "Turkey",
+          "/ˈtɜːki/"
+        ],
+        [
+          "Spain",
+          "/speɪn/"
+        ],
+        [
+          "Italy",
+          "/ˈɪtəli/"
+        ],
+        [
+          "Celsius",
+          "/ˈselsiəs/"
+        ]
+      ],
+      "watch": "There is no power, not There have no power. Italy: IT-a-ly.",
+      "notes": "Answers: too much smoke · no power · warnings · Turkey · six deaths · 38–40°C."
+    },
+    {
+      "slide": 6,
+      "short": "Review",
+      "t0": 25,
+      "t1": 28,
+      "talk": 2,
+      "role": "task",
+      "title": "Review — matching vocabulary",
+      "say": [
+        "Here are four words and four meanings.",
+        "First, please say the letter.",
+        "Then please use one word in a sentence."
+      ],
+      "ask": [
+        {
+          "q": "Match: evacuation, helicopters, power outage, heatwave.",
+          "wait": "b · a · d · c"
+        },
+        {
+          "q": "Have you ever had a power outage at home?",
+          "wait": "personal story"
+        },
+        {
+          "q": "What did you do during it?",
+          "wait": "phone light · waited · went outside"
+        },
+        {
+          "q": "Use one word in a sentence.",
+          "wait": "heatwave · power outage · evacuation"
+        },
+        {
+          "q": "Which word is most serious? Why?",
+          "wait": "one reason"
+        }
+      ],
+      "cn": "evacuation 疏散；power outage 停电；heatwave 热浪。",
+      "ipa": [
+        [
+          "evacuation",
+          "/ɪˌvækjuˈeɪʃn/"
+        ],
+        [
+          "evacuate",
+          "/ɪˈvækjueɪt/"
+        ],
+        [
+          "outage",
+          "/ˈaʊtɪdʒ/"
+        ],
+        [
+          "heatwave",
+          "/ˈhiːtweɪv/"
+        ]
+      ],
+      "watch": "evacuation /ɪˌvækjuˈeɪʃən/, stress near -A-. outage /ˈaʊtɪdʒ/.",
+      "notes": "Answers: evacuation b; firefighting helicopters a; power outage d; heatwave c."
+    },
+    {
+      "slide": 7,
+      "short": "T / F",
+      "t0": 28,
+      "t1": 31,
+      "talk": 2.5,
+      "role": "task",
+      "title": "True or False — with a reason",
+      "say": [
+        "Please type T or F.",
+        "Then please say why.",
+        "Please use “because” in your answer."
+      ],
+      "ask": [
+        {
+          "q": "1. The fire started near Achlia.",
+          "wait": "T"
+        },
+        {
+          "q": "2. Only local people have left their homes.",
+          "wait": "F — many are tourists"
+        },
+        {
+          "q": "3. About 200 people are staying in a sports building.",
+          "wait": "T"
+        },
+        {
+          "q": "4. There is power in Agia Fotia.",
+          "wait": "F — there is no power"
+        },
+        {
+          "q": "5. Six people died in Europe because of the heat.",
+          "wait": "T"
+        },
+        {
+          "q": "Say one sentence: False, because ...",
+          "wait": "one reason"
+        }
+      ],
+      "cn": "句型：False, because ... = 错，因为……",
+      "ipa": [
+        [
+          "because",
+          "/bɪˈkɒz/"
+        ],
+        [
+          "despite",
+          "/dɪˈspaɪt/"
+        ]
+      ],
+      "watch": "because + sentence; because of + noun. Do not mix.",
+      "notes": "Answers: T · F · T · F · T. Reason prompts: near Achlia; tourists stayed; sports centre; no power; heat deaths."
+    },
+    {
+      "slide": 8,
+      "short": "Discuss",
+      "t0": 31,
+      "t1": 34,
+      "talk": 2.5,
+      "role": "speaking",
+      "title": "Discussion — why is it hard to fight?",
+      "say": [
+        "This is our last big discussion.",
+        "You can use the sentence frame, “It is hard because the wind is strong.”",
+        "Please take your time."
+      ],
+      "ask": [
+        {
+          "q": "What challenges do firefighters face?",
+          "wait": "wind · mountains · smoke"
+        },
+        {
+          "q": "What challenges do communities face?",
+          "wait": "leave home · no power · find a safe place"
+        },
+        {
+          "q": "Imagine you were there. What would you take?",
+          "wait": "phone · water · documents"
+        },
+        {
+          "q": "Where would you go?",
+          "wait": "safe place · friend’s home · shelter"
+        },
+        {
+          "q": "Finish: Firefighters need ...",
+          "wait": "water · helicopters · help"
+        }
+      ],
+      "cn": "山火难打：风大、山地／森林难走、烟大、停电。",
+      "ipa": [
+        [
+          "challenges",
+          "/ˈtʃælɪndʒɪz/"
+        ],
+        [
+          "wildfire",
+          "/ˈwaɪldfaɪə/"
+        ],
+        [
+          "firefighters",
+          "/ˈfaɪəfaɪtəz/"
+        ]
+      ],
+      "watch": "challenges /ˈtʃælɪndʒɪz/ starts /tʃ/. It’s hard because + sentence.",
+      "notes": "Possible answer: Strong winds, forests/mountains, smoke and power cuts make it hard. People leave, follow safety rules, work together."
+    },
+    {
+      "slide": 9,
+      "short": "Vocab",
+      "t0": 34,
+      "t1": 38,
+      "talk": 3,
+      "role": "task",
+      "title": "Vocabulary check — gap fill",
+      "say": [
+        "There are five gaps and five words.",
+        "Please fill in the gaps.",
+        "Then please read the summary slowly."
+      ],
+      "ask": [
+        {
+          "q": "Read the summary and fill the gaps.",
+          "wait": "winds · tourists · flying machines · warnings · people"
+        },
+        {
+          "q": "Which gap was easy? Why?",
+          "wait": "one reason"
+        },
+        {
+          "q": "Which gap was hard?",
+          "wait": "one word"
+        },
+        {
+          "q": "Now read the whole paragraph aloud.",
+          "wait": "best pronunciation"
+        },
+        {
+          "q": "Say one answer in a full phrase.",
+          "wait": "flying machines · warnings"
+        }
+      ],
+      "cn": "第 3 空是两个词：flying machines。第 4 空是 warnings，不是 warns。",
+      "ipa": [
+        [
+          "winds",
+          "/wɪndz/"
+        ],
+        [
+          "warnings",
+          "/ˈwɔːnɪŋz/"
+        ],
+        [
+          "flying machines",
+          "/ˈflaɪɪŋ məˈʃiːnz/"
+        ]
+      ],
+      "watch": "Final -s: tourists, helicopters, buildings, warnings. Keep the /s/ sound clear.",
+      "notes": "Answer key: winds · tourists · flying machines · warnings · people."
+    },
+    {
+      "slide": 10,
+      "short": "Wrap",
+      "t0": 38,
+      "t1": 42,
+      "talk": 2.5,
+      "role": "wrap",
+      "title": "Wrap-up — what did we learn?",
+      "say": [
+        "We are almost done.",
+        "Let’s review the word of the day.",
+        "Please type one takeaway from today’s lesson."
+      ],
+      "ask": [
+        {
+          "q": "What was the word of the day?",
+          "wait": "burning shores"
+        },
+        {
+          "q": "What is a synonym for shore?",
+          "wait": "coast · beach · seashore"
+        },
+        {
+          "q": "What does burning shores mean?",
+          "wait": "the coast is on fire"
+        },
+        {
+          "q": "Type your takeaway: what will you remember?",
+          "wait": "read · correct once · praise"
+        },
+        {
+          "q": "Say why shore is important today.",
+          "wait": "coast · beach · Crete"
+        }
+      ],
+      "cn": "synonym = 近义词。",
+      "ipa": [
+        [
+          "synonym",
+          "/ˈsɪnənɪm/"
+        ],
+        [
+          "coast",
+          "/kəʊst/"
+        ],
+        [
+          "takeaway",
+          "/ˈteɪkəweɪ/"
+        ]
+      ],
+      "watch": "Takeaway: one clear sentence. shore /ʃɔː/, not /sɔː/.",
+      "notes": "Use her takeaway in feedback. Word of the day + synonym."
+    },
+    {
+      "slide": 11,
+      "short": "Bye",
+      "t0": 42,
+      "t1": 45,
+      "talk": 0.3,
+      "role": "close",
+      "title": "Goodbye",
+      "say": [
+        "That is all for today.",
+        "You read a BBC news story in English, and you did a great job.",
+        "I will send you the vocabulary list.",
+        "Please read three sentences twice before our next class.",
+        "Thanks, Tian. See you next time. Bye!"
+      ],
+      "ask": [
+        {
+          "q": "Finish: Today I learned ...",
+          "wait": "one short sentence"
+        },
+        {
+          "q": "One word to describe today?",
+          "wait": "useful · hard · interesting"
+        },
+        {
+          "q": "What do you want to review next class?",
+          "wait": "fire words · reading · grammar"
+        }
+      ],
+      "cn": "",
+      "ipa": [],
+      "watch": "Before ending, note: takeaway, final -s, there is / there are.",
+      "notes": "Leave lesson feedback."
+    }
+  ]
+}

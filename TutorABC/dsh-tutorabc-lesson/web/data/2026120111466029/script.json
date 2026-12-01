@@ -1,0 +1,811 @@
+{
+  "meta": {
+    "title": "[Personalized] Ordering Coffee (A1)",
+    "sub": "Get your coffee order right every time! Practice ordering drinks and answering the barista's questions.",
+    "student": "索尔 / Thorne",
+    "duration": 45,
+    "article": "",
+    "note": "Generated from the actual slides (two-pass: whole-lesson analysis, then per-slide writing) + teaching guides. talk = target minutes the student speaks on that page.",
+    "overview": "This A1 lesson teaches how to order drinks at a cafe and how to take a customer's order. It focuses on cafe vocabulary (coffee, black tea, green tea, milk, sugar, ice), size words (small, medium, large), and polite exchanges such as 'Can I have a ..., please?', 'What size?', 'Any sugar?', and 'So, ... Is that right?'. The lesson moves from a coffee-or-tea warm-up and goals to vocabulary, substitution practice, a model conversation, comprehension questions, role-plays, and review; the final outcome is that the student can order a drink and take/confirm an order, including re-ordering when milk is unavailable.",
+    "objectives": [
+      "Name and use the six pictured words: coffee, black tea, green tea, milk, sugar, ice.",
+      "Order a drink with 'Can I have a ..., please?', choose small/medium/large, and specify additions with 'With ..., please.', 'No ..., thanks.', or 'no sugar'.",
+      "Answer cafe-worker questions 'What size?' and 'Any sugar?' with 'Small / Medium / Large, please.' and 'Yes, please. / No, thank you.'",
+      "Take and confirm an order using 'Hi, what would you like?', 'What size?', 'Anything else?', 'So, ... Is that right?', and 'Yes, that's right.', and complete the model transaction with 'Three dollars, please.' and 'Here you go. Thanks!'",
+      "Read short order labels and answer 'What does Tom want?', 'Who wants green tea?', and 'Does Ken want sugar?'",
+      "Manage a missing-milk role-play with 'Sorry, we don't have ...', 'Can I have ... instead?', and 'Sure! / Thank you!'"
+    ],
+    "audioTracks": []
+  },
+  "pages": [
+    {
+      "slide": 1,
+      "short": "Page 1",
+      "t0": 0,
+      "t1": 3.5,
+      "talk": 2.1,
+      "role": "presentation",
+      "title": "Title: Ordering Coffee at a cafe",
+      "say": [
+        "Hi Thorne! Welcome to our first cafe lesson.",
+        "Look: 'Level A1', 'Ordering Coffee', 'Personalized English™'.",
+        "We can see a customer, a barista, a coffee machine, and pastries."
+      ],
+      "ask": [
+        {
+          "q": "Where are the two people?",
+          "wait": "At a cafe counter."
+        },
+        {
+          "q": "What is the lesson title?",
+          "wait": "Ordering Coffee."
+        },
+        {
+          "q": "Who is behind the counter?",
+          "wait": "The barista / cafe worker."
+        },
+        {
+          "q": "What can you see near the machine?",
+          "wait": "Cups and pastries."
+        },
+        {
+          "q": "Point to the customer. What is she doing?",
+          "wait": "Ordering / talking to the barista."
+        }
+      ],
+      "ipa": [
+        [
+          "cafe",
+          "/ˈkæfeɪ/"
+        ],
+        [
+          "barista",
+          "/bəˈriːstə/"
+        ]
+      ],
+      "cn": "",
+      "watch": "cafe 重音在首音节 /ˈkæfeɪ/；barista 重音在 ri /bəˈriːstə/。",
+      "notes": "Board: cafe / customer / barista. Use the photo to set the scene before slide 2's personal question."
+    },
+    {
+      "slide": 2,
+      "short": "Page 2",
+      "t0": 3.5,
+      "t1": 6.9,
+      "talk": 2.1,
+      "role": "warm-up",
+      "title": "Warm-up: coffee or tea?",
+      "say": [
+        "Warm-up time. Look at the woman with the black mug.",
+        "Our question: 'Do you drink coffee or tea?'",
+        "Tell me about you; then I will tell you about me."
+      ],
+      "ask": [
+        {
+          "q": "Do you drink coffee or tea?",
+          "wait": "I drink coffee / tea / both / neither."
+        },
+        {
+          "q": "Coffee, tea, both, or neither—choose one.",
+          "wait": "Both. / Neither. / Coffee."
+        },
+        {
+          "q": "Do you like it with milk?",
+          "wait": "Yes, I do. / No, I don't."
+        },
+        {
+          "q": "Do you like it with sugar or ice?",
+          "wait": "With sugar. / With ice. / No, thanks."
+        },
+        {
+          "q": "Where do you usually drink it, at home or at a cafe?",
+          "wait": "At home. / At a cafe."
+        },
+        {
+          "q": "Ask me the same warm-up question.",
+          "wait": "Do you drink coffee or tea?"
+        }
+      ],
+      "ipa": [
+        [
+          "coffee",
+          "/ˈkɔːfi/"
+        ],
+        [
+          "tea",
+          "/tiː/"
+        ]
+      ],
+      "cn": "",
+      "watch": "coffee 首音节重读，别读成 /kɔːˈfiː/；tea 是长音 /tiː/。Do you...? 用升调更自然。",
+      "notes": "Board: I drink ___. / I like it with ___. Keep answers short; these preferences lead into the six word cards on slide 4."
+    },
+    {
+      "slide": 3,
+      "short": "Page 3",
+      "t0": 6.9,
+      "t1": 10.4,
+      "talk": 2.1,
+      "role": "presentation",
+      "title": "Today's Goals: two cafe roles",
+      "say": [
+        "Two goals for today.",
+        "By the end, I can order a drink at a cafe.",
+        "By the end, I can take an order at a cafe."
+      ],
+      "ask": [
+        {
+          "q": "Read goal 1 with me: order a drink at a cafe.",
+          "wait": "Order a drink at a cafe."
+        },
+        {
+          "q": "Which role is goal 1?",
+          "wait": "The customer."
+        },
+        {
+          "q": "Read goal 2 with me: take an order at a cafe.",
+          "wait": "Take an order at a cafe."
+        },
+        {
+          "q": "Which role is goal 2?",
+          "wait": "The cafe worker / barista."
+        },
+        {
+          "q": "Which goal do you want to try first?",
+          "wait": "Customer. / Cafe worker."
+        },
+        {
+          "q": "What do we need before both roles?",
+          "wait": "Words for drinks and add-ins."
+        }
+      ],
+      "ipa": [
+        [
+          "order",
+          "/ˈɔːrdər/"
+        ],
+        [
+          "cafe",
+          "/ˈkæfeɪ/"
+        ]
+      ],
+      "cn": "take an order = 给顾客点单/记下客人要的东西，不是'拿订单'。",
+      "watch": "order 在 goal 1 是动词'点单'，在 take an order 里是名词'点的单'；cafe 别读成 /keɪf/。",
+      "notes": "Board: customer ↔ cafe worker. Link: slide 4 gives the word bank for both goals; slide 12 checks them again."
+    },
+    {
+      "slide": 4,
+      "short": "Page 4",
+      "t0": 10.4,
+      "t1": 13.8,
+      "talk": 2.1,
+      "role": "presentation",
+      "title": "Vocabulary: six picture cards",
+      "say": [
+        "Here are our six words.",
+        "Top row: drinks. Bottom row: add-ins.",
+        "Point, repeat, then I will point and you say."
+      ],
+      "ask": [
+        {
+          "q": "What is picture 1?",
+          "wait": "Coffee."
+        },
+        {
+          "q": "Which tea is brown/red in the cup?",
+          "wait": "Black tea."
+        },
+        {
+          "q": "Which tea is green?",
+          "wait": "Green tea."
+        },
+        {
+          "q": "Which word is white and in a glass?",
+          "wait": "Milk."
+        },
+        {
+          "q": "Which word is white and in a bowl with a spoon?",
+          "wait": "Sugar."
+        },
+        {
+          "q": "Which word is cold and clear?",
+          "wait": "Ice."
+        },
+        {
+          "q": "Say all six from memory.",
+          "wait": "Coffee, black tea, green tea, milk, sugar, ice."
+        },
+        {
+          "q": "Which two would you put in your drink?",
+          "wait": "Milk and sugar. / Ice. / None."
+        }
+      ],
+      "ipa": [
+        [
+          "coffee",
+          "/ˈkɔːfi/"
+        ],
+        [
+          "sugar",
+          "/ˈʃʊɡər/"
+        ],
+        [
+          "ice",
+          "/aɪs/"
+        ],
+        [
+          "milk",
+          "/mɪlk/"
+        ],
+        [
+          "green tea",
+          "/ˌɡriːn ˈtiː/"
+        ]
+      ],
+      "cn": "black tea = 红茶，不是'黑茶'；green tea = 绿茶。",
+      "watch": "sugar 开头是 /ʃ/ 不是 /s/；ice 一个音节 /aɪs/；milk 结尾 /k/ 别加元音；black tea / green tea 重音落在 tea。",
+      "notes": "Board: DRINKS = coffee / black tea / green tea; ADD-INS = milk / sugar / ice. Reuse these exact cards on slides 5, 7, 11, 12."
+    },
+    {
+      "slide": 5,
+      "short": "Page 5",
+      "t0": 13.8,
+      "t1": 17.3,
+      "talk": 2.1,
+      "role": "practice",
+      "title": "Word Game: three request frames",
+      "say": [
+        "Word Game! Use the six cards in the blanks.",
+        "In our 1-on-1 class, I am your classmate.",
+        "I point; you say the full line. Then swap."
+      ],
+      "ask": [
+        {
+          "q": "Fill frame 1 with a drink: 'Can I have a ______?'",
+          "wait": "Can I have a coffee / black tea / green tea?"
+        },
+        {
+          "q": "Which cards fit 'Can I have a ______?'",
+          "wait": "Coffee, black tea, green tea."
+        },
+        {
+          "q": "Fill frame 2: 'With ______, please.'",
+          "wait": "With milk / sugar / ice, please."
+        },
+        {
+          "q": "Fill frame 3: 'No ______, thanks.'",
+          "wait": "No sugar / milk / ice, thanks."
+        },
+        {
+          "q": "Make frame 1 extra polite for slide 6—add please.",
+          "wait": "Can I have a coffee, please?"
+        },
+        {
+          "q": "Your turn: order one drink and one add-in to me.",
+          "wait": "Can I have a green tea? With ice, please."
+        },
+        {
+          "q": "Now refuse one add-in politely.",
+          "wait": "No sugar, thanks."
+        }
+      ],
+      "ipa": [
+        [
+          "please",
+          "/pliːz/"
+        ],
+        [
+          "sugar",
+          "/ˈʃʊɡər/"
+        ],
+        [
+          "ice",
+          "/aɪs/"
+        ]
+      ],
+      "cn": "with = 加；'No ___, thanks' = 不要……，谢谢。",
+      "watch": "'Can I have a ___?' 后面放饮品；'With ___' / 'No ___' 后面放加料。a + 单数饮品；please 放句尾。",
+      "notes": "Board: Can I have a ___? / With ___, please. / No ___, thanks. Teacher = classmate; do two rounds then swap. Slide 6 adds please, size, price, and thanks."
+    },
+    {
+      "slide": 6,
+      "short": "Page 6",
+      "t0": 17.3,
+      "t1": 20.8,
+      "talk": 2.1,
+      "role": "presentation",
+      "title": "The Conversation: full cafe order",
+      "say": [
+        "Now the full conversation from our word game.",
+        "It adds size, milk, sugar, price, and thanks.",
+        "Read once; then you are the customer, I am the worker."
+      ],
+      "ask": [
+        {
+          "q": "What does the customer ask for first?",
+          "wait": "Hi, can I have a coffee, please?"
+        },
+        {
+          "q": "What size does the customer say?",
+          "wait": "Large, please."
+        },
+        {
+          "q": "What does the customer want with it?",
+          "wait": "With milk."
+        },
+        {
+          "q": "Answer the worker's question 'Any sugar?'",
+          "wait": "No, thank you."
+        },
+        {
+          "q": "How much is it?",
+          "wait": "Three dollars, please."
+        },
+        {
+          "q": "What is the last line on the slide?",
+          "wait": "Here you go. Thanks!"
+        },
+        {
+          "q": "Read all the customer bubbles in order.",
+          "wait": "Hi... / Large... / No... / Here you go..."
+        },
+        {
+          "q": "Swap roles: after my 'Hi, can I have a coffee, please?', what do you say?",
+          "wait": "Sure. What size?"
+        }
+      ],
+      "ipa": [
+        [
+          "size",
+          "/saɪz/"
+        ],
+        [
+          "dollars",
+          "/ˈdɑːlərz/"
+        ],
+        [
+          "sugar",
+          "/ˈʃʊɡər/"
+        ],
+        [
+          "please",
+          "/pliːz/"
+        ]
+      ],
+      "cn": "Any sugar? = 要糖吗？Here you go = 给你/拿好。",
+      "watch": "Any sugar? 是省略句，完整是 Do you want any sugar?；What size? 特殊疑问句通常降调；please 句尾要清楚但轻读。",
+      "notes": "No audio track; read the visible dialogue aloud. Sequence: ask → size → with milk → any sugar → three dollars → 'Here you go. Thanks!'. Slide 7 pulls out the size and sugar Q&A."
+    },
+    {
+      "slide": 7,
+      "short": "Page 7",
+      "t0": 20.8,
+      "t1": 24.2,
+      "talk": 2.1,
+      "role": "speaking",
+      "title": "Speaking Practice: size and sugar",
+      "say": [
+        "Take two questions from the conversation.",
+        "I point to a picture and ask; you answer fast.",
+        "Then you ask me."
+      ],
+      "ask": [
+        {
+          "q": "What size? Choose small.",
+          "wait": "Small, please."
+        },
+        {
+          "q": "What size? Choose medium.",
+          "wait": "Medium, please."
+        },
+        {
+          "q": "What size? Choose large.",
+          "wait": "Large, please."
+        },
+        {
+          "q": "Any sugar? Say yes.",
+          "wait": "Yes, please."
+        },
+        {
+          "q": "Any sugar? Say no.",
+          "wait": "No, thank you."
+        },
+        {
+          "q": "Point to the label over the white liquid. What is it?",
+          "wait": "Milk."
+        },
+        {
+          "q": "Which drink has the 'ice' label?",
+          "wait": "Green tea."
+        },
+        {
+          "q": "Now you ask me both questions.",
+          "wait": "What size? / Any sugar?"
+        }
+      ],
+      "ipa": [
+        [
+          "medium",
+          "/ˈmiːdiəm/"
+        ],
+        [
+          "large",
+          "/lɑːrdʒ/"
+        ],
+        [
+          "size",
+          "/saɪz/"
+        ]
+      ],
+      "cn": "",
+      "watch": "small / medium / large = 小/中/大杯。medium 三个音节；large 结尾 /dʒ/；别把 No, thank you. 说成 No, please.",
+      "notes": "Board: What size? → Small / Medium / Large, please. Any sugar? → Yes, please. / No, thank you. Drill with the six labels; student asks in round 2. Prepares slide 8's written labels."
+    },
+    {
+      "slide": 8,
+      "short": "Page 8",
+      "t0": 24.2,
+      "t1": 27.7,
+      "talk": 2.1,
+      "role": "practice",
+      "title": "Information: today's orders",
+      "say": [
+        "Now read three cup labels: Tom, Mia, Ken.",
+        "Each label has size + drink + add-in.",
+        "Answer the three questions under the cups."
+      ],
+      "ask": [
+        {
+          "q": "Read Tom's label.",
+          "wait": "Medium coffee with milk."
+        },
+        {
+          "q": "What does Tom want?",
+          "wait": "A medium coffee with milk."
+        },
+        {
+          "q": "Read Mia's label.",
+          "wait": "Small green tea with ice."
+        },
+        {
+          "q": "Who wants green tea?",
+          "wait": "Mia."
+        },
+        {
+          "q": "Read Ken's label.",
+          "wait": "Large black tea no sugar."
+        },
+        {
+          "q": "Does Ken want sugar?",
+          "wait": "No, he doesn't. / No sugar."
+        },
+        {
+          "q": "Which words from slide 7 appear again?",
+          "wait": "Medium, small, large, sugar."
+        }
+      ],
+      "ipa": [
+        [
+          "medium",
+          "/ˈmiːdiəm/"
+        ],
+        [
+          "sugar",
+          "/ˈʃʊɡər/"
+        ],
+        [
+          "wants",
+          "/wɑːnts/"
+        ]
+      ],
+      "cn": "no sugar = 不加糖；Does Ken want...? 简答用 No, he doesn't.",
+      "watch": "no sugar 前面不加 with；读标签重音在 size + drink：MEDIUM coffee / SMALL green tea / LARGE black tea。",
+      "notes": "Expected answers: 1. A medium coffee with milk. 2. Mia. 3. No, he doesn't / No, he wants large black tea no sugar. Board: Tom / Mia / Ken. Slide 9 turns these patterns into hidden orders."
+    },
+    {
+      "slide": 9,
+      "short": "Page 9",
+      "t0": 27.7,
+      "t1": 31.2,
+      "talk": 2.1,
+      "role": "speaking",
+      "title": "Role-play 1: find the hidden order",
+      "say": [
+        "Turn the labels into a guessing game.",
+        "You are B: choose one order, but don't say the number.",
+        "I am A: I ask, confirm, and guess. Then we swap."
+      ],
+      "ask": [
+        {
+          "q": "Choose one of the six orders silently. Ready?",
+          "wait": "OK, I chose one."
+        },
+        {
+          "q": "A starts: 'Hi, what would you like?' What do you answer?",
+          "wait": "Can I have a coffee / black tea / green tea, please?"
+        },
+        {
+          "q": "A asks 'What size?' Answer for your order.",
+          "wait": "Large / small / medium, please."
+        },
+        {
+          "q": "A asks 'Anything else?' Answer for your order.",
+          "wait": "With milk / with ice / with sugar / no sugar."
+        },
+        {
+          "q": "A checks: 'So, ______. Is that right?' What do you say?",
+          "wait": "Yes, that's right."
+        },
+        {
+          "q": "Now you be A. Ask me the first starter.",
+          "wait": "Hi, what would you like?"
+        },
+        {
+          "q": "Ask me size, then 'Anything else?'",
+          "wait": "What size? / Anything else?"
+        },
+        {
+          "q": "Confirm my order with 'So, ... Is that right?'",
+          "wait": "So, ... Is that right?"
+        }
+      ],
+      "ipa": [
+        [
+          "would",
+          "/wʊd/"
+        ],
+        [
+          "anything",
+          "/ˈeniθɪŋ/"
+        ],
+        [
+          "right",
+          "/raɪt/"
+        ]
+      ],
+      "cn": "Don't say the number = 别报序号；find the order = 通过提问问出对方点的单。",
+      "watch": "what would you like? 里 would /wʊd/ 常弱读；Anything else? 的 else 不加 -s；Is that right? 句尾升调表示确认。",
+      "notes": "Orders: ① coffee, large, with milk; ② black tea, small, with milk; ③ green tea, medium, with ice; ④ black tea, large, no sugar; ⑤ coffee, small, with sugar; ⑥ green tea, large, with sugar. 1-on-1: student = B first, then A. Board starters; reuse 'So, ... Is that right?' on slide 11."
+    },
+    {
+      "slide": 10,
+      "short": "Page 10",
+      "t0": 31.2,
+      "t1": 34.6,
+      "talk": 2.1,
+      "role": "speaking",
+      "title": "Role-play 2: no milk today",
+      "say": [
+        "Oh no! The cafe has no milk today.",
+        "You are B; I am A. Start with the starter.",
+        "Use the three hints to continue, then swap."
+      ],
+      "ask": [
+        {
+          "q": "B, order the first drink.",
+          "wait": "Can I have a coffee with milk, please?"
+        },
+        {
+          "q": "I say sorry. What do I say?",
+          "wait": "Sorry, we don't have milk."
+        },
+        {
+          "q": "B, order again with 'instead'. What is the frame?",
+          "wait": "Oh, OK. Can I have ______ instead?"
+        },
+        {
+          "q": "Choose a replacement from the six cards. What do you say?",
+          "wait": "Can I have a coffee with sugar / a green tea with ice instead?"
+        },
+        {
+          "q": "What do I answer?",
+          "wait": "Sure!"
+        },
+        {
+          "q": "B, close politely.",
+          "wait": "Thank you!"
+        },
+        {
+          "q": "Swap: you are the worker with no milk. What do you say?",
+          "wait": "Sorry, we don't have milk."
+        }
+      ],
+      "ipa": [
+        [
+          "instead",
+          "/ɪnˈsted/"
+        ],
+        [
+          "sorry",
+          "/ˈsɑːri/"
+        ],
+        [
+          "sure",
+          "/ʃʊr/"
+        ]
+      ],
+      "cn": "instead = 改点/作为替代；we don't have = 我们没有（今天没有）。",
+      "watch": "instead 重音在第二音节 /ɪnˈsted/；don't 结尾 /t/ 别吞掉；Can I have ___ instead? 句尾略升更礼貌。",
+      "notes": "Suggested exchange: B: Can I have a coffee with milk, please? A: Sorry, we don't have milk. B: Oh, OK. Can I have a coffee with sugar / a green tea with ice instead? A: Sure! B: Thank you! Keep the replacement from the six word cards. Leads into slide 11's full simulation."
+    },
+    {
+      "slide": 11,
+      "short": "Page 11",
+      "t0": 34.6,
+      "t1": 38.1,
+      "talk": 2.1,
+      "role": "speaking",
+      "title": "Cafe simulation: customer and worker",
+      "say": [
+        "Final speaking task: choose one cafe worker; the other is the customer.",
+        "In our class, you be the customer first, then we swap.",
+        "Combine size + drink + with add-in, then check the order."
+      ],
+      "ask": [
+        {
+          "q": "Pick a size: small, medium, or large?",
+          "wait": "Small / medium / large."
+        },
+        {
+          "q": "Pick a drink card.",
+          "wait": "Coffee / black tea / green tea."
+        },
+        {
+          "q": "Pick an add-in: milk, sugar, or ice?",
+          "wait": "Milk / sugar / ice."
+        },
+        {
+          "q": "Customer, say the whole line.",
+          "wait": "Can I have a medium green tea with ice, please?"
+        },
+        {
+          "q": "I am the worker. What do I say to check?",
+          "wait": "So, a medium green tea with ice. Is that right?"
+        },
+        {
+          "q": "Customer, confirm.",
+          "wait": "Yes, that's right."
+        },
+        {
+          "q": "Swap: I say 'Can I have a large coffee with sugar, please?' What do you check?",
+          "wait": "So, a large coffee with sugar. Is that right?"
+        },
+        {
+          "q": "What do I answer?",
+          "wait": "Yes, that's right."
+        }
+      ],
+      "ipa": [
+        [
+          "medium",
+          "/ˈmiːdiəm/"
+        ],
+        [
+          "large",
+          "/lɑːrdʒ/"
+        ],
+        [
+          "ice",
+          "/aɪs/"
+        ]
+      ],
+      "cn": "",
+      "watch": "check the order = 复述确认；说 a (size) drink，不是 a drink size：a large coffee ✅ / a coffee large ❌。with 后面选 milk / sugar / ice，不加 a。",
+      "notes": "Board: Can I have a (size) ___ with ___, please? / So, ___. Is that right? / Yes, that's right. Use the six cards on the right; run three rounds and swap roles. Combines slides 4-10."
+    },
+    {
+      "slide": 12,
+      "short": "Page 12",
+      "t0": 38.1,
+      "t1": 41.5,
+      "talk": 2.1,
+      "role": "review",
+      "title": "Review: two core forms and word bank",
+      "say": [
+        "Back to the two goals from slide 3.",
+        "Now I can ask and say these two lines.",
+        "Use the Words bank to fill line 1; answer line 2."
+      ],
+      "ask": [
+        {
+          "q": "Read line 1 with 'coffee'.",
+          "wait": "Can I have a coffee, please?"
+        },
+        {
+          "q": "Read line 1 with 'black tea'.",
+          "wait": "Can I have a black tea, please?"
+        },
+        {
+          "q": "Read line 1 with 'green tea'.",
+          "wait": "Can I have a green tea, please?"
+        },
+        {
+          "q": "Ask me line 2.",
+          "wait": "What size?"
+        },
+        {
+          "q": "Answer 'What size?' with all three sizes.",
+          "wait": "Small / Medium / Large, please."
+        },
+        {
+          "q": "Which Words bank items are drinks?",
+          "wait": "Coffee, black tea, green tea."
+        },
+        {
+          "q": "Which Words bank items are add-ins?",
+          "wait": "Milk, sugar, ice."
+        },
+        {
+          "q": "Goal check: can you order a drink? Take an order?",
+          "wait": "Yes, I can."
+        }
+      ],
+      "ipa": [
+        [
+          "please",
+          "/pliːz/"
+        ],
+        [
+          "size",
+          "/saɪz/"
+        ]
+      ],
+      "cn": "",
+      "watch": "Can I have a ___, please? 句尾 please 轻降；What size? 特殊疑问句降调；第一个空放饮品，加料词留给 with / no。",
+      "notes": "Expected fills: any drink word in 1; answer to 2: Small / Medium / Large, please. Tie back to slide 3 goals; praise before the closing slide."
+    },
+    {
+      "slide": 13,
+      "short": "Page 13",
+      "t0": 41.5,
+      "t1": 45,
+      "talk": 2.1,
+      "role": "close",
+      "title": "Closing: Upgrade Your English",
+      "say": [
+        "Last slide—no new language task.",
+        "Read the message over the dotted world map.",
+        "Today your journey started with cafe English."
+      ],
+      "ask": [
+        {
+          "q": "Read the first line.",
+          "wait": "Upgrade Your English."
+        },
+        {
+          "q": "Read the second line.",
+          "wait": "Upgrade Your Life!"
+        },
+        {
+          "q": "Read the arrow line.",
+          "wait": "Your English journey starts here."
+        },
+        {
+          "q": "What did you upgrade today?",
+          "wait": "I can order a drink / take an order."
+        },
+        {
+          "q": "Where could you use this English?",
+          "wait": "At a cafe / when traveling."
+        },
+        {
+          "q": "One last order for me, Thorne?",
+          "wait": "Can I have a ___, please?"
+        }
+      ],
+      "ipa": [
+        [
+          "upgrade",
+          "/ˈʌpɡreɪd/"
+        ],
+        [
+          "journey",
+          "/ˈdʒɜːrni/"
+        ]
+      ],
+      "cn": "Upgrade = 升级；journey = 旅程，这里指学习之路。",
+      "watch": "upgrade 重音在首音节 /ˈʌpɡreɪd/；journey 开头 /dʒ/ 不是 /j/；starts here 可轻轻连读。",
+      "notes": "No new task. Close with one student-produced 'Can I have a ___, please?' and specific praise; connect to the next lesson if appropriate."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TutorABC lessons">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#1450a8"/>
+  <rect x="12" y="16" width="40" height="34" rx="5" fill="#ffffff"/>
+  <rect x="12" y="16" width="40" height="8" rx="4" fill="#f0b429"/>
+  <rect x="19" y="11" width="4" height="10" rx="2" fill="#ffffff"/>
+  <rect x="41" y="11" width="4" height="10" rx="2" fill="#ffffff"/>
+  <circle cx="24" cy="33" r="3.4" fill="#1450a8"/>
+  <rect x="30" y="30" width="16" height="3" rx="1.5" fill="#1450a8"/>
+  <circle cx="24" cy="43" r="3.4" fill="#2f9e6f"/>
+  <rect x="30" y="40" width="16" height="3" rx="1.5" fill="#2f9e6f"/>
+</svg>

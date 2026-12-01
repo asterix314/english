@@ -1,0 +1,458 @@
+{
+  "meta": {
+    "title": "Speak Now 3 L6",
+    "sub": "The content is from Book 3 of Oxford Speak Now Lesson 6",
+    "student": "吴婉杏 / Almond",
+    "duration": 45,
+    "article": "",
+    "note": "Generated from the actual slides (two-pass: whole-lesson analysis, then per-slide writing) + teaching guides. talk = target minutes the student speaks on that page.",
+    "overview": "This lesson (Speak Now 3, Lesson 6) is built around the theme of rules — hostel/hotel rules, apartment building rules and classroom rules. Students learn vocabulary for facilities and rules (key, curfew, valuables, shared bathrooms, room service), then study and practise the language of permission and prohibition (can/can't, be allowed to / not allowed to, be permitted to, it's OK to). They listen to a front-desk conversation and a building-manager monologue about rules, and finish by negotiating a set of rules for their own English class, using the target structures to say what is and isn't allowed.",
+    "objectives": [
+      "Identify and categorise vocabulary related to accommodation rules and facilities (key, noise, pool, guests, shared bathrooms, health club, safe/valuables, curfew, members' discount, room service) and decide whether each rule belongs to a hotel, a youth hostel, or both.",
+      "Understand and complete a front-desk conversation between a hostel manager and a guest, then practise it in pairs and insert conversational responses in the right places.",
+      "Use the target structures for permission and prohibition accurately: can/can't, be allowed to / not allowed to, be permitted to, it's OK to, help yourself to.",
+      "Listen for specific information (topics and rules) in a monologue about a new apartment and record the rules for parking, guests, pets and parties.",
+      "Discuss and agree on a set of class rules in English, expressing what is allowed and what is not allowed, and reflect on the lesson's listening and conversation aims."
+    ],
+    "audioTracks": [
+      {
+        "page": 4,
+        "track": "CD1 17",
+        "purpose": "Listening 2A: a conversation at the youth hostel front desk between the manager and Jun; students listen for an important rule and what guests can do."
+      },
+      {
+        "page": 5,
+        "track": "CD1 17",
+        "purpose": "Same track replayed while students follow the transcript with gaps and fill in the missing manager/Jun lines."
+      },
+      {
+        "page": 8,
+        "track": "CD1 18",
+        "purpose": "Listening 4A/4B: Sandra talks to her building manager about her new apartment; students number the topics in order (parking, guests, pets, parties, curfew) and write one rule for each topic."
+      }
+    ]
+  },
+  "pages": [
+    {
+      "slide": 1,
+      "short": "Page 1",
+      "t0": 0,
+      "t1": 4.1,
+      "talk": 2.5,
+      "role": "warm-up",
+      "title": "Title slide — Speak Now 3, Lesson 6",
+      "say": [
+        "Hi Almond! Welcome back. Today we're talking about rules.",
+        "Look at the picture — a big river canyon. Very peaceful, right? Almost no rules out there!"
+      ],
+      "ask": [
+        {
+          "q": "Do you like places with lots of rules, or do you prefer to be free?",
+          "wait": "I prefer... / I don't mind rules because..."
+        },
+        {
+          "q": "Where do you meet the most rules in your daily life — home, school, or work?",
+          "wait": "At school / at home, because..."
+        }
+      ],
+      "ipa": [
+        [
+          "canyon",
+          "/ˈkænjən/"
+        ]
+      ],
+      "cn": "",
+      "watch": "Encourage a full sentence, not just 'school'.",
+      "notes": "Warm up 2–3 minutes only. Theme of the whole lesson: rules — hostel, apartment, classroom."
+    },
+    {
+      "slide": 2,
+      "short": "Page 2",
+      "t0": 4.1,
+      "t1": 8.2,
+      "talk": 2.5,
+      "role": "presentation",
+      "title": "Lesson menu — 'Here are some rules'",
+      "say": [
+        "Here's our plan for today. Two parts: listening for rules, and conversation — saying what is allowed and what is not allowed.",
+        "So today you'll learn how to say 'you can' and 'you can't' in several different ways."
+      ],
+      "ask": [
+        {
+          "q": "Before we start — what's one rule in this online classroom?",
+          "wait": "We can't be late. / We should speak English."
+        },
+        {
+          "q": "How many ways do you already know to say 'it's not allowed'?",
+          "wait": "can't / mustn't / not allowed to"
+        }
+      ],
+      "ipa": [],
+      "cn": "",
+      "watch": "",
+      "notes": "Boardwords: allowed / not allowed. Preview only — don't teach the grammar yet."
+    },
+    {
+      "slide": 3,
+      "short": "Page 3",
+      "t0": 8.2,
+      "t1": 12.3,
+      "talk": 2.5,
+      "role": "practice",
+      "title": "Vocabulary 1A — Hotel (H), Youth hostel (Y) or Both (B)",
+      "say": [
+        "Ten rules here. For each one, mark H for hotel, Y for youth hostel, or B for both.",
+        "Think about the key words: key, front desk, curfew, room service."
+      ],
+      "ask": [
+        {
+          "q": "Number 1: 'Leave the key at the front desk.' Hotel, hostel, or both?",
+          "wait": "H — hotel"
+        },
+        {
+          "q": "Number 2: 'No noise after midnight.' What do you think?",
+          "wait": "B — both"
+        },
+        {
+          "q": "Number 5: 'Shared bathrooms on each floor.' Where do you see that?",
+          "wait": "Y — youth hostel"
+        },
+        {
+          "q": "Number 10: 'Call 0 for room service.' H, Y or B?",
+          "wait": "H — hotel"
+        },
+        {
+          "q": "Which rule would you hate most as a guest?",
+          "wait": "The 11 p.m. curfew, because..."
+        },
+        {
+          "q": "1B: Tell me — where might you find a 'Kitchen for guests only' sign?",
+          "wait": "In a youth hostel, because guests cook together."
+        }
+      ],
+      "ipa": [
+        [
+          "curfew",
+          "/ˈkɜːfjuː/"
+        ],
+        [
+          "valuables",
+          "/ˈvæljuəblz/"
+        ],
+        [
+          "bathrooms",
+          "/ˈbɑːθruːmz/"
+        ],
+        [
+          "hostel",
+          "/ˈhɒstl/"
+        ]
+      ],
+      "cn": "curfew = 宵禁；valuables = 贵重物品；room service = 客房送餐",
+      "watch": "'curfew' stress on the first syllable. 'valuables' — three syllables, don't drop the /j/.",
+      "notes": "Answers: 1 H, 2 B, 3 H, 4 Y, 5 Y, 6 H, 7 H, 8 Y, 9 Y, 10 H. Accept B where the student justifies it — the reasoning matters more."
+    },
+    {
+      "slide": 4,
+      "short": "Page 4",
+      "t0": 12.3,
+      "t1": 16.4,
+      "talk": 2.5,
+      "role": "listening",
+      "title": "Conversation 2A — Listening (CD1 17)",
+      "say": [
+        "Now a conversation at a youth hostel front desk. The manager is talking to a guest called Jun.",
+        "I'll play the track once. Listen for two things only: one important rule, and what guests can do."
+      ],
+      "ask": [
+        {
+          "q": "Before listening — look at the picture. What's the guest holding? What does the manager wear?",
+          "wait": "A membership card / a name badge"
+        },
+        {
+          "q": "So what's the important rule, and what can guests do?",
+          "wait": "No noise after midnight; guests can use the kitchen and have tea in the lobby."
+        }
+      ],
+      "ipa": [
+        [
+          "membership",
+          "/ˈmembəʃɪp/"
+        ]
+      ],
+      "cn": "",
+      "watch": "",
+      "notes": "Play CD1 17 once. Gist only — no transcript yet. Answers: important rule = you can't make noise after midnight; guests can use the kitchen any time and help themselves to tea in the lobby all day."
+    },
+    {
+      "slide": 5,
+      "short": "Page 5",
+      "t0": 16.4,
+      "t1": 20.5,
+      "talk": 2.5,
+      "role": "listening",
+      "title": "Conversation 2A — Transcript with gaps (CD1 17)",
+      "say": [
+        "Now you can see the conversation, with four blanks.",
+        "Let's listen again and read at the same time. Don't fill anything yet — just follow."
+      ],
+      "ask": [
+        {
+          "q": "Who is speaking more, the manager or Jun? How do you know?",
+          "wait": "The manager — longer lines, giving information."
+        },
+        {
+          "q": "Read the manager's last line for me: 'Here is your key. ___' What would you say there?",
+          "wait": "Enjoy your stay."
+        }
+      ],
+      "ipa": [
+        [
+          "lobby",
+          "/ˈlɒbi/"
+        ]
+      ],
+      "cn": "",
+      "watch": "'help yourself to' — link the words smoothly: /help jɔːˈself tə/.",
+      "notes": "Play CD1 17 again while reading. Blanks are filled on slide 6. Leave them empty here."
+    },
+    {
+      "slide": 6,
+      "short": "Page 6",
+      "t0": 20.5,
+      "t1": 24.5,
+      "talk": 2.5,
+      "role": "speaking",
+      "title": "Conversation 2B — Insert the four sentences",
+      "say": [
+        "Here are the four missing sentences. Work out the best place for each one.",
+        "Think about who says it — Jun or the manager — and what comes right before."
+      ],
+      "ask": [
+        {
+          "q": "Sentence 4: 'That means no loud music.' Who says it, and after which line?",
+          "wait": "The manager, after 'You can't make noise after midnight.'"
+        },
+        {
+          "q": "Sentence 3: 'Be sure to keep it clean.' Where does that go?",
+          "wait": "The manager, after 'You're allowed to use the kitchen any time.'"
+        },
+        {
+          "q": "Sentence 2: 'Enjoy your stay.' — where?",
+          "wait": "The manager, at the very end, after 'Here is your key.'"
+        },
+        {
+          "q": "Now read the whole conversation with me — you be the manager, I'm Jun.",
+          "wait": "Role-play"
+        }
+      ],
+      "ipa": [
+        [
+          "allowed",
+          "/əˈlaʊd/"
+        ]
+      ],
+      "cn": "'That means...' = 也就是说",
+      "watch": "'allowed' ends in /d/, not /ɪd/. Contrast with 'aloud'.",
+      "notes": "Answers: Jun 'Oh, sure. I didn't know there were any rules.' / M: '...after midnight. That means no loud music.' / M: '...any time. Be sure to keep it clean.' / M: 'Here is your key. Enjoy your stay.' Then swap roles."
+    },
+    {
+      "slide": 7,
+      "short": "Page 7",
+      "t0": 24.5,
+      "t1": 28.6,
+      "talk": 2.5,
+      "role": "presentation",
+      "title": "Language Booster 3A/3B — Allowed and not allowed",
+      "say": [
+        "Here are the different ways to say the same idea. Left side: allowed. Right side: not allowed.",
+        "Notice: can, be allowed to, it's OK to, be permitted to. Same meaning, different formality."
+      ],
+      "ask": [
+        {
+          "q": "Which one sounds the most formal to you?",
+          "wait": "No one is permitted to have guests."
+        },
+        {
+          "q": "3B: Use the hostel rules box. You say an 'allowed' sentence, I'll say the 'not allowed' version — then swap.",
+          "wait": "You can have guests until 8 p.m. / You're not allowed to have guests after 8 p.m."
+        },
+        {
+          "q": "Now you do both sides for 'No loud music'.",
+          "wait": "You can't play loud music. / You're not allowed to play loud music."
+        },
+        {
+          "q": "And for 'Lights out by 10 p.m.'?",
+          "wait": "You're not allowed to have lights on after 10 p.m."
+        },
+        {
+          "q": "Is there a rule here you'd find hard to follow?",
+          "wait": "Lights out by 10 p.m., because I sleep late."
+        }
+      ],
+      "ipa": [
+        [
+          "permitted",
+          "/pəˈmɪtɪd/"
+        ],
+        [
+          "allowed",
+          "/əˈlaʊd/"
+        ]
+      ],
+      "cn": "be allowed to = 被允许做；be permitted to 更正式",
+      "watch": "After 'allowed to' use the base verb: 'allowed to use', never 'allowed to using'.",
+      "notes": "Boardwords: can / can't · be allowed to / not allowed to · it's OK to · be permitted to · help yourself to. Drill the two forms back-to-back for rhythm."
+    },
+    {
+      "slide": 8,
+      "short": "Page 8",
+      "t0": 28.6,
+      "t1": 32.7,
+      "talk": 2.5,
+      "role": "listening",
+      "title": "Listening 4A/4B — Sandra's new apartment (CD1 18)",
+      "say": [
+        "New situation: Sandra just moved into an apartment and talks to her building manager.",
+        "Part A: number the topics 1 to 4 in the order you hear them. There are five topics, so one is extra."
+      ],
+      "ask": [
+        {
+          "q": "Read the five topics for me: a to e.",
+          "wait": "parking, guests, pets, parties, curfew"
+        },
+        {
+          "q": "Which topic do you think she does NOT discuss? Guess first.",
+          "wait": "Maybe curfew — apartments usually don't have one."
+        },
+        {
+          "q": "Now, what rule did she hear about parking?",
+          "wait": "... (from the audio)"
+        },
+        {
+          "q": "And for guests, pets, parties? One rule each.",
+          "wait": "... (from the audio)"
+        },
+        {
+          "q": "4C: What rules do people have to follow in your neighbourhood?",
+          "wait": "No noise after 10 p.m. / No parking in front of the gate."
+        }
+      ],
+      "ipa": [
+        [
+          "neighbourhood",
+          "/ˈneɪbəhʊd/"
+        ],
+        [
+          "parties",
+          "/ˈpɑːtiz/"
+        ]
+      ],
+      "cn": "neighbourhood = 小区、街区",
+      "watch": "'parties' — /iz/ ending, not /z/.",
+      "notes": "Play CD1 18 twice: once for 4A (order), once for 4B (rules). The extra topic is the one never mentioned — confirm from the audio before telling her. Write her 4B answers on the board."
+    },
+    {
+      "slide": 9,
+      "short": "Page 9",
+      "t0": 32.7,
+      "t1": 36.8,
+      "talk": 2.5,
+      "role": "speaking",
+      "title": "Speak with Confidence — Our class rules",
+      "say": [
+        "Your turn. Look at this poster of class rules — some are funny, like 'arrive on time or pay a fine'.",
+        "Part A: what are you allowed to do in our English class?"
+      ],
+      "ask": [
+        {
+          "q": "What are you allowed to do in our English class? Use 'We're allowed to...'",
+          "wait": "We're allowed to use a dictionary app."
+        },
+        {
+          "q": "And what can't you do?",
+          "wait": "But we can't answer our phones."
+        },
+        {
+          "q": "Which rule on the poster do you agree with most? Which is too strict?",
+          "wait": "I agree with 'raise your hand' — too strict is the fine."
+        },
+        {
+          "q": "Part B: let's agree on five rules for our class. Start with mobile phones.",
+          "wait": "We're not allowed to use phones during class, but we can check messages in breaks."
+        },
+        {
+          "q": "Now homework and being on time.",
+          "wait": "Homework once a week. / You're not allowed to be late."
+        },
+        {
+          "q": "Last one — seating or dress code. Your choice.",
+          "wait": "We can sit with a different partner every day."
+        }
+      ],
+      "ipa": [
+        [
+          "dictionary",
+          "/ˈdɪkʃənri/"
+        ],
+        [
+          "behaviour",
+          "/bɪˈheɪvjə/"
+        ]
+      ],
+      "cn": "dress code = 着装要求；fine = 罚款",
+      "watch": "Push her to use three different structures: can't, not allowed to, not permitted to.",
+      "notes": "Write the 5 agreed rules on the board as a mini-poster. Free stage — let her talk, correct only at the end."
+    },
+    {
+      "slide": 10,
+      "short": "Page 10",
+      "t0": 36.8,
+      "t1": 40.9,
+      "talk": 2.5,
+      "role": "review",
+      "title": "Reflection — lesson menu revisited",
+      "say": [
+        "Let's look back at our plan. Did we cover everything?",
+        "Listening for rules — yes. Saying what's allowed and not allowed — yes."
+      ],
+      "ask": [
+        {
+          "q": "What's one new phrase you'll use this week?",
+          "wait": "You're not allowed to... / help yourself to..."
+        },
+        {
+          "q": "Which was harder for you today — the listening or the speaking?",
+          "wait": "The listening, because they spoke fast."
+        }
+      ],
+      "ipa": [],
+      "cn": "",
+      "watch": "",
+      "notes": "Check the aims were met. Note any weak point for the next lesson's warm-up."
+    },
+    {
+      "slide": 11,
+      "short": "Page 11",
+      "t0": 40.9,
+      "t1": 45,
+      "talk": 2.5,
+      "role": "close",
+      "title": "Goodbye and feedback",
+      "say": [
+        "Great job today, Almond — you used 'allowed to' and 'permitted to' really naturally.",
+        "See you next time! And don't forget to leave feedback for this lesson."
+      ],
+      "ask": [
+        {
+          "q": "Anything you want to review next class?",
+          "wait": "Maybe the listening part / more practice with 'permitted to'."
+        }
+      ],
+      "ipa": [],
+      "cn": "",
+      "watch": "",
+      "notes": "Remind her to leave lesson feedback."
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+:root{
+  color-scheme:light dark;
+  /* 主题变量：明暗两套，随系统 prefers-color-scheme 自动切换 */
+  --ink:#1a1a1a; --muted:#666; --line:#b8b8b8; --line2:#dcdcdc;
+  --bg:#f5f5f5; --card:#fff; --head:#8a8a8a; --head-dark:#6d6d6d;
+  --accent:#1565c0; --accent2:#0d47a1; --warn:#c62828; --ok:#2e7d32;
+  --on-accent:#fff;
+  --topbar-bg:#fff; --input-bg:#fff; --btn-bg:#fff; --btn-hover:#f0f0f0;
+  --table-head-bg:#f2f2f2; --table-subhead-bg:#fafafa; --lbl-cell-bg:#fcfcfc; --meta-row-bg:#fafafa;
+  --surface-alt:#fafafa; --tag-bg:#fcfcfc; --upgrade-bg:#fafafa;
+  --banner-light-bg:#e8e8e8; --banner-light-fg:#222;
+  --view-switch-bg:#e9e9e9; --view-btn-active-bg:#fff;
+  --adapt-box-bg:#f4f7fb; --adapt-box-border:#cfe0f2;
+  --preset-bg:#fff; --preset-hover:#eef4fb;
+  --gallery-nav-bg:#fff; --gallery-stage-bg:#eee; --thumb-bg:#eee;
+  --script-bg:#fff;
+  --comment-bg:#fffdf5; --comment-border:#e0c060;
+  --comment-ta-bg:#f7fbf7; --comment-ta-border:#7bb37b;
+  --chip-bg:#eef4fb; --chip-border:#cfe0f2;
+  --say-border:#b9cdf0;
+  --ask-bg:#eef6ee; --ask-border:#6aa36a; --ask-fg:#2e6b2e;
+  --cn-bg:#fff8e6; --cn-border:#e0b040;
+  --watch-bg:#fdeeee; --watch-border:#d06060;
+  --pair-bg:#f5f0fb; --pair-border:#9a7ac0;
+  --guide-bg:#f4f6f8; --guide-fg:#444; --guide-border:#8a8a8a;
+  --code-bg:#1e1e1e; --code-fg:#ddd;
+  --shadow:0 1px 3px rgba(0,0,0,.08);
+  --shadow-sticky:0 -8px 12px -6px rgba(0,0,0,.12);
+  --shadow-img:0 2px 10px rgba(0,0,0,.12);
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --ink:#e6e6e6; --muted:#9aa0a6; --line:#4a4a4a; --line2:#383838;
+    --bg:#161616; --card:#212121; --head:#5a5a5a; --head-dark:#3f3f3f;
+    --accent:#6ea8fe; --accent2:#8cbcff; --warn:#ff6b6b; --ok:#66bb6a;
+    --on-accent:#101418;
+    --topbar-bg:#1c1c1c; --input-bg:#2a2a2a; --btn-bg:#2a2a2a; --btn-hover:#363636;
+    --table-head-bg:#2b2b2b; --table-subhead-bg:#262626; --lbl-cell-bg:#262626; --meta-row-bg:#282828;
+    --surface-alt:#262626; --tag-bg:#2a2a2a; --upgrade-bg:#262626;
+    --banner-light-bg:#2b2b2b; --banner-light-fg:#e0e0e0;
+    --view-switch-bg:#242424; --view-btn-active-bg:#303030;
+    --adapt-box-bg:#1e2733; --adapt-box-border:#33455e;
+    --preset-bg:#2a2a2a; --preset-hover:#33445e;
+    --gallery-nav-bg:#2a2a2a; --gallery-stage-bg:#1a1a1a; --thumb-bg:#1f1f1f;
+    --script-bg:#1e1e1e;
+    --comment-bg:#3a3320; --comment-border:#b8963f;
+    --comment-ta-bg:#1f3323; --comment-ta-border:#5f9665;
+    --chip-bg:#1e2c3d; --chip-border:#31465f;
+    --say-border:#3d5678;
+    --ask-bg:#1e3323; --ask-border:#5f9665; --ask-fg:#a5d6a5;
+    --cn-bg:#3a3320; --cn-border:#b8963f;
+    --watch-bg:#3a2222; --watch-border:#b55c5c;
+    --pair-bg:#2e2540; --pair-border:#7d68a8;
+    --guide-bg:#262626; --guide-fg:#bdbdbd; --guide-border:#6a6a6a;
+    --code-bg:#0e0e0e; --code-fg:#ccc;
+    --shadow:0 1px 3px rgba(0,0,0,.5);
+    --shadow-sticky:0 -8px 12px -6px rgba(0,0,0,.6);
+    --shadow-img:0 2px 10px rgba(0,0,0,.5);
+  }
+}
+*{box-sizing:border-box}
+/* hidden 属性要能压住 display:flex 之类的规则，否则初始状态会漏出来 */
+[hidden]{display:none!important}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:14px/1.6 var(--font);
+}
+.topbar{
+  position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;
+  padding:10px 18px;background:var(--topbar-bg);border-bottom:1px solid var(--line2);
+}
+.brand{font-weight:700;font-size:15px}
+.spacer{flex:1}
+.state{font-size:12px;color:var(--muted)}
+.state.ok{color:var(--ok)}
+.state.bad{color:var(--warn)}
+
+.wrap{max-width:1180px;margin:0 auto;padding:16px 18px 80px}
+
+.panel{background:var(--card);border:1px solid var(--line2);border-radius:6px;margin-bottom:14px;padding:0 0 14px;overflow:hidden}
+.panel-head{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line2)}
+.panel-head h2{margin:0;font-size:15px;font-weight:700}
+.panel-head .btn{margin-left:auto}
+.panel > .row, .panel > table, .panel > .note, .panel > .client-head,
+.panel > .counter, .panel > .tags, .panel > .upgrade, .panel > textarea {margin-left:16px;margin-right:16px}
+
+.row{display:flex;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.row label{min-width:64px;font-weight:600;font-size:13px}
+.row select,.row input[type=text]{
+  padding:6px 9px;border:1px solid var(--line);border-radius:4px;font:13px var(--font);background:var(--input-bg);
+}
+.row select{min-width:420px;max-width:100%}
+.row input[type=text]{min-width:320px}
+.hint{font-size:12px;color:var(--muted)}
+
+.btn{
+  padding:6px 14px;border:1px solid var(--line);border-radius:4px;background:var(--btn-bg);
+  font:600 13px var(--font);cursor:pointer;color:var(--ink);
+}
+.btn:hover:not(:disabled){background:var(--btn-hover)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.primary:hover:not(:disabled){background:var(--accent2)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+
+/* 表格：模仿原站 */
+.banner{
+  margin:0;padding:8px 16px;background:var(--head);color:#fff;font-size:15px;
+  font-weight:700;text-align:center;letter-spacing:.02em;
+}
+.banner.dark{background:var(--head-dark)}
+.banner.light{
+  margin:14px 0 0;background:var(--banner-light-bg);color:var(--banner-light-fg);font-size:13px;font-weight:700;
+  border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);text-align:center;padding:7px 12px;
+}
+.note{margin-top:8px;font-size:12.5px;color:var(--muted);text-align:center}
+
+.form-table{width:calc(100% - 32px);border-collapse:collapse;margin-top:12px;font-size:13px}
+/* 评分表用固定布局：列宽只由 <colgroup> 决定，表头文字长短不再影响列宽，
+   这样表头的 "Outstanding/Excellent/..." 和每行的 radio 严格同列。 */
+.form-table.rating-table{table-layout:fixed}
+.form-table.rating-table .col-label{width:auto}
+.form-table.rating-table .col-meta{width:96px}
+.form-table.rating-table .col-rate{width:15%}
+.form-table th,.form-table td{border:1px solid var(--line);padding:7px 9px;text-align:center}
+.form-table th{background:var(--table-head-bg);font-weight:700;font-size:12.5px}
+.form-table thead .sub th{background:var(--table-subhead-bg);font-weight:600}
+.form-table td.lbl-cell{text-align:left;font-weight:600;background:var(--lbl-cell-bg)}
+.form-table td.muted{color:var(--muted);font-size:12px}
+.form-table tr[data-meta] td{background:var(--meta-row-bg);font-size:12.5px}
+
+/* 评分列对齐：表头 5 个评分名 + 每行 5 个独立单元格。
+   列宽由每张表里的 <colgroup> 固定（table-layout:fixed），
+   所以表头文字和下面的 radio 一定落在同一列上。
+   合并单元格（colspan=5）做不到这一点——它没有列宽概念。 */
+.radio-cell{text-align:center;vertical-align:middle;padding:7px 4px}
+.radio-cell label{display:flex;align-items:center;justify-content:center;margin:0}
+.radio-cell input{margin:0}
+.radio-cell[colspan]{text-align:left;padding-left:9px}
+
+.box-title{font-size:12.5px;font-weight:700;margin:10px 0 5px}
+textarea{
+  width:calc(100% - 32px);padding:8px 10px;border:1px solid var(--line);border-radius:4px;
+  font:13.5px/1.6 var(--font);resize:vertical;
+}
+#clientProgress{min-height:220px}
+.counter{font-size:12px;color:var(--muted);text-align:right;margin-top:4px}
+.counter.warn{color:var(--warn);font-weight:600}
+
+.client-head{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px;
+  padding:9px 12px;background:var(--surface-alt);border:1px solid var(--line2);border-radius:4px;font-size:13px;
+}
+.client-head label.inline{display:inline-flex;align-items:center;gap:4px;font-weight:400}
+.client-head label.red{color:var(--warn)}
+
+.tags{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px;margin-top:8px}
+.tags label{display:flex;align-items:flex-start;gap:6px;font-size:12.5px;padding:6px 8px;border:1px solid var(--line2);border-radius:4px;background:var(--tag-bg)}
+.tags input{margin-top:2px}
+
+.upgrade{display:flex;align-items:center;gap:16px;margin-top:12px;padding:9px 12px;background:var(--upgrade-bg);border:1px solid var(--line2);border-radius:4px;font-size:13px;flex-wrap:wrap}
+.upgrade label{display:inline-flex;align-items:center;gap:4px}
+
+/* 操作条吸底：必须是实心背景 + 上边阴影，
+   否则透明的 sticky 元素会盖住它下面的表格行（截图里 Participation 那行就被压掉了）。 */
+.actions{
+  display:flex;align-items:center;gap:10px;padding:12px 0;position:sticky;bottom:0;z-index:15;
+  background:var(--bg);box-shadow:var(--shadow-sticky);flex-wrap:wrap;
+}
+.output{
+  background:var(--code-bg);color:var(--code-fg);padding:14px;border-radius:6px;font:12px/1.6 ui-monospace,Consolas,monospace;
+  white-space:pre-wrap;word-break:break-word;max-height:420px;overflow:auto;
+}
+
+.context-body{padding:12px 16px;font-size:13px;line-height:1.7;max-height:520px;overflow:auto}
+.context-body h3{margin:14px 0 6px;font-size:13px;color:var(--accent2)}
+.context-body h3:first-child{margin-top:0}
+.context-body .note-item{background:var(--surface-alt);border-left:3px solid var(--line);padding:7px 10px;margin:6px 0;font-size:12.5px;white-space:pre-wrap}
+.context-body .comment{background:var(--comment-bg);border-left:3px solid var(--comment-border);padding:7px 10px;margin:6px 0;font-size:12.5px;white-space:pre-wrap}
+.context-body .tagline{color:var(--muted);font-size:12px}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+
+/* ---------- 学生信息页 ---------- */
+.student-body{padding:12px 16px;font-size:13px;line-height:1.7}
+.student-body h3{margin:14px 0 6px;font-size:13px;color:var(--accent2)}
+.student-body h3:first-child{margin-top:0}
+.student-body .kv{color:var(--muted);font-size:12.5px;margin-bottom:4px}
+.student-body .chip{display:inline-block;background:var(--chip-bg);border:1px solid var(--chip-border);border-radius:12px;padding:1px 9px;margin:2px 4px 2px 0;font-size:12px;color:var(--accent2)}
+.student-body .comment,.student-body .note-item{background:var(--comment-bg);border-left:3px solid var(--comment-border);padding:7px 10px;margin:6px 0;font-size:12.5px;white-space:pre-wrap}
+.student-body .comment.ta{background:var(--comment-ta-bg);border-left-color:var(--comment-ta-border)}
+.student-body .comment-head{font-weight:700;color:var(--muted);font-size:12px}
+.panel-head a.btn{text-decoration:none;line-height:1.6}
+.panel-head .hint{margin-left:auto;font-size:12px;color:var(--muted)}
+
+/* ---------- 视图切换：备课资料 / 课后报告 互斥 ---------- */
+.view-switch{display:flex;align-items:center;gap:6px;margin:4px 0 12px;padding:4px;background:var(--view-switch-bg);border-radius:7px}
+.view-btn{
+  padding:7px 24px;border:1px solid transparent;border-radius:5px;background:transparent;
+  font:600 14px var(--font);color:var(--muted);cursor:pointer;
+}
+.view-btn:hover{color:var(--ink)}
+.view-btn.active{background:var(--view-btn-active-bg);border-color:var(--line2);color:var(--accent);box-shadow:var(--shadow)}
+.view-switch .hint{margin-left:12px;font-size:12px;color:var(--muted)}
+.work-view{width:100%}
+/* 报告页顶部工具条：刷新 / AI 起草 */
+#reportToolbar{padding:8px 16px}
+#reportToolbar .row{margin-top:0}
+#reportToolbar .hint{font-size:12px;color:var(--muted)}
+
+/* ---------- 备课资料 tab view（统一高度，以课件为限） ---------- */
+.tab-head{justify-content:space-between}
+.tabs{display:flex;gap:4px}
+.tab{
+  padding:6px 16px;border:1px solid transparent;border-radius:5px;background:transparent;
+  font:600 13px var(--font);color:var(--muted);cursor:pointer;
+}
+.tab:hover{background:var(--btn-hover);color:var(--ink)}
+.tab.active{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.tab-content{position:relative}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+/* 三个 tab 共用同一高度：以课件内容所需高度为准，避免切 tab 时页面跳动 */
+/* 课件内容：图片 400 + meta ~34 + 缩略图 ~70 + guides ~310 ≈ 815 */
+#materialPanel .tab-content{height:815px;overflow:hidden}
+#tabStudent,#tabReviews{height:100%;overflow:auto}
+/* 课件 pane 自己用 flex 精确分配高度（图片区固定 + guides 固定），
+   外层不能再 overflow:auto —— 否则内容只要超出 1px 就冒出右侧滚动条。 */
+#tabCourseware{height:100%;overflow:hidden}
+/* 课件 pane：左幻灯片 / 右讲稿 并排，铺满 815px 容器 */
+.courseware-pane{display:none;flex-direction:column;padding:12px 16px}
+.courseware-pane.active{display:flex}
+.courseware-split{display:flex;gap:14px;flex:1;min-height:0}
+.courseware-slides{flex:1.25;min-width:0;display:flex;flex-direction:column}
+.courseware-script{flex:1;min-width:0;display:flex;flex-direction:column;border-left:1px solid var(--line2);padding-left:14px}
+.script-head{display:flex;align-items:center;gap:10px;font-weight:700;font-size:13px;color:var(--accent2);margin-bottom:6px}
+.script-head .btn{margin-left:auto;padding:3px 10px;font-size:12px}
+.adapt-box{background:var(--adapt-box-bg);border:1px solid var(--adapt-box-border);border-radius:5px;padding:8px;margin-bottom:8px}
+.adapt-presets{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px}
+.preset{padding:3px 9px;border:1px solid var(--chip-border);border-radius:12px;background:var(--preset-bg);color:var(--accent2);font:600 11.5px var(--font);cursor:pointer}
+.preset:hover{background:var(--preset-hover)}
+.preset.active{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.adapt-box textarea{width:100%;box-sizing:border-box;font:12.5px/1.5 var(--font);border:1px solid var(--line);border-radius:4px;padding:6px 8px;resize:vertical}
+.adapt-actions{display:flex;align-items:center;gap:10px;margin-top:6px}
+.adapt-actions .hint{flex:1;font-size:11.5px}
+.adapt-actions .btn{padding:4px 12px;font-size:12px}
+
+.gallery{display:flex;align-items:center;gap:10px;flex:1;min-height:0}
+.gallery-nav{
+  flex:0 0 44px;height:56px;border:1px solid var(--line);border-radius:6px;background:var(--gallery-nav-bg);
+  font-size:30px;line-height:1;color:var(--ink);cursor:pointer;
+}
+.gallery-nav:hover:not(:disabled){background:var(--btn-hover)}
+.gallery-nav:disabled{opacity:.35;cursor:not-allowed}
+/* 图片区高度自适应：吃掉 guides 固定高度之外的剩余空间，
+   这样无论容器多高都不会溢出、不会出现右侧滚动条。 */
+.gallery-stage{
+  flex:1;min-width:0;background:var(--gallery-stage-bg);border:1px solid var(--line2);border-radius:4px;
+  display:flex;align-items:center;justify-content:center;padding:6px;height:100%;overflow:hidden;
+}
+.gallery-stage img{max-width:100%;max-height:100%;width:auto;height:auto;display:block;box-shadow:var(--shadow-img)}
+.gallery-meta{display:flex;align-items:center;gap:12px;padding:8px 0 4px}
+.gallery-meta .hint{margin-right:auto}
+.gallery-thumbs{display:flex;gap:6px;padding:6px 0 10px;overflow-x:auto;flex-wrap:nowrap}
+.gallery-thumbs img{
+  flex:0 0 auto;width:76px;height:48px;object-fit:cover;border:2px solid transparent;
+  border-radius:4px;cursor:pointer;background:var(--thumb-bg);
+}
+.gallery-thumbs img.active{border-color:var(--accent)}
+.gallery-thumbs img:hover{border-color:var(--accent2)}
+/* ---------- Teacher Script（右侧逐页讲稿，填满右栏高度） ---------- */
+.script-body{
+  font-size:12.5px;line-height:1.6;overflow:auto;flex:1;min-height:0;
+  background:var(--script-bg);border:1px solid var(--line2);border-radius:4px;padding:10px 12px;
+}
+.script-body h4{margin:0 0 4px;font-size:13px;color:var(--accent2)}
+.script-body .script-meta{font-size:11.5px;color:var(--muted);margin-bottom:8px}
+.script-body .s-sec{margin:9px 0 2px;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--accent2)}
+.script-body .s-say{margin:2px 0;padding-left:9px;border-left:3px solid var(--say-border)}
+.script-body .s-ask{background:var(--ask-bg);border-left:3px solid var(--ask-border);border-radius:3px;padding:6px 9px;margin:4px 0}
+.script-body .s-ask b{display:block;color:var(--ask-fg)}
+.script-body .s-ask span{font-size:11.5px;color:var(--muted)}
+.script-body .s-cn{background:var(--cn-bg);border-left:3px solid var(--cn-border);padding:6px 9px;margin:4px 0}
+.script-body .s-ipa{margin:3px 0}
+.script-body .ipa-chip{
+  display:inline-block;background:var(--chip-bg);border:1px solid var(--chip-border);border-radius:11px;
+  padding:1px 9px;margin:2px 5px 2px 0;font-size:11.5px;color:var(--accent2);cursor:pointer;
+  font-family:ui-monospace,Consolas,monospace;
+}
+.script-body .s-watch{background:var(--watch-bg);border-left:3px solid var(--watch-border);padding:6px 9px;margin:4px 0}
+.script-body .s-pair{background:var(--pair-bg);border-left:3px solid var(--pair-border);padding:6px 9px;margin:4px 0}
+.script-body .s-notes{background:var(--surface-alt);border-left:3px solid var(--line);padding:6px 9px;margin:4px 0;white-space:pre-wrap}
+.script-body .guide-original{background:var(--guide-bg);border-left-color:var(--guide-border);color:var(--guide-fg)}
+.script-body .s-empty{color:var(--muted);font-size:12px;padding:12px 0}
+
+/* ---------- AI 调用监视器（浮窗） ---------- */
+.monitor-panel{
+  position:fixed;right:16px;top:56px;z-index:50;width:min(760px,calc(100vw - 32px));
+  max-height:calc(100vh - 76px);display:flex;flex-direction:column;
+  background:var(--card);border:1px solid var(--line2);border-radius:8px;
+  box-shadow:0 10px 40px rgba(0,0,0,.35);overflow:hidden;
+}
+.monitor-head{
+  display:flex;align-items:center;gap:10px;padding:8px 12px;flex-wrap:wrap;
+  border-bottom:1px solid var(--line2);background:var(--topbar-bg);
+}
+.monitor-head .spacer{flex:1}
+.monitor-head .btn{padding:3px 10px;font-size:12px}
+.monitor-body{overflow:auto;padding:8px 12px;font:12px/1.55 ui-monospace,Consolas,monospace}
+.monitor-entry{border:1px solid var(--line2);border-radius:6px;margin:0 0 10px;padding:8px 10px;background:var(--surface-alt)}
+.monitor-entry .meta{color:var(--muted);font-size:11.5px;margin-bottom:6px}
+.monitor-entry .badge{display:inline-block;padding:1px 7px;border-radius:10px;margin-right:6px;font-size:11px;font-weight:700}
+.monitor-entry .badge.call{background:var(--chip-bg);color:var(--accent2);border:1px solid var(--chip-border)}
+.monitor-entry .badge.result{background:var(--ask-bg);color:var(--ask-fg);border:1px solid var(--ask-border)}
+.monitor-entry .badge.err{background:var(--watch-bg);color:var(--warn);border:1px solid var(--watch-border)}
+.monitor-entry pre{margin:6px 0 0;white-space:pre-wrap;word-break:break-word;font:12px/1.5 ui-monospace,Consolas,monospace;color:var(--ink)}
+.monitor-part{margin:3px 0}
+.monitor-part .role{color:var(--accent2);font-weight:700}
+.monitor-part .txt{color:var(--ink)}
+
+/* ---------- 每页音频播放器 ---------- */
+.audio-bar{display:flex;align-items:center;gap:10px;padding:6px 0 4px}
+.audio-bar .audio-label{font-size:12px;font-weight:700;color:var(--accent2);white-space:nowrap}
+.audio-bar audio{flex:1;min-width:0;height:34px}

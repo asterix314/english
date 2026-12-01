@@ -1,0 +1,877 @@
+{
+  "meta": {
+    "title": "Games",
+    "sub": "A lesson containing vocabulary related to games. Learn how to say all your favorite games in this lesson,",
+    "student": "宁同学 / Ning",
+    "duration": 45,
+    "article": "",
+    "note": "Generated from the actual slides (two-pass: whole-lesson analysis, then per-slide writing) + teaching guides. talk = target minutes the student speaks on that page.",
+    "overview": "This lesson introduces the topic 'Games' and teaches six game-related nouns: jigsaw puzzle, dominoes, dice, chess, cards, and draughts. After an introduction that asks the student to listen to the consultant and repeat the new words, the deck presents each item with 'This is ...' or 'These are ...' sentences, then moves through two 'Match words with pictures' exercises into 'What is this?' / 'What are these?' full-sentence speaking prompts. The final outcome is that the student can recognize, match, and name all six games/items from pictures while choosing the correct singular/plural frame.",
+    "objectives": [
+      "Understand the lesson aim 'Today, we will play some games!' and follow 'Listen to the consultant and repeat the new words.'",
+      "Recognize and pronounce the six target vocabulary items: jigsaw puzzle, dominoes, dice, chess, cards, and draughts.",
+      "Use 'This is ...' for 'a jigsaw puzzle' and 'chess' and 'These are ...' for 'dominoes', 'dice', 'cards', and 'draughts'.",
+      "Match the printed words 'chess', 'dice', 'dominoes', 'draughts', 'jigsaw puzzle', and 'cards' to the correct pictures in the two-part matching exercise.",
+      "Answer 'What is this?' and 'What are these?' picture prompts in full sentences, e.g. 'This is a jigsaw puzzle.' / 'These are dominoes.', with attention to pronunciation and singular/plural grammar."
+    ],
+    "audioTracks": []
+  },
+  "pages": [
+    {
+      "slide": 1,
+      "short": "Page 1",
+      "t0": 0,
+      "t1": 2.6,
+      "talk": 1.6,
+      "role": "warm-up",
+      "title": "Games title with cards and pegs",
+      "say": [
+        "Hi Ning! Welcome to our first class.",
+        "Look: the title says Games.",
+        "I can see playing cards and red and blue game pegs.",
+        "Today we'll learn six game words; next slide tells us how."
+      ],
+      "ask": [
+        {
+          "q": "What is the title of today's lesson?",
+          "wait": "The title is Games."
+        },
+        {
+          "q": "What can you see in the photo? Answer in a full sentence.",
+          "wait": "I can see playing cards and red and blue game pegs."
+        },
+        {
+          "q": "Do you like games? Tell me in a full sentence.",
+          "wait": "Yes, I like games. / No, I don't like games much."
+        },
+        {
+          "q": "Can you say 'Games' with a clear final /z/?",
+          "wait": "Games, /ɡeɪmz/."
+        }
+      ],
+      "ipa": [
+        [
+          "games",
+          "/ɡeɪmz/"
+        ]
+      ],
+      "cn": "",
+      "watch": "games /ɡeɪmz/: final /z/; keep the plural sound.",
+      "notes": "Warm-up; use the photo to preview 'cards' on slide 7. Board: Games. First session: praise full sentences."
+    },
+    {
+      "slide": 2,
+      "short": "Page 2",
+      "t0": 2.6,
+      "t1": 5.3,
+      "talk": 1.6,
+      "role": "listening",
+      "title": "Introduction: play games and repeat new words",
+      "say": [
+        "Now the introduction.",
+        "Read the first line: 'Today, we will play some games!'",
+        "The second line says: 'Listen to the consultant and repeat the new words.'",
+        "No CD track is shown, so I'll model each word as it appears.",
+        "Listen, repeat, and use a full sentence.",
+        "Next slide gives us word number one."
+      ],
+      "ask": [
+        {
+          "q": "What will we do today?",
+          "wait": "Today, we will play some games."
+        },
+        {
+          "q": "What should you do when you hear a new word?",
+          "wait": "Listen and repeat it."
+        },
+        {
+          "q": "Can you say the first line with me?",
+          "wait": "Today, we will play some games!"
+        },
+        {
+          "q": "Can you read the second line?",
+          "wait": "Listen to the consultant and repeat the new words."
+        },
+        {
+          "q": "Are you ready for the first new word?",
+          "wait": "Yes, I'm ready."
+        }
+      ],
+      "ipa": [
+        [
+          "consultant",
+          "/kənˈsʌltənt/"
+        ],
+        [
+          "repeat",
+          "/rɪˈpiːt/"
+        ]
+      ],
+      "cn": "consultant 这里指老师；repeat = 跟读。",
+      "watch": "consultant stress is on the second syllable; repeat has long /iː/. Listen for This is / These are on slides 3-8.",
+      "notes": "No CD/track number is shown and no transcript is provided. Teacher/consultant models the six words on slides 3-8; listen for each word and the This is / These are frame. Expected: Today, we will play some games! / Listen and repeat. Board: Listen + repeat."
+    },
+    {
+      "slide": 3,
+      "short": "Page 3",
+      "t0": 5.3,
+      "t1": 7.9,
+      "talk": 1.6,
+      "role": "presentation",
+      "title": "This is a jigsaw puzzle",
+      "say": [
+        "First word: a jigsaw puzzle.",
+        "The picture is nearly finished, with loose white pieces on blue.",
+        "Listen: 'This is a jigsaw puzzle.'",
+        "Your turn: use the whole sentence.",
+        "This is our singular frame before the next plural word."
+      ],
+      "ask": [
+        {
+          "q": "What is this?",
+          "wait": "This is a jigsaw puzzle."
+        },
+        {
+          "q": "What word comes before 'jigsaw puzzle'?",
+          "wait": "a."
+        },
+        {
+          "q": "Can you say 'jigsaw' slowly?",
+          "wait": "jig-saw, /ˈdʒɪɡsɔː/."
+        },
+        {
+          "q": "What colour is the space with the loose pieces?",
+          "wait": "Blue."
+        },
+        {
+          "q": "Now say the full sentence again, please.",
+          "wait": "This is a jigsaw puzzle."
+        }
+      ],
+      "ipa": [
+        [
+          "jigsaw",
+          "/ˈdʒɪɡsɔː/"
+        ],
+        [
+          "puzzle",
+          "/ˈpʌzəl/"
+        ]
+      ],
+      "cn": "This is a... = 这是一个……；a 不能丢。",
+      "watch": "jigsaw starts /dʒ/, not /d/; puzzle has /ʌ/ and /z/. Keep a for the singular count noun.",
+      "notes": "Expected answer: This is a jigsaw puzzle. Board: This is a ___. Compare with slide 4 These are."
+    },
+    {
+      "slide": 4,
+      "short": "Page 4",
+      "t0": 7.9,
+      "t1": 10.6,
+      "talk": 1.6,
+      "role": "presentation",
+      "title": "These are dominoes",
+      "say": [
+        "Now more than one.",
+        "These black tiles are falling in a line.",
+        "Read: 'These are dominoes.'",
+        "Same plural frame will help with dice next.",
+        "Say it after me, then by yourself."
+      ],
+      "ask": [
+        {
+          "q": "What are these?",
+          "wait": "These are dominoes."
+        },
+        {
+          "q": "Is this one domino or many dominoes?",
+          "wait": "Many dominoes."
+        },
+        {
+          "q": "Which two words show plural?",
+          "wait": "These are / dominoes."
+        },
+        {
+          "q": "Can you describe the picture in one full sentence?",
+          "wait": "These are black dominoes."
+        },
+        {
+          "q": "Say the target sentence once more.",
+          "wait": "These are dominoes."
+        }
+      ],
+      "ipa": [
+        [
+          "dominoes",
+          "/ˈdɒmɪnəʊz/"
+        ]
+      ],
+      "cn": "These are... = 这些是……；复数用 are。",
+      "watch": "dominoes: stress first syllable, ends /nəʊz/; These are, not This is.",
+      "notes": "Expected answer: These are dominoes. Board: These are ___. Contrast slide 3; preview slide 5 dice."
+    },
+    {
+      "slide": 5,
+      "short": "Page 5",
+      "t0": 10.6,
+      "t1": 13.2,
+      "talk": 1.6,
+      "role": "presentation",
+      "title": "These are dice",
+      "say": [
+        "Next: two white dice with black dots.",
+        "The slide says 'These are dice.'",
+        "Same plural frame as dominoes.",
+        "Next slide goes back to 'This is'.",
+        "Your turn."
+      ],
+      "ask": [
+        {
+          "q": "What are these?",
+          "wait": "These are dice."
+        },
+        {
+          "q": "How many dice can you see?",
+          "wait": "Two dice."
+        },
+        {
+          "q": "Dice or dominoes?",
+          "wait": "Dice."
+        },
+        {
+          "q": "Why do we say 'These are' here?",
+          "wait": "Because there are two / plural."
+        },
+        {
+          "q": "Say the whole sentence with /daɪs/.",
+          "wait": "These are dice."
+        }
+      ],
+      "ipa": [
+        [
+          "dice",
+          "/daɪs/"
+        ]
+      ],
+      "cn": "dice 在这里是复数；不要说 a dice。",
+      "watch": "dice /daɪs/ rhymes with ice, not /dɪs/; no article a.",
+      "notes": "Expected answer: These are dice. Board: dice = plural here. Next: This is chess."
+    },
+    {
+      "slide": 6,
+      "short": "Page 6",
+      "t0": 13.2,
+      "t1": 15.9,
+      "talk": 1.6,
+      "role": "presentation",
+      "title": "This is chess",
+      "say": [
+        "Back to a game name.",
+        "A hand is moving a white chess piece.",
+        "The sentence is 'This is chess.'",
+        "Notice: no 'a' before chess.",
+        "After this, plural again for cards."
+      ],
+      "ask": [
+        {
+          "q": "What is this?",
+          "wait": "This is chess."
+        },
+        {
+          "q": "Do we say 'This is a chess'?",
+          "wait": "No. This is chess."
+        },
+        {
+          "q": "What is the hand holding?",
+          "wait": "A white chess piece."
+        },
+        {
+          "q": "Is the frame singular or plural?",
+          "wait": "Singular / This is."
+        },
+        {
+          "q": "Say the sentence with /tʃes/.",
+          "wait": "This is chess."
+        }
+      ],
+      "ipa": [
+        [
+          "chess",
+          "/tʃes/"
+        ]
+      ],
+      "cn": "chess 是游戏名，前面不加 a。",
+      "watch": "chess /tʃes/ starts /tʃ/, not /ʃ/; no article: This is chess, not This is a chess.",
+      "notes": "Expected answer: This is chess. Board: This is + game name; contrast slide 3 a jigsaw puzzle. Preview slide 7 These are cards."
+    },
+    {
+      "slide": 7,
+      "short": "Page 7",
+      "t0": 15.9,
+      "t1": 18.5,
+      "talk": 1.6,
+      "role": "presentation",
+      "title": "These are cards",
+      "say": [
+        "Now plural again.",
+        "A fan of playing cards: A, K, Q, J, 10 of spades.",
+        "Read: 'These are cards.'",
+        "One more new word after this.",
+        "Give me the full sentence."
+      ],
+      "ask": [
+        {
+          "q": "What are these?",
+          "wait": "These are cards."
+        },
+        {
+          "q": "What letters and number can you see?",
+          "wait": "A, K, Q, J, and 10."
+        },
+        {
+          "q": "One card or many cards?",
+          "wait": "Many cards."
+        },
+        {
+          "q": "Which frame do we need?",
+          "wait": "These are ..."
+        },
+        {
+          "q": "Say it again with a clear final /dz/.",
+          "wait": "These are cards."
+        }
+      ],
+      "ipa": [
+        [
+          "cards",
+          "/kɑːdz/"
+        ]
+      ],
+      "cn": "",
+      "watch": "cards /kɑːdz/: final /dz/, not /ts/; These are + plural.",
+      "notes": "Expected answer: These are cards. Board: These are ___. Optional extra if time: spades = 黑桃. The fan echoes slide 1."
+    },
+    {
+      "slide": 8,
+      "short": "Page 8",
+      "t0": 18.5,
+      "t1": 21.2,
+      "talk": 1.6,
+      "role": "presentation",
+      "title": "These are draughts",
+      "say": [
+        "Last new word!",
+        "Round black and wooden pieces on a blue-and-white checkered board.",
+        "The slide says 'These are draughts.'",
+        "All six words are here; next we match them.",
+        "Try the tricky ending, then the full sentence."
+      ],
+      "ask": [
+        {
+          "q": "What are these?",
+          "wait": "These are draughts."
+        },
+        {
+          "q": "What colours are the pieces?",
+          "wait": "Black and light brown / wooden."
+        },
+        {
+          "q": "What does the board look like?",
+          "wait": "Blue-and-white checkered squares."
+        },
+        {
+          "q": "Is the word singular or plural?",
+          "wait": "Plural: These are draughts."
+        },
+        {
+          "q": "Can you say 'draughts' slowly?",
+          "wait": "draughts, /drɑːfts/."
+        },
+        {
+          "q": "Now the whole sentence, please.",
+          "wait": "These are draughts."
+        }
+      ],
+      "ipa": [
+        [
+          "draughts",
+          "/drɑːfts/"
+        ]
+      ],
+      "cn": "draughts：英式说法，西洋跳棋；美式常说 checkers。",
+      "watch": "draughts /drɑːfts/: 'gh' = /f/, ending /fts/; keep plural These are.",
+      "notes": "Expected answer: These are draughts. Board: draughts (UK) / checkers (US optional). All six presented; next: matching."
+    },
+    {
+      "slide": 9,
+      "short": "Page 9",
+      "t0": 21.2,
+      "t1": 23.8,
+      "talk": 1.6,
+      "role": "practice",
+      "title": "Match 1-3: chess, dice, dominoes",
+      "say": [
+        "We've met all six words.",
+        "Now match words with pictures, part one.",
+        "Say each word, then point to its picture.",
+        "Use full sentences; part two is next."
+      ],
+      "ask": [
+        {
+          "q": "What is number 1?",
+          "wait": "Number 1 is chess."
+        },
+        {
+          "q": "Which picture shows chess?",
+          "wait": "The middle picture, with a hand moving a white chess piece."
+        },
+        {
+          "q": "What is number 2?",
+          "wait": "Number 2 is dice."
+        },
+        {
+          "q": "Which picture shows dice?",
+          "wait": "The bottom picture, two white dice."
+        },
+        {
+          "q": "What is number 3?",
+          "wait": "Number 3 is dominoes."
+        },
+        {
+          "q": "Which picture shows dominoes?",
+          "wait": "The top picture, falling black dominoes."
+        },
+        {
+          "q": "Can you give all three matches in one turn?",
+          "wait": "1-middle chess; 2-bottom dice; 3-top dominoes."
+        }
+      ],
+      "ipa": [
+        [
+          "chess",
+          "/tʃes/"
+        ],
+        [
+          "dice",
+          "/daɪs/"
+        ],
+        [
+          "dominoes",
+          "/ˈdɒmɪnəʊz/"
+        ]
+      ],
+      "cn": "Match = 配对；top / middle / bottom = 上 / 中 / 下。",
+      "watch": "Correct /tʃ/ in chess, /aɪ/ in dice, and final /əʊz/ in dominoes while matching.",
+      "notes": "Answer key: 1 → middle (chess); 2 → bottom (dice); 3 → top (dominoes). Board: 1-M, 2-B, 3-T. Part two on slide 10."
+    },
+    {
+      "slide": 10,
+      "short": "Page 10",
+      "t0": 23.8,
+      "t1": 26.5,
+      "talk": 1.6,
+      "role": "practice",
+      "title": "Match 4-6: draughts, jigsaw puzzle, cards",
+      "say": [
+        "Part two: items 4, 5, 6.",
+        "Same job: word to picture.",
+        "This time say the frame too: 'This is...' or 'These are...'.",
+        "Then we'll use the pictures for speaking."
+      ],
+      "ask": [
+        {
+          "q": "What is number 4?",
+          "wait": "Number 4 is draughts."
+        },
+        {
+          "q": "Which picture shows draughts?",
+          "wait": "The bottom picture, round pieces on a checkered board."
+        },
+        {
+          "q": "What is number 5?",
+          "wait": "Number 5 is a jigsaw puzzle."
+        },
+        {
+          "q": "Which picture shows the jigsaw puzzle?",
+          "wait": "The middle picture, white pieces on blue."
+        },
+        {
+          "q": "What is number 6?",
+          "wait": "Number 6 is cards."
+        },
+        {
+          "q": "Which picture shows cards?",
+          "wait": "The top picture, the fan of playing cards."
+        },
+        {
+          "q": "Which of these use 'These are'?",
+          "wait": "Draughts and cards; jigsaw puzzle uses 'This is a...'."
+        },
+        {
+          "q": "Can you say all three matches?",
+          "wait": "4-bottom draughts; 5-middle jigsaw puzzle; 6-top cards."
+        }
+      ],
+      "ipa": [
+        [
+          "draughts",
+          "/drɑːfts/"
+        ],
+        [
+          "jigsaw",
+          "/ˈdʒɪɡsɔː/"
+        ],
+        [
+          "puzzle",
+          "/ˈpʌzəl/"
+        ],
+        [
+          "cards",
+          "/kɑːdz/"
+        ]
+      ],
+      "cn": "",
+      "watch": "draughts /drɑːfts/, jigsaw /ˈdʒɪɡsɔː/, cards /kɑːdz/; keep a before jigsaw puzzle if using the sentence frame.",
+      "notes": "Answer key: 4 → bottom (draughts); 5 → middle (jigsaw puzzle); 6 → top (cards). Board: 4-B, 5-M, 6-T. Next: What is this? / What are these?"
+    },
+    {
+      "slide": 11,
+      "short": "Page 11",
+      "t0": 26.5,
+      "t1": 29.1,
+      "talk": 1.6,
+      "role": "speaking",
+      "title": "What is this? jigsaw puzzle",
+      "say": [
+        "Now no word list, just the picture.",
+        "Read the question: 'What is this?'",
+        "The answer starts 'This is ...'",
+        "Please give me a complete sentence.",
+        "Next we'll try a plural question."
+      ],
+      "ask": [
+        {
+          "q": "What is this?",
+          "wait": "This is a jigsaw puzzle."
+        },
+        {
+          "q": "Which word must come before 'jigsaw puzzle'?",
+          "wait": "a."
+        },
+        {
+          "q": "Is the answer 'This is...' or 'These are...'?",
+          "wait": "This is ..."
+        },
+        {
+          "q": "Can you say it again slowly and clearly?",
+          "wait": "This is a jigsaw puzzle."
+        },
+        {
+          "q": "What helped you remember it from slide 3?",
+          "wait": "The white puzzle with loose pieces on blue."
+        }
+      ],
+      "ipa": [
+        [
+          "jigsaw",
+          "/ˈdʒɪɡsɔː/"
+        ],
+        [
+          "puzzle",
+          "/ˈpʌzəl/"
+        ]
+      ],
+      "cn": "",
+      "watch": "Full sentence, not just the noun: This is a jigsaw puzzle. Keep /dʒ/ and article a.",
+      "notes": "Expected answer: This is a jigsaw puzzle. Board: What is this? → This is a ___. Recast one-word answers into full sentences."
+    },
+    {
+      "slide": 12,
+      "short": "Page 12",
+      "t0": 29.1,
+      "t1": 31.8,
+      "talk": 1.6,
+      "role": "speaking",
+      "title": "What are these? dominoes",
+      "say": [
+        "Slide 11 was singular; this one is plural.",
+        "Ask the question on the slide.",
+        "Finish the frame with the falling black tiles.",
+        "Full sentence, please.",
+        "Keep this frame for dice next."
+      ],
+      "ask": [
+        {
+          "q": "What are these?",
+          "wait": "These are dominoes."
+        },
+        {
+          "q": "Why not 'What is this?'",
+          "wait": "There are many dominoes / plural."
+        },
+        {
+          "q": "Which word changes from 'is' to 'are'?",
+          "wait": "are."
+        },
+        {
+          "q": "Can you name the picture in a full sentence?",
+          "wait": "These are dominoes."
+        },
+        {
+          "q": "Say it once more with /ˈdɒmɪnəʊz/.",
+          "wait": "These are dominoes."
+        }
+      ],
+      "ipa": [
+        [
+          "dominoes",
+          "/ˈdɒmɪnəʊz/"
+        ]
+      ],
+      "cn": "",
+      "watch": "Use are, not is; dominoes ends /nəʊz/; don't drop the plural ending.",
+      "notes": "Expected answer: These are dominoes. Board: What are these? → These are ___. Contrast slide 11; preview slide 13."
+    },
+    {
+      "slide": 13,
+      "short": "Page 13",
+      "t0": 31.8,
+      "t1": 34.4,
+      "talk": 1.6,
+      "role": "speaking",
+      "title": "What are these? dice",
+      "say": [
+        "Keep the plural frame.",
+        "Two white dice, black dots.",
+        "Ask me, then answer me.",
+        "I'll listen for /daɪs/.",
+        "After this, switch back to 'What is this?'."
+      ],
+      "ask": [
+        {
+          "q": "What are these?",
+          "wait": "These are dice."
+        },
+        {
+          "q": "How many dice do you see?",
+          "wait": "Two dice."
+        },
+        {
+          "q": "Dice or dominoes?",
+          "wait": "Dice."
+        },
+        {
+          "q": "Do we need 'a' before dice here?",
+          "wait": "No. These are dice."
+        },
+        {
+          "q": "Can you say the full sentence with the /aɪ/ sound?",
+          "wait": "These are dice."
+        }
+      ],
+      "ipa": [
+        [
+          "dice",
+          "/daɪs/"
+        ]
+      ],
+      "cn": "",
+      "watch": "dice /daɪs/, not /dɪs/; These are + plural, no a.",
+      "notes": "Expected answer: These are dice. Board: dice = plural here. Next slide: singular chess."
+    },
+    {
+      "slide": 14,
+      "short": "Page 14",
+      "t0": 34.4,
+      "t1": 37.1,
+      "talk": 1.6,
+      "role": "speaking",
+      "title": "What is this? chess",
+      "say": [
+        "Now switch back.",
+        "The hand and chess pieces are here again.",
+        "Read: 'What is this?' / 'This is...'",
+        "Remember the no-'a' rule.",
+        "Cards will bring back 'These are' next."
+      ],
+      "ask": [
+        {
+          "q": "What is this?",
+          "wait": "This is chess."
+        },
+        {
+          "q": "Should we say 'This is a chess'?",
+          "wait": "No. This is chess."
+        },
+        {
+          "q": "What is the hand moving?",
+          "wait": "A white chess piece."
+        },
+        {
+          "q": "Which frame from slide 13 do we stop using?",
+          "wait": "These are / What are these."
+        },
+        {
+          "q": "Say the full answer with /tʃes/.",
+          "wait": "This is chess."
+        }
+      ],
+      "ipa": [
+        [
+          "chess",
+          "/tʃes/"
+        ]
+      ],
+      "cn": "",
+      "watch": "/tʃ/ at the start of chess; no article a; This is, not These are.",
+      "notes": "Expected answer: This is chess. Board: This is + game name. Contrast slide 13; preview slide 15."
+    },
+    {
+      "slide": 15,
+      "short": "Page 15",
+      "t0": 37.1,
+      "t1": 39.7,
+      "talk": 1.6,
+      "role": "speaking",
+      "title": "What are these? cards",
+      "say": [
+        "Plural again.",
+        "The fan of spades cards from slide 7 is back.",
+        "Use the question and the frame.",
+        "Tell me in one full sentence.",
+        "One last picture after this."
+      ],
+      "ask": [
+        {
+          "q": "What are these?",
+          "wait": "These are cards."
+        },
+        {
+          "q": "What letters and number can you read on the cards?",
+          "wait": "A, K, Q, J, and 10."
+        },
+        {
+          "q": "One card or many cards?",
+          "wait": "Many cards."
+        },
+        {
+          "q": "Which verb goes with 'These'?",
+          "wait": "are."
+        },
+        {
+          "q": "Say the full sentence with the final /dz/.",
+          "wait": "These are cards."
+        }
+      ],
+      "ipa": [
+        [
+          "cards",
+          "/kɑːdz/"
+        ]
+      ],
+      "cn": "",
+      "watch": "cards /kɑːdz/ ends /dz/; These are, not This is.",
+      "notes": "Expected answer: These are cards. Board: These are ___. Optional extra: spades = 黑桃. Preview final draughts."
+    },
+    {
+      "slide": 16,
+      "short": "Page 16",
+      "t0": 39.7,
+      "t1": 42.4,
+      "talk": 1.6,
+      "role": "speaking",
+      "title": "What are these? draughts",
+      "say": [
+        "Last speaking picture!",
+        "Round pieces on the blue-and-white board.",
+        "Ask the question yourself first.",
+        "Then finish 'These are ...' with our trickiest word.",
+        "Then we'll close."
+      ],
+      "ask": [
+        {
+          "q": "What are these?",
+          "wait": "These are draughts."
+        },
+        {
+          "q": "Can you ask me the question first?",
+          "wait": "What are these?"
+        },
+        {
+          "q": "What colours are the pieces?",
+          "wait": "Black and light brown / wooden."
+        },
+        {
+          "q": "Is 'draughts' singular or plural here?",
+          "wait": "Plural."
+        },
+        {
+          "q": "Say 'draughts' slowly.",
+          "wait": "/drɑːfts/."
+        },
+        {
+          "q": "Now give me the whole sentence.",
+          "wait": "These are draughts."
+        }
+      ],
+      "ipa": [
+        [
+          "draughts",
+          "/drɑːfts/"
+        ]
+      ],
+      "cn": "",
+      "watch": "draughts /drɑːfts/: gh = /f/, final /fts/; keep These are.",
+      "notes": "Expected answer: These are draughts. Board: These are ___. All six reviewed; close on slide 17."
+    },
+    {
+      "slide": 17,
+      "short": "Page 17",
+      "t0": 42.4,
+      "t1": 45,
+      "talk": 1.6,
+      "role": "close",
+      "title": "Thank you and feedback reminder",
+      "say": [
+        "Great work, Ning! You named all six items in full sentences.",
+        "The slide says 'Thank you.'",
+        "It also says: 'Don't forget to leave your feedback for this session.'",
+        "And: 'See you next time.'"
+      ],
+      "ask": [
+        {
+          "q": "Can you name all six words from today?",
+          "wait": "A jigsaw puzzle, dominoes, dice, chess, cards, draughts."
+        },
+        {
+          "q": "Which frame do we use for one thing?",
+          "wait": "This is ..."
+        },
+        {
+          "q": "Which frame do we use for more than one?",
+          "wait": "These are ..."
+        },
+        {
+          "q": "What should you leave after the session?",
+          "wait": "Feedback for this session."
+        },
+        {
+          "q": "Can you say 'See you next time'?",
+          "wait": "See you next time."
+        }
+      ],
+      "ipa": [
+        [
+          "feedback",
+          "/ˈfiːdbæk/"
+        ],
+        [
+          "session",
+          "/ˈseʃən/"
+        ]
+      ],
+      "cn": "feedback = 课后反馈；session = 这节课。",
+      "watch": "feedback: stress on /ˈfiːd-/; thank you starts /θ/, not /s/.",
+      "notes": "Closing recap: This is a jigsaw puzzle / This is chess; These are dominoes / dice / cards / draughts. Remind the new student to leave feedback; praise full sentences."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "sessionSn": "2026120111466029",
+  "materialId": "1272259",
+  "title": "[Personalized] Ordering Coffee (A1)",
+  "description": "Get your coffee order right every time! Practice ordering drinks and answering the barista's questions.",
+  "slides": [
+    {
+      "page": 1,
+      "url": "/tutorabc-report/data/2026120111466029/slide-01.jpg"
+    },
+    {
+      "page": 2,
+      "url": "/tutorabc-report/data/2026120111466029/slide-02.jpg"
+    },
+    {
+      "page": 3,
+      "url": "/tutorabc-report/data/2026120111466029/slide-03.jpg"
+    },
+    {
+      "page": 4,
+      "url": "/tutorabc-report/data/2026120111466029/slide-04.jpg"
+    },
+    {
+      "page": 5,
+      "url": "/tutorabc-report/data/2026120111466029/slide-05.jpg"
+    },
+    {
+      "page": 6,
+      "url": "/tutorabc-report/data/2026120111466029/slide-06.jpg"
+    },
+    {
+      "page": 7,
+      "url": "/tutorabc-report/data/2026120111466029/slide-07.jpg"
+    },
+    {
+      "page": 8,
+      "url": "/tutorabc-report/data/2026120111466029/slide-08.jpg"
+    },
+    {
+      "page": 9,
+      "url": "/tutorabc-report/data/2026120111466029/slide-09.jpg"
+    },
+    {
+      "page": 10,
+      "url": "/tutorabc-report/data/2026120111466029/slide-10.jpg"
+    },
+    {
+      "page": 11,
+      "url": "/tutorabc-report/data/2026120111466029/slide-11.jpg"
+    },
+    {
+      "page": 12,
+      "url": "/tutorabc-report/data/2026120111466029/slide-12.jpg"
+    },
+    {
+      "page": 13,
+      "url": "/tutorabc-report/data/2026120111466029/slide-13.jpg"
+    }
+  ],
+  "slideCount": 13,
+  "notes": [],
+  "studentMd": "# 学生档案 — 索尔 / Thorne\n\n课件：[Personalized] Ordering Coffee (A1)\n\n课程 sessionSn：2026120111466029\n\n## 基本信息\nLevel 2 · 18-25 岁 · male\n\n### 标签\n- **New Student (First Session)**\n- **New Student (First 10 Sessions)**\n- **Potential Renewal**\n\n### 兴趣\n- Arts and Entertainment \n- Sports and Recreation \n- Travel and Transportation \n- Everyday Language \n- People and Relationships \n- Food and Cooking \n- Geography and Weather \n- Training, Education and School \n\n## 其他老师评分\n```json\n{\n  \"participation\": null,\n  \"pronunciation\": null,\n  \"comprehension\": null,\n  \"creativity\": null,\n  \"facility\": null\n}\n```\n",
+  "client": {
+    "name": "索尔 / Thorne",
+    "level": "2",
+    "age": "18-25",
+    "gender": "male",
+    "tags": [
+      "New Student (First Session)",
+      "New Student (First 10 Sessions)",
+      "Potential Renewal"
+    ],
+    "prefer": [],
+    "dislike": [],
+    "interests": [
+      "Arts and Entertainment ",
+      "Sports and Recreation ",
+      "Travel and Transportation ",
+      "Everyday Language ",
+      "People and Relationships ",
+      "Food and Cooking ",
+      "Geography and Weather ",
+      "Training, Education and School "
+    ],
+    "sessions": {
+      "total": 0,
+      "withYou": 0
+    },
+    "comments": [],
+    "taSuggestions": []
+  },
+  "studentUrl": "/tutorabc-report/data/2026120111466029/student.md",
+  "notesUrl": "/tutorabc-report/data/2026120111466029/notes.md",
+  "audio": [],
+  "fileKeysSample": [
+    "videos",
+    "image",
+    "audios"
+  ],
+  "scriptUrl": "/tutorabc-report/data/2026120111466029/script.json",
+  "savedTo": "/home/zch/work/english/TutorABC/dsh-tutorabc-lesson/web/data/2026120111466029",
+  "savedCount": 13,
+  "note": ""
+}

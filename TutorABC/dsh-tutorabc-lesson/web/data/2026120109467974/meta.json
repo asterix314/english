@@ -1,0 +1,123 @@
+{
+  "ok": true,
+  "sessionSn": "2026120109467974",
+  "materialId": "122412",
+  "title": "Games",
+  "description": "A lesson containing vocabulary related to games. Learn how to say all your favorite games in this lesson,",
+  "slides": [
+    {
+      "page": 1,
+      "url": "/tutorabc-report/data/2026120109467974/slide-01.jpg"
+    },
+    {
+      "page": 2,
+      "url": "/tutorabc-report/data/2026120109467974/slide-02.jpg"
+    },
+    {
+      "page": 3,
+      "url": "/tutorabc-report/data/2026120109467974/slide-03.jpg"
+    },
+    {
+      "page": 4,
+      "url": "/tutorabc-report/data/2026120109467974/slide-04.jpg"
+    },
+    {
+      "page": 5,
+      "url": "/tutorabc-report/data/2026120109467974/slide-05.jpg"
+    },
+    {
+      "page": 6,
+      "url": "/tutorabc-report/data/2026120109467974/slide-06.jpg"
+    },
+    {
+      "page": 7,
+      "url": "/tutorabc-report/data/2026120109467974/slide-07.jpg"
+    },
+    {
+      "page": 8,
+      "url": "/tutorabc-report/data/2026120109467974/slide-08.jpg"
+    },
+    {
+      "page": 9,
+      "url": "/tutorabc-report/data/2026120109467974/slide-09.jpg"
+    },
+    {
+      "page": 10,
+      "url": "/tutorabc-report/data/2026120109467974/slide-10.jpg"
+    },
+    {
+      "page": 11,
+      "url": "/tutorabc-report/data/2026120109467974/slide-11.jpg"
+    },
+    {
+      "page": 12,
+      "url": "/tutorabc-report/data/2026120109467974/slide-12.jpg"
+    },
+    {
+      "page": 13,
+      "url": "/tutorabc-report/data/2026120109467974/slide-13.jpg"
+    },
+    {
+      "page": 14,
+      "url": "/tutorabc-report/data/2026120109467974/slide-14.jpg"
+    },
+    {
+      "page": 15,
+      "url": "/tutorabc-report/data/2026120109467974/slide-15.jpg"
+    },
+    {
+      "page": 16,
+      "url": "/tutorabc-report/data/2026120109467974/slide-16.jpg"
+    },
+    {
+      "page": 17,
+      "url": "/tutorabc-report/data/2026120109467974/slide-17.jpg"
+    }
+  ],
+  "slideCount": 17,
+  "notes": [],
+  "studentMd": "# 学生档案 — 宁同学 / Ning\n\n课件：Games\n\n课程 sessionSn：2026120109467974\n\n## 基本信息\nLevel 2 · 16-18 岁 · female\n\n### 标签\n- **New Student (First Session)**\n- **New Student (First 10 Sessions)**\n- **Potential Renewal**\n\n### 偏好（学生喜欢的教学方式）\n- I like encouragement.\n- I like learning extra vocabulary or contents.\n- I like my pronunciation and grammar to be corrected more often.\n- I like to be motivated to speak in full sentences\n\n### 兴趣\n- Arts and Entertainment \n- Everyday Language \n- People and Relationships \n- Fun/Interesting stuff \n- Food and Cooking \n\n## 其他老师评分\n```json\n{\n  \"participation\": null,\n  \"pronunciation\": null,\n  \"comprehension\": null,\n  \"creativity\": null,\n  \"facility\": null\n}\n```\n",
+  "client": {
+    "name": "宁同学 / Ning",
+    "level": "2",
+    "age": "16-18",
+    "gender": "female",
+    "tags": [
+      "New Student (First Session)",
+      "New Student (First 10 Sessions)",
+      "Potential Renewal"
+    ],
+    "prefer": [
+      "I like encouragement.",
+      "I like learning extra vocabulary or contents.",
+      "I like my pronunciation and grammar to be corrected more often.",
+      "I like to be motivated to speak in full sentences"
+    ],
+    "dislike": [],
+    "interests": [
+      "Arts and Entertainment ",
+      "Everyday Language ",
+      "People and Relationships ",
+      "Fun/Interesting stuff ",
+      "Food and Cooking "
+    ],
+    "sessions": {
+      "total": 0,
+      "withYou": 0
+    },
+    "comments": [],
+    "taSuggestions": []
+  },
+  "studentUrl": "/tutorabc-report/data/2026120109467974/student.md",
+  "notesUrl": "/tutorabc-report/data/2026120109467974/notes.md",
+  "audio": [],
+  "fileKeysSample": [
+    "videos",
+    "image",
+    "audios"
+  ],
+  "scriptUrl": "/tutorabc-report/data/2026120109467974/script.json",
+  "savedTo": "/home/zch/work/english/TutorABC/dsh-tutorabc-lesson/web/data/2026120109467974",
+  "savedCount": 17,
+  "note": ""
+}

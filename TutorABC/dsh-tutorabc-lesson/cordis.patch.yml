@@ -1,0 +1,5 @@
+# dsh-tutorabc-lesson：只插入 Host 一个插件行。
+# 它注册工具 tutorabc_upcoming（lib/tools.js），由 moli 复用浏览器登录态读课表。
+- insert:
+    - id: tutorabc-lesson
+      name: 'dsh-tutorabc-lesson'
