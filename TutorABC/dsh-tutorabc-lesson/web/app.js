@@ -3,11 +3,20 @@
 
 const API = '/tutorabc-report/api'
 const RATINGS = ['Outstanding', 'Excellent', 'Great', 'Good', 'Fair']
+// Teachers' Note 的标签：短 key ↔ 站点复选框的英文文案
+const TAG_LABELS = {
+  parentalInvolvement: 'Excessive parental involvement',
+  backgroundNoise: 'Background noise',
+  inappropriateBehavior: 'Inappropriate behavior',
+  concentration: 'Concentration difficulty',
+  accountSharing: 'Account sharing anomaly',
+  learningDifficulty: 'Student learning difficulty - set goal for teachers to follow up',
+  outperforming: 'Student outperforming - set higher goal for teachers to follow up',
+  other: 'Other',
+}
 const RATING_ROWS = [
   'length', 'purpose', 'usability',
-  'participation', 'pronunciation', 'comprehension', 'listening', 'fluency',
-  'listeningAbility', 'speakingAbility', 'readingAbility', 'writingAbility',
-  'vocabularyAbility', 'sentencesAbility',
+  'participation', 'pronunciation', 'comprehension', 'creativity', 'fluency',
 ]
 
 const $ = (id) => document.getElementById(id)
@@ -44,9 +53,10 @@ function selectedMaterialId() {
 // ---------- 渲染评分单选 ----------
 // 每个评分行现在是 5 个独立单元格（每列一个 radio），这样单选钮天然对齐表头列，
 // 不再靠 flex space-around 在合并格里硬摊（合并格没有列宽概念，永远对不齐）。
-function buildRatingRows() {
+// 评分控件在每个学生块里，所以按块作用域查询。
+function buildRatingRows(root = document, scope = '') {
   for (const key of RATING_ROWS) {
-    const row = document.querySelector(`tr[data-rating="${key}"]`)
+    const row = root.querySelector(`tr[data-rating="${key}"]`)
     if (!row) continue
     const cells = row.querySelectorAll('td.radio-cell')
     if (cells.length === 0) continue
@@ -57,7 +67,8 @@ function buildRatingRows() {
       const label = el('label')
       const input = el('input')
       input.type = 'radio'
-      input.name = `rating_${key}`
+      // 每个学生块用独立的 name，否则多个块的单选钮会互相取消（radio 按 name 分组）
+      input.name = `rating_${scope}${key}`
       input.value = String(5 - i)
       input.title = name
       label.appendChild(input)
@@ -66,8 +77,8 @@ function buildRatingRows() {
   }
 }
 
-function setRating(key, nameOrValue) {
-  const row = document.querySelector(`tr[data-rating="${key}"]`)
+function setRating(key, nameOrValue, root = document) {
+  const row = root.querySelector(`tr[data-rating="${key}"]`)
   if (!row) return
   const inputs = row.querySelectorAll('input[type=radio]')
   const idx = RATINGS.findIndex((n) => n.toLowerCase() === String(nameOrValue).toLowerCase())
@@ -75,8 +86,8 @@ function setRating(key, nameOrValue) {
   inputs.forEach((i) => { i.checked = value !== null && Number(i.value) === value })
 }
 
-function getRating(key) {
-  const row = document.querySelector(`tr[data-rating="${key}"]`)
+function getRating(key, root = document) {
+  const row = root.querySelector(`tr[data-rating="${key}"]`)
   if (!row) return null
   const checked = row.querySelector('input[type=radio]:checked')
   return checked ? Number(checked.value) : null
@@ -290,6 +301,89 @@ function setReportHint(text) {
   if (h) h.textContent = text || ''
 }
 
+// ---------- 学生报告块（一位学生一块） ----------
+// 一节课可能有多位学生，站点表单也是每人一块（ProgressReportClientInfoList[i]）。
+// 这里按学生数从 <template> 复制表单块。
+let reportClients = []      // 当前这节课的学生（来自站点表单）
+let reportBlocks = []       // 每个 .client-block 元素，与 reportClients 一一对应
+
+function buildClientBlocks(clients) {
+  const box = $('clientBlocks')
+  const tpl = $('clientBlockTpl')
+  box.innerHTML = ''
+  reportBlocks = []
+  reportClients = clients && clients.length ? clients : [{ clientSn: '', name: '', index: 0 }]
+  reportClients.forEach((c, i) => {
+    const node = tpl.content.firstElementChild.cloneNode(true)
+    node.dataset.clientSn = c.clientSn || ''
+    node.dataset.index = String(c.index ?? i)
+    const nameEl = node.querySelector('.client-name')
+    if (nameEl) nameEl.textContent = c.name || c.clientSn || '—'
+    const lvlEl = node.querySelector('.client-level')
+    if (lvlEl) lvlEl.textContent = c.level || '—'
+    box.appendChild(node)
+    reportBlocks.push(node)
+    // 每块用独立前缀，避免多个块的单选钮互相取消
+    buildRatingRows(node, `c${i}_`)
+    // 同理，出勤 / goalsNA / upgrade 这些 radio 也要按块分组
+    const scope = `c${i}_`
+    node.querySelectorAll('input[type=radio][name=presence]').forEach((r) => { r.name = scope + 'presence' })
+    node.querySelectorAll('input[type=radio][name=goalsNA]').forEach((r) => { r.name = scope + 'goalsNA' })
+    node.querySelectorAll('input[type=radio][name=upgrade]').forEach((r) => { r.name = scope + 'upgrade' })
+    // Learning Goals：按该学生的 pointList 动态生成行
+    buildGoalRows(node, c, scope)
+  })
+  const note = $('multiStudentNote')
+  if (note) note.hidden = reportClients.length <= 1
+  return reportBlocks
+}
+
+// ---------- Learning Goals（学习目标）----------
+// 这一块在站点上不是静态 HTML，而是页面 JS 调 mobileclt 的 getScoreRecord 拿到
+// pointList（每题 id/name/desc + 已有评分 grade）后动态生成 radio，
+// 字段名格式是 <pointId>_<clientSn>。插件后端已经把这个列表拉到 client.learningGoals。
+// 这里按列表建行；不加勾选的题保持未选（grade=0），与站点一致。
+function buildGoalRows(block, client, scope) {
+  const tbody = block.querySelector('tbody.goals-body')
+  if (!tbody) return
+  // 先删掉除「Not Applicable」外的所有行（模板里只有 N/A）
+  ;[...tbody.querySelectorAll('tr[data-goal-id]')].forEach((r) => r.remove())
+  const goals = Array.isArray(client?.learningGoals) ? client.learningGoals : []
+  const naRow = tbody.querySelector('tr')
+  for (const g of goals) {
+    const tr = el('tr')
+    tr.dataset.goalId = String(g.id)
+    const label = el('td', 'lbl-cell', g.name || `#${g.id}`)
+    if (g.desc) label.title = g.desc
+    tr.appendChild(label)
+    RATINGS.forEach((name, i) => {
+      const td = el('td', 'radio-cell')
+      const lb = el('label')
+      const input = el('input')
+      input.type = 'radio'
+      input.name = `${scope}goal_${g.id}`
+      input.value = String(5 - i)
+      input.title = name
+      if (Number(g.grade) === 5 - i) input.checked = true
+      lb.appendChild(input)
+      td.appendChild(lb)
+      tr.appendChild(td)
+    })
+    tbody.insertBefore(tr, naRow)
+  }
+}
+
+// 从块里读回学习目标的评分（{ "<id>": <1-5> }），未选的不返回
+function collectGoalRatings(block) {
+  const out = {}
+  for (const tr of block.querySelectorAll('tr[data-goal-id]')) {
+    const id = tr.dataset.goalId
+    const v = tr.querySelector('input[type=radio]:checked')
+    if (id && v) out[id] = Number(v.value)
+  }
+  return out
+}
+
 // 把一份字段对象回填到表单（站点读回的 f，或本地缓存的 fields 都用这个）
 function applyReportFields(f) {
   f = f || {}
@@ -297,9 +391,8 @@ function applyReportFields(f) {
   $('metaDate').textContent = (opt?.dataset.time || '').split(' ')[0] || '—'
   $('metaTime').textContent = opt?.dataset.time || '—'
   $('metaRoom').textContent = (currentSessionSn() || '').slice(-6)
-  $('clientName').textContent = opt?.dataset.student || '—'
 
-  // 站点读回的结构：{ material:{...}, client:{...} }
+  // 站点读回的结构：{ material:{...}, client:{...}, clients:[...] }
   // 本地缓存的结构：collectFields() 的结果（扁平一点），两种都兼容
   const mat = f.material || {}
   setRating('length', mat.length ? Number(mat.length) : null)
@@ -313,24 +406,83 @@ function applyReportFields(f) {
     document.querySelectorAll('input[name=containsError]').forEach((i) => { i.checked = (i.value === 'true') === mat.containsError })
   }
 
-  const cli = f.client || {}
-  for (const k of ['participation', 'pronunciation', 'comprehension', 'fluency', 'listening']) {
-    if (cli[k]) setRating(k, Number(cli[k]))
-  }
-  if (f.ratings && typeof f.ratings === 'object') {
-    for (const [k, v] of Object.entries(f.ratings)) setRating(k, Number(v))
-  }
-  if (cli.comments || f.clientProgress) $('clientProgress').value = cli.comments || f.clientProgress || ''
-  if (cli.suggestion || f.teachersNote) $('teachersNote').value = cli.suggestion || f.teachersNote || ''
-  if (f.presenceStatus) {
-    const p = document.querySelector(`input[name=presence][value="${f.presenceStatus}"]`)
-    if (p) p.checked = true
-  }
-  if (f.hasTechnicalProblem !== undefined) $('techProblem').checked = !!f.hasTechnicalProblem
-  if (f.suggestionTag) {
-    const wanted = String(f.suggestionTag).split(',').map((s) => s.trim()).filter(Boolean)
-    document.querySelectorAll('input[name=tag]').forEach((i) => { i.checked = wanted.includes(i.value) })
-  }
+  // 学生块：站点给了几位就建几块
+  const siteClients = Array.isArray(f.clients) ? f.clients : []
+  const savedStudents = Array.isArray(f.students) ? f.students : []
+  // 单人课：草稿是扁平结构（{clientProgress, ratings, ...}），没有 students 数组。
+  // 这时把 f 本身当成这一位学生的已保存字段，否则评分/备注会读不到。
+  const flatSaved = !savedStudents.length && !siteClients.length ? f : null
+  const clients = siteClients.length
+    ? siteClients
+    : (savedStudents.length
+        ? savedStudents.map((s, i) => ({ clientSn: s.clientSn || '', name: s.name || '', index: i, level: s.level || '' }))
+        : [{ clientSn: f.clientSn || '', name: f.name || opt?.dataset.student || '', index: 0, level: f.level || '' }])
+  buildClientBlocks(clients)
+
+  // 逐块回填
+  reportBlocks.forEach((block, i) => {
+    const cli = siteClients[i] || {}
+    const saved = savedStudents[i] || (i === 0 && flatSaved ? flatSaved : {})
+    for (const k of ['participation', 'pronunciation', 'comprehension', 'creativity', 'fluency']) {
+      const v = cli[k] ?? saved.ratings?.[k]
+      if (v) setRating(k, Number(v), block)
+    }
+    if (saved.ratings && typeof saved.ratings === 'object') {
+      for (const [k, v] of Object.entries(saved.ratings)) setRating(k, Number(v), block)
+    }
+    const progress = cli.comments ?? saved.clientProgress ?? (i === 0 ? (f.clientProgress || '') : '')
+    const ta = block.querySelector('.client-progress')
+    if (ta) ta.value = progress || ''
+    const tn = block.querySelector('.teachers-note')
+    if (tn) tn.value = cli.suggestion ?? saved.teachersNote ?? (i === 0 ? (f.teachersNote || '') : '')
+    const presence = cli.presenceStatus ?? saved.presenceStatus
+    if (presence) {
+      const p = block.querySelector(`input[name$="presence"][value="${presence}"]`)
+      if (p) p.checked = true
+    }
+    const tech = cli.hasTechnicalProblem ?? saved.hasTechnicalProblem
+    if (tech !== undefined) {
+      const cb = block.querySelector('.tech-problem')
+      if (cb) cb.checked = !!tech
+    }
+    // 标签：站点读回的是英文文案，缓存里是短 key；两种都认。
+    // 注意站点的文案和 HTML 里的 label 文案可能略有出入（站点是完整句，
+    // HTML 里是缩写），所以按「包含关系」匹配，而不是全等。
+    const tags = cli.suggestionTags || saved.suggestionTag
+    if (tags) {
+      const wanted = (Array.isArray(tags) ? tags : String(tags).split(',')).map((s) => String(s).trim()).filter(Boolean)
+      const tagInputs = [...block.querySelectorAll('input[name=tag]')]
+      tagInputs.forEach((i) => {
+        const label = TAG_LABELS[i.value] || ''
+        const hit = wanted.some((w) => {
+          const lw = w.toLowerCase()
+          const li = i.value.toLowerCase()
+          if (lw === li) return true
+          if (label && lw === label.toLowerCase()) return true
+          // 站点文案是完整句，HTML 里是缩写 —— 用互为前缀判断
+          if (label && (lw.startsWith(label.toLowerCase()) || label.toLowerCase().startsWith(lw))) return true
+          return false
+        })
+        i.checked = hit
+      })
+    }
+    // 学习目标：站点给的是 learningGoals[].grade；草稿里存的是 goalRatings{id:值}
+    const goals = Array.isArray(cli.learningGoals) ? cli.learningGoals : []
+    if (goals.length) {
+      for (const tr of block.querySelectorAll('tr[data-goal-id]')) {
+        const g = goals.find((x) => String(x.id) === tr.dataset.goalId)
+        if (!g) continue
+        const inputs = tr.querySelectorAll('input[type=radio]')
+        const want = Number(g.grade) || 0
+        inputs.forEach((inp) => { inp.checked = want !== 0 && Number(inp.value) === want })
+      }
+    } else if (saved.goalRatings && typeof saved.goalRatings === 'object') {
+      for (const tr of block.querySelectorAll('tr[data-goal-id]')) {
+        const want = Number(saved.goalRatings[tr.dataset.goalId]) || 0
+        tr.querySelectorAll('input[type=radio]').forEach((inp) => { inp.checked = want !== 0 && Number(inp.value) === want })
+      }
+    }
+  })
   updateCount()
 }
 
@@ -434,34 +586,79 @@ function renderContext(r) {
 
 // ---------- 收集表单 ----------
 function collectFields() {
+  // 课件评分（整节课一份）
   const ratings = {}
   for (const k of RATING_ROWS) {
     const v = getRating(k)
     if (v !== null) ratings[k] = v
   }
-  const presence = document.querySelector('input[name=presence]:checked')?.value || 'onTime'
-  const tags = [...document.querySelectorAll('input[name=tag]:checked')].map((i) => i.value).join(',')
-  return {
-    clientProgress: $('clientProgress').value,
-    teachersNote: $('teachersNote').value,
-    ratings,
-    material: {
-      length: ratings.length,
-      purpose: ratings.purpose,
-      usability: ratings.usability,
-      containsError: document.querySelector('input[name=containsError]:checked')?.value === 'true',
-      comments: $('materialComments').value,
-    },
-    presenceStatus: presence,
-    hasTechnicalProblem: $('techProblem').checked,
-    suggestionTag: tags,
+  const matRatings = {}
+  for (const k of ['length', 'purpose', 'usability']) {
+    const v = getRating(k)
+    if (v !== null) matRatings[k] = v
   }
+
+  // 每位学生一块
+  const students = []
+  reportBlocks.forEach((block, i) => {
+    const sr = {}
+    for (const k of RATING_ROWS) {
+      const v = getRating(k, block)
+      if (v !== null) sr[k] = v
+    }
+    const presence = block.querySelector('input[name$="presence"]:checked')?.value || 'onTime'
+    const tags = [...block.querySelectorAll('input[name=tag]:checked')].map((x) => x.value).join(',')
+    const client = reportClients[i] || {}
+    students.push({
+      clientSn: client.clientSn || block.dataset.clientSn || '',
+      name: client.name || block.querySelector('.client-name')?.textContent || '',
+      clientProgress: block.querySelector('.client-progress')?.value || '',
+      teachersNote: block.querySelector('.teachers-note')?.value || '',
+      ratings: sr,
+      presenceStatus: presence,
+      hasTechnicalProblem: !!block.querySelector('.tech-problem')?.checked,
+      suggestionTag: tags,
+      goalRatings: collectGoalRatings(block),
+    })
+  })
+
+  const material = {
+    length: matRatings.length,
+    purpose: matRatings.purpose,
+    usability: matRatings.usability,
+    containsError: document.querySelector('input[name=containsError]:checked')?.value === 'true',
+    comments: $('materialComments').value,
+  }
+
+  // 单人课时保持扁平字段（兼容旧接口）；多人时用 students
+  if (students.length <= 1) {
+    const s = students[0] || {}
+    return {
+      clientProgress: s.clientProgress || '',
+      teachersNote: s.teachersNote || '',
+      ratings: s.ratings || {},
+      material,
+      presenceStatus: s.presenceStatus || 'onTime',
+      hasTechnicalProblem: !!s.hasTechnicalProblem,
+      suggestionTag: s.suggestionTag || '',
+      goalRatings: s.goalRatings || {},
+      students,
+    }
+  }
+  return { students, material }
 }
 
 function updateCount() {
-  const n = $('clientProgress').value.length
-  $('charCount').textContent = String(n)
-  $('charCount').parentElement.classList.toggle('warn', n > 950 || (n > 0 && n < 50))
+  // 每块各有一个计数器
+  for (const block of reportBlocks) {
+    const ta = block.querySelector('.client-progress')
+    const cnt = block.querySelector('.char-count')
+    if (!ta || !cnt) continue
+    const n = ta.value.length
+    cnt.textContent = String(n)
+    const wrap = cnt.parentElement
+    if (wrap) wrap.classList.toggle('warn', n > 950 || (n > 0 && n < 50))
+  }
 }
 
 // 表单任何字段变化都自动缓存，这样"上次编辑结果"始终是最新的
@@ -567,9 +764,15 @@ async function generateScript({ refresh = false } = {}) {
       body: JSON.stringify({ sessionSn: sn, refresh }),
     }, (sec) => { status.textContent = `生成讲稿中…（已等 ${sec} 秒）` })
     if (!r.ok) {
+      // 失败时把「每个模型为什么不合适」列出来，方便用户判断该换哪个模型
+      let msg = r.error || '未知'
+      if (Array.isArray(r.attempts) && r.attempts.length) {
+        msg += '\n尝试过的模型：\n' + r.attempts.map((a) => `  · ${a.provider}/${a.model}：${a.ok ? '成功' : a.note}`).join('\n')
+      }
+      if (r.hint) msg += '\n' + r.hint
       status.textContent = '生成失败：' + (r.error || '未知')
       setState('讲稿生成失败', 'bad')
-      alert('讲稿生成失败：' + (r.error || '未知'))
+      alert('讲稿生成失败：' + msg)
       return false
     }
     materialContext.scriptUrl = r.scriptUrl || `/tutorabc-report/data/${sn}/script.json`
@@ -639,13 +842,21 @@ async function loadMaterial({ silent = false, refresh = false } = {}) {
 }
 
 // ---------- 学生信息页（含往期评价） ----------
+// 一节课可能有多位学生（clientBaseInfoList 每个元素一位），
+// 旧版只显示第一位 —— 现在每位都单独成块展示。
 function renderStudent(r) {
   const box = $('studentBody')
   box.innerHTML = ''
-  const c = r.client
-  if (!c) {
+  const list = Array.isArray(r.clients) && r.clients.length ? r.clients : (r.client ? [r.client] : [])
+  if (!list.length) {
     box.appendChild(el('div', 'muted', '没有取到学生档案'))
-  } else {
+    return
+  }
+  if (list.length > 1) {
+    box.appendChild(el('div', 'muted', `本节课共 ${list.length} 位学生`))
+  }
+  for (const c of list) {
+    if (list.length > 1) box.appendChild(el('hr', 'sep'))
     // 基本信息
     box.appendChild(el('h3', null, `${c.name || '未知学生'}`))
     const kvBits = []
@@ -655,7 +866,7 @@ function renderStudent(r) {
     if (c.sessions && (c.sessions.total || c.sessions.withYou)) {
       kvBits.push(`累计 ${c.sessions.total} 节 · 与你 ${c.sessions.withYou} 节`)
     }
-    box.appendChild(el('div', 'kv', kvBits.join(' · ')))
+    if (kvBits.length) box.appendChild(el('div', 'kv', kvBits.join(' · ')))
 
     if (c.tags && c.tags.length) {
       box.appendChild(el('h3', null, '标签'))
@@ -670,6 +881,10 @@ function renderStudent(r) {
       box.appendChild(el('h3', null, '偏好（学生喜欢的教学方式）'))
       for (const p of c.prefer) box.appendChild(el('div', 'note-item', '• ' + p))
     }
+    if (c.preferNote) {
+      box.appendChild(el('h3', null, '平台备注'))
+      box.appendChild(el('div', 'note-item', c.preferNote))
+    }
     if (c.dislike && c.dislike.length) {
       box.appendChild(el('h3', null, '不喜欢'))
       for (const p of c.dislike) box.appendChild(el('div', 'note-item', '• ' + p))
@@ -682,37 +897,43 @@ function renderStudent(r) {
 }
 
 // ---------- 教师评价（往期评语 + TA 内部备注）单独一个 tab ----------
+// 多人一节课：每位学生的往期评价分段展示，别只显示第一位。
 function renderReviews(r) {
   const box = $('reviewsBody')
   box.innerHTML = ''
-  const c = r.client
-  if (!c) {
+  const list = Array.isArray(r.clients) && r.clients.length ? r.clients : (r.client ? [r.client] : [])
+  if (!list.length) {
     box.appendChild(el('div', 'muted', '没有取到学生档案，也就没有往期评价'))
     return
   }
   let any = false
-  if (c.comments && c.comments.length) {
+  for (const c of list) {
+    const hasReviews = c.comments && c.comments.length
+    const hasTa = c.taSuggestions && c.taSuggestions.length
+    if (!hasReviews && !hasTa) continue
     any = true
-    box.appendChild(el('h3', null, `往期评价（Last ${c.comments.length} Sessions' Review）`))
-    for (const cm of c.comments) {
-      const d = el('div', 'comment')
-      d.appendChild(el('div', 'comment-head', `[${cm.date || '日期未知'}${cm.conName ? ' · ' + cm.conName : ''}]`))
-      d.appendChild(el('div', null, cm.comment || ''))
-      box.appendChild(d)
+    if (list.length > 1) box.appendChild(el('h3', 'review-student', c.name || '未知学生'))
+    if (hasReviews) {
+      box.appendChild(el('h3', null, `往期评价（Last ${c.comments.length} Sessions' Review）`))
+      for (const cm of c.comments) {
+        const d = el('div', 'comment')
+        d.appendChild(el('div', 'comment-head', `[${cm.date || '日期未知'}${cm.conName ? ' · ' + cm.conName : ''}]`))
+        d.appendChild(el('div', null, cm.comment || ''))
+        box.appendChild(d)
+      }
+    }
+    if (hasTa) {
+      box.appendChild(el('h3', null, '内部备注（Teachers\' notes for TA）'))
+      for (const t of c.taSuggestions) {
+        const d = el('div', 'comment ta')
+        const tag = t.tags && t.tags.length ? ` [${t.tags.join(', ')}]` : ''
+        d.appendChild(el('div', 'comment-head', `[${t.date || '日期未知'}${t.conName ? ' · ' + t.conName : ''}]${tag}`))
+        d.appendChild(el('div', null, t.content || ''))
+        box.appendChild(d)
+      }
     }
   }
-  if (c.taSuggestions && c.taSuggestions.length) {
-    any = true
-    box.appendChild(el('h3', null, '内部备注（Teachers\' notes for TA）'))
-    for (const t of c.taSuggestions) {
-      const d = el('div', 'comment ta')
-      const tag = t.tags && t.tags.length ? ` [${t.tags.join(', ')}]` : ''
-      d.appendChild(el('div', 'comment-head', `[${t.date || '日期未知'}${t.conName ? ' · ' + t.conName : ''}]${tag}`))
-      d.appendChild(el('div', null, t.content || ''))
-      box.appendChild(d)
-    }
-  }
-  if (!any) box.appendChild(el('div', 'muted', '这位学生还没有往期评价'))
+  if (!any) box.appendChild(el('div', 'muted', '这些学生还没有往期评价'))
 }
 
 // ---------- tab 切换 ----------
@@ -999,11 +1220,26 @@ window.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'ArrowLeft') { e.preventDefault(); showSlide(galleryIndex - 1) }
     else if (e.key === 'ArrowRight') { e.preventDefault(); showSlide(galleryIndex + 1) }
   })
-  $('clientProgress').addEventListener('input', updateCount)
+  // 每位学生的正文输入框各自更新计数（块是动态生成的，用事件委托）
+  $('clientBlocks').addEventListener('input', (e) => {
+    if (e.target && e.target.classList.contains('client-progress')) updateCount()
+  })
   $('dryRun').addEventListener('click', () => send(false))
   $('submitBtn').addEventListener('click', () => {
-    const n = $('clientProgress').value.length
-    if (n < 50 || n > 950) { alert(`Client's Progress 需要 50~950 字符，当前 ${n}。`); return }
+    // 每位学生的 Client's Progress 都要在 50~950 字符内
+    const bad = []
+    reportBlocks.forEach((block, i) => {
+      const ta = block.querySelector('.client-progress')
+      const n = ta ? ta.value.length : 0
+      if (n < 50 || n > 950) {
+        const name = block.querySelector('.client-name')?.textContent || `第 ${i + 1} 位学生`
+        bad.push(`${name}：${n} 字符`)
+      }
+    })
+    if (bad.length) {
+      alert(`Client\'s Progress 需要 50~950 字符。\n${bad.join('\n')}`)
+      return
+    }
     if (!confirm('确认提交这份报告？提交后客户端可见，且站点不允许重复提交。')) return
     send(true)
   })

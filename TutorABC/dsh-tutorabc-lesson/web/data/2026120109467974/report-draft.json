@@ -1,12 +1,63 @@
 {
-  "clientProgress": "Dear Lin Mei, thank you for today's Games lesson - lovely to meet you! We began with six new game words and the frames 'This is ...' / 'These are ...'. As you're just beginning English, the words and slides came fast and following each page was hard - completely normal at this stage, so please don't be discouraged.\n\nI also noticed a few brief disconnections, and a busy home background at times made it hard to catch every word - at moments I wasn't sure whether you were speaking to me or to your baby. A quiet space and a steady connection will help us go through the pictures together.\n\nThe key now is building a foundation between classes: even 10-15 minutes a day helps - say the new words aloud, point to each picture and practise the two sentence frames, and listen to the lesson recording. Little by little they'll feel familiar and class will get easier. I'm happy to go at your pace - see you next time!",
-  "teachersNote": "First session; student appears to be an absolute beginner and had clear difficulty following the 17-slide deck (six game words + 'This is / These are'). Needed heavy modelling and repetition. Note for next consultant: a baby was audible in the background throughout, and at times it was unclear whether her utterings were addressed to the class or to the baby. She was disconnected a few times. Overall impression: attention was divided and she was not fully concentrated on the lesson. Recommend a quieter study space, a stable connection, and substantial off-class work (daily 10-15 min: vocabulary drill + listening/repeating) to build a foundation. Keep the pace slow and recycle the same six words next class.",
-  "ratings": {
-    "participation": 2,
-    "comprehension": 1,
-    "fluency": 1
+  "ok": true,
+  "clientSn": "700005850",
+  "material": {
+    "length": "4",
+    "purpose": "4",
+    "usability": "4",
+    "containsError": "False",
+    "comments": "excellent"
   },
-  "presenceStatus": "onTime",
-  "hasTechnicalProblem": true,
-  "suggestionTag": "backgroundNoise,concentration,learningDifficulty"
+  "clients": [
+    {
+      "index": 0,
+      "clientSn": "700005850",
+      "name": "Linmei Z",
+      "level": "1",
+      "participation": "2",
+      "pronunciation": "1",
+      "comprehension": "1",
+      "creativity": "1",
+      "fluency": "1",
+      "presenceStatus": "1",
+      "hasTechnicalProblem": "",
+      "suggestionTags": [
+        "Excessive parental involvement",
+        "Background noise",
+        "Concentration difficulty",
+        "Student learning difficulty - set goal for teachers to follow up"
+      ],
+      "comments": "Dear Linmei, thank you for today's Games lesson - lovely to meet you! We began with six new game words and the frames 'This is ...' / 'These are ...'. As you're just beginning English, the words and slides came fast and following each page was hard - completely normal at this stage, so please don't be discouraged.\n\nI also noticed a few brief disconnections, and a busy home background at times made it hard to catch every word - at moments I wasn't sure whether you were speaking to me or to your baby. A quiet space and a steady connection will help us go through the pictures together.\n\nThe key now is building a foundation between classes: even 10-15 minutes a day helps - say the new words aloud, point to each picture and practise the two sentence frames, and listen to the lesson recording. Little by little they'll feel familiar and class will get easier. I'm happy to go at your pace - see you next time!",
+      "suggestion": "Lin Mei seems to be an absolute beginner and she has difficulty following the slides.  \n\nIt was not clear at times that some of her utterings were to the class or to her baby who was constantly in the background. She was disconnected a few times. I had the impression she was not fully concentrated on the class.\n\nPerhaps it would be better not to pair her with other students to the same session."
+    },
+    {
+      "index": 1,
+      "clientSn": "700005872",
+      "name": "Ning",
+      "level": "2",
+      "participation": "4",
+      "pronunciation": "4",
+      "comprehension": "4",
+      "creativity": "4",
+      "fluency": "4",
+      "presenceStatus": "1",
+      "hasTechnicalProblem": "",
+      "suggestionTags": [
+        "Other"
+      ],
+      "comments": "Dear Ning, it was a real pleasure teaching you today's Games lesson - you were pleasant and attentive throughout, and you followed every instruction with ease. We worked on six new game words (jigsaw puzzle, dominoes, dice, chess, cards and draughts) and the sentence frames 'This is ...' and 'These are ...', moving from the picture cards through the matching exercises into the 'What is this? / What are these?' speaking prompts. You understood each task right away and answered in full sentences, choosing the singular or plural frame correctly. Your pronunciation was clear and accurate, and your vocabulary was already strong, which made the lesson flow smoothly. To keep it up, try saying the six words with the pictures a few times between classes and listen to the lesson recording once; using 'This is a ...' / 'These are ...' in your own sentences will make them second nature. Well done today, Ning - I look forward to our next class!",
+      "suggestion": "Ning left about 10 minutes early"
+    }
+  ],
+  "clientCount": 2,
+  "client": {
+    "participation": "2",
+    "pronunciation": "1",
+    "comprehension": "1",
+    "creativity": "1",
+    "fluency": "1",
+    "presenceStatus": "1",
+    "comments": "Dear Linmei, thank you for today's Games lesson - lovely to meet you! We began with six new game words and the frames 'This is ...' / 'These are ...'. As you're just beginning English, the words and slides came fast and following each page was hard - completely normal at this stage, so please don't be discouraged.\n\nI also noticed a few brief disconnections, and a busy home background at times made it hard to catch every word - at moments I wasn't sure whether you were speaking to me or to your baby. A quiet space and a steady connection will help us go through the pictures together.\n\nThe key now is building a foundation between classes: even 10-15 minutes a day helps - say the new words aloud, point to each picture and practise the two sentence frames, and listen to the lesson recording. Little by little they'll feel familiar and class will get easier. I'm happy to go at your pace - see you next time!",
+    "suggestion": "Lin Mei seems to be an absolute beginner and she has difficulty following the slides.  \n\nIt was not clear at times that some of her utterings were to the class or to her baby who was constantly in the background. She was disconnected a few times. I had the impression she was not fully concentrated on the class.\n\nPerhaps it would be better not to pair her with other students to the same session."
+  }
 }

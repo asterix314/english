@@ -139,7 +139,10 @@ export async function handleMaterial({ sessionSn, materialId, clientSn, refresh 
   }
 
   const material = normalizeMaterial(page.api.data)
-  const client = normalizeClient(page.client)
+  // 一节课可能有多个学生：clients 是完整列表，client 保留第一位（兼容旧字段）
+  const rawClients = Array.isArray(page.clients) ? page.clients : []
+  const clients = rawClients.map((c) => ({ ...normalizeClient(c), clientSn: c?.clientSn || '' })).filter((c) => c && c.name)
+  const client = clients.length ? clients[0] : null
   const dir = materialDir(sn)
   const urlBase = `${DATA_URL}/${sn}`
 
@@ -220,9 +223,24 @@ export async function handleMaterial({ sessionSn, materialId, clientSn, refresh 
   } catch (e) {}
 
   // 学生信息页 .md（含往期评价）
+  // 多人一节课：student.md 写全部学生，每人一段；
+  // 另外给每人单独存一份 student-<clientSn>.md，方便只发给某位学生。
   let studentMd = ''
-  if (client) {
-    studentMd = renderStudentProfile(client, { title: material.title, sessionSn: sn })
+  const studentUrls = []
+  if (clients.length) {
+    const blocks = clients.map((c, i) => {
+      const md = renderStudentProfile(c, { title: material.title, sessionSn: sn })
+      try {
+        mkdirSync(dir, { recursive: true })
+        const file = `student-${c.clientSn || i + 1}.md`
+        writeFileSync(join(dir, file), md, 'utf8')
+        studentUrls.push({ clientSn: c.clientSn || '', name: c.name, url: `${urlBase}/${file}` })
+      } catch (e) {
+        // 单个文件写失败不影响整体
+      }
+      return md
+    })
+    studentMd = blocks.join('\n\n---\n\n')
     try {
       mkdirSync(dir, { recursive: true })
       writeFileSync(join(dir, 'student.md'), studentMd, 'utf8')
@@ -249,7 +267,25 @@ export async function handleMaterial({ sessionSn, materialId, clientSn, refresh 
 
   const noteBits = []
   if (failed > 0) noteBits.push(`${failed} 张图片没下载成功，已退回远程链接`)
-  if (!client) noteBits.push('没有取到学生档案')
+  if (!clients.length) noteBits.push('没有取到学生档案')
+  else if (clients.length > 1) noteBits.push(`本节课有 ${clients.length} 位学生：${clients.map((c) => c.name).join('、')}`)
+
+  // 学生档案的公开字段（client / clients 共用同一套结构）
+  const publicClient = (c) => ({
+    clientSn: c.clientSn || '',
+    name: c.name,
+    level: c.level,
+    age: c.age,
+    gender: c.gender,
+    tags: c.tags,
+    prefer: c.prefer,
+    dislike: c.dislike,
+    preferNote: c.preferNote || '',
+    interests: c.interests,
+    sessions: c.sessions,
+    comments: c.comments,
+    taSuggestions: c.taSuggestions,
+  })
 
   const result = {
     ok: true,
@@ -261,21 +297,12 @@ export async function handleMaterial({ sessionSn, materialId, clientSn, refresh 
     slideCount: slides.length,
     notes: material.notes,
     studentMd,
-    client: client
-      ? {
-          name: client.name,
-          level: client.level,
-          age: client.age,
-          gender: client.gender,
-          tags: client.tags,
-          prefer: client.prefer,
-          dislike: client.dislike,
-          interests: client.interests,
-          sessions: client.sessions,
-          comments: client.comments,
-          taSuggestions: client.taSuggestions,
-        }
-      : null,
+    // 本节课的全部学生（多人一节课时这里有多条）
+    clients: clients.map(publicClient),
+    studentCount: clients.length,
+    // 兼容旧字段：第一位学生
+    client: client ? publicClient(client) : null,
+    studentUrls,
     studentUrl: studentMd ? `${urlBase}/student.md` : '',
     notesUrl: `${urlBase}/notes.md`,
     // 每页音频（已落盘或远程 URL），供课件页在该页放播放器

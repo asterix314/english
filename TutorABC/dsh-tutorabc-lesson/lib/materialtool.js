@@ -112,6 +112,7 @@ export const materialTool = {
               type: 'object',
               additionalProperties: false,
               properties: {
+                clientSn: { type: 'string' },
                 name: { type: 'string' },
                 level: { type: 'string' },
                 age: { type: 'string' },
@@ -157,6 +158,58 @@ export const materialTool = {
             },
             { type: 'null' },
           ],
+        },
+        // 一节课有多位学生时，这里是全部学生；client 只是第一位（兼容旧字段）。
+        clients: {
+          type: 'array',
+          items: {
+            type: 'object',
+            additionalProperties: false,
+            properties: {
+              clientSn: { type: 'string' },
+              name: { type: 'string' },
+              level: { type: 'string' },
+              age: { type: 'string' },
+              gender: { type: 'string' },
+              tags: { type: 'array', items: { type: 'string' } },
+              interests: { type: 'array', items: { type: 'string' } },
+              prefer: { type: 'array', items: { type: 'string' } },
+              dislike: { type: 'array', items: { type: 'string' } },
+              sessions: {
+                type: 'object',
+                additionalProperties: false,
+                properties: { total: { type: 'integer' }, withYou: { type: 'integer' } },
+              },
+              comments: {
+                type: 'array',
+                items: {
+                  type: 'object',
+                  additionalProperties: false,
+                  properties: {
+                    date: { type: 'string' },
+                    conName: { type: 'string' },
+                    comment: { type: 'string' },
+                  },
+                },
+              },
+              taSuggestions: {
+                type: 'array',
+                items: {
+                  type: 'object',
+                  additionalProperties: false,
+                  properties: {
+                    date: { type: 'string' },
+                    conName: { type: 'string' },
+                    content: { type: 'string' },
+                    tags: { type: 'array', items: { type: 'string' } },
+                  },
+                },
+              },
+              rating: { type: 'object' },
+              knowledge: { type: 'object' },
+              points: { type: 'array', items: { type: 'object' } },
+            },
+          },
         },
         savedTo: { type: 'string' },
         note: { type: 'string' },
@@ -213,7 +266,10 @@ export const materialTool = {
     }
 
     const material = normalizeMaterial(api.data)
-    const client = normalizeClient(page.client)
+    // 一节课可能有多位学生：clients 是完整列表，client 保留第一位（兼容旧字段）
+    const rawClients = Array.isArray(page.clients) ? page.clients : []
+    const clients = rawClients.map((c) => ({ ...normalizeClient(c), clientSn: c?.clientSn || '' })).filter((c) => c && c.name)
+    const client = clients.length ? clients[0] : null
     const wantDownload = args?.download !== false
     const dir = materialPaths(args?.outDir, sessionSn).dir
 
@@ -252,6 +308,7 @@ export const materialTool = {
           slides,
           notes: material.notes,
           student: material.student,
+          clients,
           client,
           note: '素材元数据拿到了，但幻灯片一张都没下载成功。可能是图片域名需要额外鉴权。',
         }
@@ -266,6 +323,7 @@ export const materialTool = {
       slides,
       notes: material.notes,
       student: material.student,
+      clients,
       client,
       savedTo: wantDownload ? dir : '',
       note: material.notes.length === 0 ? '这份课件没有教师备注（materialNoteList 为空）。' : '',

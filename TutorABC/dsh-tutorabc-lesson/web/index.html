@@ -188,17 +188,23 @@
   <section class="panel" id="customerPanel" hidden>
     <h2 class="banner dark">Customer Progress Report</h2>
     <p class="note">(Please fill out the form completely, as it will be shown directly to the client)</p>
+    <p class="note" id="multiStudentNote" hidden>This class has more than one student — each student has their own report below. Fill in every student before submitting.</p>
 
-    <div class="client-head">
-      <strong id="clientName">—</strong>
-      <span>level <span id="clientLevel">—</span></span>
+    <!-- 每位学生一块；多人一节课时按学生数复制 -->
+    <div id="clientBlocks"></div>
+
+    <template id="clientBlockTpl">
+    <div class="client-block">
+      <div class="client-head">
+        <strong class="client-name">—</strong>
+        <span>level <span class="client-level">—</span></span>
       <span class="spacer"></span>
       <label class="inline"><input type="radio" name="presence" value="onTime" checked> On time</label>
       <label class="inline"><input type="radio" name="presence" value="late"> Late</label>
       <label class="inline"><input type="radio" name="presence" value="missed"> Missed</label>
       <span class="spacer"></span>
-      <label class="inline red"><input type="checkbox" id="techProblem"> Did the student have technical problems during session?</label>
-    </div>
+      <label class="inline red"><input type="checkbox" class="tech-problem"> Did the student have technical problems during session?</label>
+      </div>
 
     <table class="form-table rating-table">
       <colgroup>
@@ -215,7 +221,7 @@
         <tr data-rating="participation"><td class="lbl-cell">Participation and Interaction</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
         <tr data-rating="pronunciation"><td class="lbl-cell">Pronunciation</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
         <tr data-rating="comprehension"><td class="lbl-cell">Comprehension</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
-        <tr data-rating="listening"><td class="lbl-cell">Listening and Responding</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+        <tr data-rating="creativity"><td class="lbl-cell">Listening and Responding</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
         <tr data-rating="fluency"><td class="lbl-cell">Fluency</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
       </tbody>
     </table>
@@ -231,13 +237,9 @@
           <th>Outstanding</th><th>Excellent</th><th>Great</th><th>Good</th><th>Fair</th>
         </tr>
       </thead>
-      <tbody>
-        <tr data-rating="listeningAbility"><td class="lbl-cell">Listening Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
-        <tr data-rating="speakingAbility"><td class="lbl-cell">Speaking Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
-        <tr data-rating="readingAbility"><td class="lbl-cell">Reading Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
-        <tr data-rating="writingAbility"><td class="lbl-cell">Writing Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
-        <tr data-rating="vocabularyAbility"><td class="lbl-cell">Vocabulary Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
-        <tr data-rating="sentencesAbility"><td class="lbl-cell">Sentences Ability</td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td><td class="radio-cell"></td></tr>
+      <tbody class="goals-body">
+        <!-- Learning Goals 由页面 JS 按站点接口返回的 pointList 动态生成；
+             每行 data-goal-id 对应站点字段名 <id>_<clientSn> -->
         <tr>
           <td class="lbl-cell">Not Applicable</td>
           <td colspan="5" class="radio-cell"><label><input type="radio" name="goalsNA" value="true"> 勾选表示本节课未涉及语法点</label></td>
@@ -246,8 +248,8 @@
     </table>
 
     <div class="banner light">Client's Progress</div>
-    <textarea id="clientProgress" rows="12" maxlength="950"></textarea>
-    <div class="counter"><span id="charCount">0</span>/950 characters (50 ~ 950 characters)</div>
+      <textarea class="client-progress" rows="12" maxlength="950"></textarea>
+      <div class="counter"><span class="char-count">0</span>/950 characters (50 ~ 950 characters)</div>
 
     <div class="banner light">Teachers' Note for the student. (Optional and Visible only to Teachers and Internal Staff)</div>
     <div class="tags">
@@ -256,18 +258,20 @@
       <label><input type="checkbox" name="tag" value="inappropriateBehavior"> Inappropriate behavior</label>
       <label><input type="checkbox" name="tag" value="concentration"> Concentration difficulty</label>
       <label><input type="checkbox" name="tag" value="accountSharing"> Account sharing anomaly</label>
-      <label><input type="checkbox" name="tag" value="learningDifficulty"> Student learning difficulty - set goal</label>
-      <label><input type="checkbox" name="tag" value="outperforming"> Student outperforming - set higher goal</label>
+      <label><input type="checkbox" name="tag" value="learningDifficulty"> Student learning difficulty - set goal for teachers to follow up</label>
+      <label><input type="checkbox" name="tag" value="outperforming"> Student outperforming - set higher goal for teachers to follow up</label>
       <label><input type="checkbox" name="tag" value="other"> Other</label>
     </div>
-    <textarea id="teachersNote" rows="5"></textarea>
+    <textarea class="teachers-note" rows="5"></textarea>
 
-    <div class="upgrade">
-      <span>Upgrade recommended</span>
-      <label><input type="radio" name="upgrade" value="agree"> Agree</label>
-      <label><input type="radio" name="upgrade" value="no" checked> Do not recommend</label>
-      <span class="muted small">Recommendation results are not viewable by clients</span>
+      <div class="upgrade">
+        <span>Upgrade recommended</span>
+        <label><input type="radio" name="upgrade" value="agree"> Agree</label>
+        <label><input type="radio" name="upgrade" value="no" checked> Do not recommend</label>
+        <span class="muted small">Recommendation results are not viewable by clients</span>
+      </div>
     </div>
+    </template>
   </section>
 
   <!-- 素材与档案（AI 起草后出现） -->

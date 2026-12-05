@@ -9,7 +9,7 @@
 //   评分是 radio，5=Outstanding 4=Excellent 3=Great 2=Good 1=Fair
 //   课件评分 RadioMaterialLength / Purpose / Usability
 // 提交脚本会把原表单所有字段读出来再覆盖，避免漏隐藏字段。
-import { runEval, resolveMoli, SESSION_PAGE } from './moli.js'
+import { runEval, resolveMoli, SESSION_PAGE, DEFAULT_CONSN } from './moli.js'
 import { parseJson } from './pagestate.js'
 import { reportUrl, readScript, submitScript } from './reportscript.js'
 import { buildReportPayload, renderReportText } from './report.js'
@@ -74,6 +74,38 @@ export const reportTool = {
         type: 'string',
         description: 'Teachers\' Note 的标签，如 backgroundNoise / concentration / other，可逗号分隔多个。',
       },
+      students: {
+        type: 'array',
+        description:
+          '一节课有多位学生时用这个：每人一项，各自写自己的报告。' +
+          '每项含 clientSn（可省，省略则按表单顺序）、name、clientProgress、teachersNote、ratings、presenceStatus、hasTechnicalProblem、suggestionTag。' +
+          '单人课时不用这个，直接用上面的扁平字段。',
+        items: {
+          type: 'object',
+          additionalProperties: false,
+          properties: {
+            clientSn: { type: 'string', description: '学生 id（表单里每块一个）。' },
+            name: { type: 'string', description: '学生显示名，仅用于回显。' },
+            clientProgress: { type: 'string', description: "这位学生的 Client's Progress，50~950 字符。" },
+            teachersNote: { type: 'string', description: '这位学生的 Teachers\' Note（内部可见）。' },
+            ratings: {
+              type: 'object',
+              additionalProperties: false,
+              description: '这位学生的各项评分，1-5 或 Outstanding/Excellent/Great/Good/Fair。',
+              properties: {
+                participation: {},
+                pronunciation: {},
+                comprehension: {},
+                creativity: {},
+                fluency: {},
+              },
+            },
+            presenceStatus: { type: 'string', description: '出勤：onTime / late / missed。' },
+            hasTechnicalProblem: { type: 'boolean', description: '是否遇到技术问题。' },
+            suggestionTag: { type: 'string', description: '标签，可逗号分隔多个。' },
+          },
+        },
+      },
       submit: { type: 'boolean', description: 'true 才真正提交；默认 false（dry-run）。' },
     },
   },
@@ -103,7 +135,8 @@ export const reportTool = {
     const moliPath = await resolveMoli()
     if (moliPath === null) return { ...base, note: '找不到 moli。' }
 
-    const url = reportUrl(sessionSn, { conSn: args?.conSn })
+    // 报告页 URL 里必须带 conSn，否则站点返回空表单（clientSn 读不到）。
+    const url = reportUrl(sessionSn, { conSn: args?.conSn || DEFAULT_CONSN })
 
     // 1. 先读表单
     const readRes = await runEval(moliPath, readScript(url), {
@@ -116,12 +149,39 @@ export const reportTool = {
       return { ...base, note: `读取报告页失败：${(read && read.error) || '页面返回不可解析'}。${loginHint()}` }
     }
 
-    // 2. 组装要写的值 + 校验。评分字段名要带真实 clientSn，从表单里读出来
+    // 2. 组装要写的值 + 校验。评分字段名要带真实 clientSn，从表单里读出来。
+    // 一节课可能有多位学生：表单里每人一块（ProgressReportClientInfoList[i]），
+    // 这里建立 clientSn → index 的映射，多人模式按各自的 index 写。
+    const formClients = Array.isArray(read.clients) ? read.clients : []
+    const indexMap = {}
+    for (const c of formClients) {
+      if (c && c.clientSn) indexMap[String(c.clientSn)] = Number(c.index)
+    }
     const clientSn = read.clientSn || args?.clientSn || ''
-    if (Object.keys(args?.ratings || {}).length > 0 && clientSn === '') {
+
+    // 多人模式：把 students 里每个人的 clientSn 定位到表单 index；
+    // 没给 clientSn 的按顺序对应表单里的学生。
+    const students = Array.isArray(args?.students) ? args.students : null
+    let effectiveArgs = args
+    if (students && students.length) {
+      const mapped = students.map((s, i) => {
+        const sn = String(s?.clientSn || formClients[i]?.clientSn || '')
+        const formClient = formClients.find((c) => String(c.clientSn) === sn) || formClients[i]
+        return {
+          ...s,
+          clientSn: sn,
+          name: s?.name || formClient?.name || '',
+        }
+      })
+      effectiveArgs = { ...args, students: mapped }
+    }
+
+    const needRatings = Object.keys(args?.ratings || {}).length > 0 ||
+      (students || []).some((s) => Object.keys(s?.ratings || {}).length > 0)
+    if (needRatings && clientSn === '' && formClients.length === 0) {
       return { ...base, existing: read, note: '读不到 clientSn，无法写评分字段。' }
     }
-    const { payload, plan, problems } = buildReportPayload(args, sessionSn, clientSn)
+    const { payload, plan, problems } = buildReportPayload(effectiveArgs, sessionSn, clientSn, indexMap)
     if (problems.length > 0) {
       return { ok: false, submitted: false, existing: read, plan, problems, note: '有校验问题，未提交。' }
     }
@@ -142,8 +202,11 @@ export const reportTool = {
       }
     }
 
-    // 4. 真提交
-    const subRes = await runEval(moliPath, submitScript(url, payload), {
+    // 4. 真提交。__indexMap / __clientSn 给提交脚本用：
+    // 它要把「<Field>_<clientSn>」的真字段和「List[i].Field」隐藏副本对齐，
+    // 多人一节课时每位学生的 index 不一样。
+    const submitPayload = { ...payload, __indexMap: indexMap, __clientSn: clientSn }
+    const subRes = await runEval(moliPath, submitScript(url, submitPayload), {
       disablePageJs: true, wait: 'domcontentloaded', delayMs: 300,
       page: SESSION_PAGE, timeoutMs: 120_000,
     })

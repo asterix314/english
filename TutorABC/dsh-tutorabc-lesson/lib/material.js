@@ -46,14 +46,16 @@ export function normalizeMaterial(data) {
   const basic = data?.materialBasic || {}
   const files = Array.isArray(data?.materialFileList) ? data.materialFileList : []
   const clients = Array.isArray(data?.clientBaseInfoList) ? data.clientBaseInfoList : []
-  const student = clients
+  // 每位学生都保留：接口返回几人，这里就有几个名字
+  const students = clients
     .map((c) => {
-      const name = str(c?.cname)
+      const name = str(c?.cname) || str(c?.simpleName)
       const level = str(c?.englishLevel)
-      return name + (level ? ` (Level ${level})` : '')
+      const label = name + (level ? ` (Level ${level})` : '')
+      return { clientSn: str(c?.clientSn), name, label }
     })
-    .filter((s) => s !== '')
-    .join(', ')
+    .filter((s) => s.name !== '')
+  const student = students.map((s) => s.label).filter(Boolean).join(', ')
 
   // 音频 URL：从每条文件记录里挖 audio/voice/mp3 等字段，或以 .mp3 等结尾的 URL。
   const AUDIO_EXT = /\.(mp3|wav|m4a|aac|ogg|webm)(\?|$)/i
@@ -87,6 +89,7 @@ export function normalizeMaterial(data) {
     audioByPage,
     notes: expandNotes(data?.materialNoteList),
     student,
+    students,
     fileKeysSample: Array.isArray(data?.fileKeysSample) ? data.fileKeysSample : [],
   }
 }
@@ -99,6 +102,8 @@ export function normalizeClient(client) {
   const interests = Array.isArray(b?.englishDcgs?.interest) ? b.englishDcgs.interest : []
   const prefer = Array.isArray(b?.preferences?.prefer) ? b.preferences.prefer : []
   const dislike = Array.isArray(b?.preferences?.dislike) ? b.preferences.dislike : []
+  // preferences.note：站点给老师的额外要求（如 VIP 注意事项），容易漏掉，这里保留
+  const preferNote = str(b?.preferences?.note)
   const tags = Array.isArray(b?.tags) ? b.tags.map((t) => str(t?.name)).filter(Boolean) : []
 
   return {
@@ -114,6 +119,7 @@ export function normalizeClient(client) {
     interests,
     prefer,
     dislike,
+    preferNote,
     rating: client.rating || null,
     knowledge: client.knowledge || null,
     points: Array.isArray(client.points) ? client.points : [],
@@ -131,6 +137,7 @@ export function renderStudentProfile(client, { title = '', sessionSn = '' } = {}
   lines.push('')
   if (title) lines.push(`课件：${title}`, '')
   if (sessionSn) lines.push(`课程 sessionSn：${sessionSn}`, '')
+  if (client.clientSn) lines.push(`学生编号 clientSn：${client.clientSn}`, '')
 
   // 基本信息
   lines.push('## 基本信息')
@@ -153,6 +160,10 @@ export function renderStudentProfile(client, { title = '', sessionSn = '' } = {}
   if (client.prefer && client.prefer.length) {
     lines.push('', '### 偏好（学生喜欢的教学方式）')
     for (const p of client.prefer) lines.push(`- ${p}`)
+  }
+  if (client.preferNote) {
+    lines.push('', '### 平台备注（preferences.note）')
+    lines.push(client.preferNote)
   }
   if (client.dislike && client.dislike.length) {
     lines.push('', '### 不喜欢')
@@ -238,8 +249,15 @@ export function renderMaterialText(value) {
   lines.push(`《${value.title || '(无标题)'}》`)
 
   // 学生档案：基本信息 + 历史报告 + 内部备注，这是备课最需要的上下文
-  const c = value.client
-  if (c) {
+  // 一节课可能有多位学生：逐个列出，别只写第一个。
+  const clientList = Array.isArray(value.clients) && value.clients.length
+    ? value.clients
+    : (value.client ? [value.client] : [])
+  if (clientList.length > 1) {
+    lines.push('')
+    lines.push(`本节课共 ${clientList.length} 位学生：${clientList.map((c) => c.name || '未知').join('、')}`)
+  }
+  for (const c of clientList) {
     lines.push('')
     lines.push(`学生：${c.name || value.student || '(未知)'}`)
     const bits = []
@@ -250,6 +268,7 @@ export function renderMaterialText(value) {
     if (bits.length) lines.push(bits.join(' · '))
     if (c.tags.length) lines.push(`标签：${c.tags.join(' / ')}`)
     if (c.prefer.length) lines.push(`偏好：${c.prefer.join('；')}`)
+    if (c.preferNote) lines.push(`平台备注：${c.preferNote}`)
     if (c.dislike.length) lines.push(`不喜欢：${c.dislike.join('；')}`)
     if (c.interests.length) lines.push(`兴趣：${c.interests.join('; ')}`)
 
@@ -271,7 +290,9 @@ export function renderMaterialText(value) {
         lines.push(t.content)
       }
     }
-  } else if (value.student) {
+  }
+  if (!clientList.length && value.student) {
+    lines.push('')
     lines.push(`学生：${value.student}`)
   }
 

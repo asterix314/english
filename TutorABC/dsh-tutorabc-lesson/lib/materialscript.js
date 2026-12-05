@@ -6,7 +6,7 @@ import { API_ROOT } from './moli.js'
 
 export function materialScript(req, clientSn) {
   return `(async () => {
-  const out = { token: '', api: null, images: [], audios: [], client: null, error: '' }
+  const out = { token: '', api: null, images: [], audios: [], client: null, clients: [], error: '' }
   try { out.token = localStorage.getItem('sessionToken') || '' } catch (e) { out.error = 'localStorage 不可读：' + e.message }
   if (!out.token) {
     try {
@@ -106,11 +106,26 @@ export function materialScript(req, clientSn) {
 
     // 学生档案：含 Last 10 Sessions' Review（consultantComments）与内部 TA 备注（taSuggestions）。
     // 这两个都是教师课后 progress report 的回填内容，备课时最有用。
-    const clientSnFromData = out.api.data && out.api.data.clientBaseInfoList && out.api.data.clientBaseInfoList[0]
-      ? out.api.data.clientBaseInfoList[0].clientSn : null
+    //
+    // 一节课可能有多个学生（clientBaseInfoList 每个元素一位），
+    // 早期版本只取 [0] 的详细档案，其余学生连名字都丢掉。现在逐个取，
+    // 每个都放进 out.clients；out.client 保留为第一位（兼容旧字段）。
+    const clientList = (out.api.data && Array.isArray(out.api.data.clientBaseInfoList))
+      ? out.api.data.clientBaseInfoList : []
     // clientSn 是 Node 侧参数，必须作为字面量嵌进浏览器脚本，不能在模板里直接引用
-    const cs = ${JSON.stringify(clientSn ?? null)} || clientSnFromData
-    if (cs) {
+    const forcedCs = ${JSON.stringify(clientSn ?? null)}
+    // 要取详细档案的学生：接口给的全部 + 用户指定的（若不在列表里也取）
+    const targets = []
+    for (const c of clientList) {
+      if (c && c.clientSn) targets.push({ clientSn: c.clientSn, base: c })
+    }
+    if (forcedCs && !targets.some((t) => String(t.clientSn) === String(forcedCs))) {
+      targets.push({ clientSn: forcedCs, base: null })
+    }
+
+    for (const t of targets) {
+      const cs = t.clientSn
+      let detail = null
       try {
         const cr = await fetch(${JSON.stringify(API_ROOT + '/css/consultantSession/getClientInfo')}, {
           method: 'POST',
@@ -128,14 +143,14 @@ export function materialScript(req, clientSn) {
         const cj = await cr.json().catch(() => null)
         if (cj && cj.success && cj.data) {
           const e = cj.data.evaluationInfoDto || {}
-          out.client = {
-            base: cj.data.clientBaseInfo || null,
+          detail = {
+            base: cj.data.clientBaseInfo || t.base || null,
             comments: (e.consultantComments || []).map((c) => ({
               date: c.date || '', conName: c.conName || '', comment: c.comment || '',
             })),
-            taSuggestions: (e.taSuggestions || []).map((t) => ({
-              date: t.date || '', conName: t.conName || '', content: t.content || '',
-              tags: Array.isArray(t.tags) ? t.tags : [],
+            taSuggestions: (e.taSuggestions || []).map((x) => ({
+              date: x.date || '', conName: x.conName || '', content: x.content || '',
+              tags: Array.isArray(x.tags) ? x.tags : [],
             })),
             rating: e.ratingFromOtherConsultant || null,
             knowledge: e.knowledgePointRating || null,
@@ -143,7 +158,23 @@ export function materialScript(req, clientSn) {
           }
         }
       } catch (e) {}
+
+      // 详细接口失败也要保留这个学生（至少名字/等级），不能整条丢掉
+      if (!detail) {
+        detail = {
+          base: t.base || null,
+          comments: [], taSuggestions: [], rating: null, knowledge: null, points: [],
+        }
+      }
+      // 详细接口返回的 base 可能没有 clientSn，补上
+      if (detail.base && !detail.base.clientSn) {
+        try { detail.base = { ...detail.base, clientSn: cs } } catch (e) {}
+      }
+      out.clients.push({ clientSn: cs, ...detail })
     }
+
+    // 兼容旧字段：第一位学生
+    out.client = out.clients.length ? out.clients[0] : null
 
     // 下载图片（只在接口成功时做）
     const urls = out.api.data ? out.api.data.materialFileList.map((f) => f.image).filter(Boolean) : []

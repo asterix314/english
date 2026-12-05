@@ -144,7 +144,7 @@ textarea{
   width:calc(100% - 32px);padding:8px 10px;border:1px solid var(--line);border-radius:4px;
   font:13.5px/1.6 var(--font);resize:vertical;
 }
-#clientProgress{min-height:220px}
+.client-progress{min-height:220px}
 .counter{font-size:12px;color:var(--muted);text-align:right;margin-top:4px}
 .counter.warn{color:var(--warn);font-weight:600}
 
@@ -154,6 +154,22 @@ textarea{
 }
 .client-head label.inline{display:inline-flex;align-items:center;gap:4px;font-weight:400}
 .client-head label.red{color:var(--warn)}
+
+/* ---------- 多位学生：一人一块 ---------- */
+/* 块内的元素不再是 .panel 的直接子元素，所以左右留白要自己加 */
+.client-block{
+  border:1px solid var(--line2);border-radius:6px;padding:2px 0 16px;margin:14px 0;
+  background:var(--card);
+}
+.client-block > .client-head{margin:12px 16px 0}
+.client-block > table{margin-left:16px;margin-right:16px}
+.client-block > .banner.light{margin-left:16px;margin-right:16px}
+.client-block > textarea{margin-left:16px;margin-right:16px}
+.client-block > .counter{margin-left:16px;margin-right:16px}
+.client-block > .tags{margin-left:16px;margin-right:16px}
+.client-block > .upgrade{margin-left:16px;margin-right:16px}
+.client-block .client-name{font-size:14px;color:var(--ink)}
+#clientBlocks:empty{display:none}
 
 .tags{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px;margin-top:8px}
 .tags label{display:flex;align-items:flex-start;gap:6px;font-size:12.5px;padding:6px 8px;border:1px solid var(--line2);border-radius:4px;background:var(--tag-bg)}
@@ -191,6 +207,10 @@ textarea{
 .student-body .comment,.student-body .note-item{background:var(--comment-bg);border-left:3px solid var(--comment-border);padding:7px 10px;margin:6px 0;font-size:12.5px;white-space:pre-wrap}
 .student-body .comment.ta{background:var(--comment-ta-bg);border-left-color:var(--comment-ta-border)}
 .student-body .comment-head{font-weight:700;color:var(--muted);font-size:12px}
+/* 多人一节课：学生之间用分隔线隔开 */
+.student-body hr.sep{border:0;border-top:1px solid var(--line2);margin:16px 0 10px}
+/* 往期评价 tab 里，每位学生一个小标题 */
+.review-student{font-size:13px;color:var(--accent);border-bottom:1px solid var(--line2);padding-bottom:4px;margin-top:14px}
 .panel-head a.btn{text-decoration:none;line-height:1.6}
 .panel-head .hint{margin-left:auto;font-size:12px;color:var(--muted)}
 

@@ -108,6 +108,118 @@ function stripFence(text) {
   return t
 }
 
+// ---------- 选模型：必须真的能看图 ----------
+// 教训：某些模型在目录里标着 supportsImages:true，实际调用时却把图片块当文本占位符
+// （输出里出现 sha256:xxx 或 "slide images were omitted"），生成的讲稿完全对不上课件。
+// 所以不能只信元数据，还要：
+//   1) 优先选声明支持图片的模型；
+//   2) 生成后用「模型是否真的读到了图」做校验（见 looksBlind）；
+//   3) 不行就换下一个候选模型重试，全都不行才报错 —— 绝不静默产出坏讲稿。
+const SCRIPT_MODEL_ENV = 'TUTORABC_SCRIPT_MODEL'
+
+// 这些短语说明模型没看到图片，只是在猜
+const BLIND_PATTERNS = [
+  'omitted', 'placeholder', 'text-only', 'text only', 'not visible', 'no image',
+  'images are not', 'image is not', 'cannot see', 'can not see', "can't see",
+  'unable to see', 'not provided', 'unreadable', 'no pictures', 'not available in the input',
+]
+
+// 判断一份「全局分析」是不是盲写产物
+export function looksBlind(analysis, slideCount) {
+  const ov = String(analysis?.overview || '').toLowerCase()
+  if (BLIND_PATTERNS.some((p) => ov.includes(p))) return true
+  const pages = Array.isArray(analysis?.pages) ? analysis.pages : []
+  if (pages.length === 0) return true
+  let blindPages = 0
+  for (const p of pages) {
+    const focus = String(p?.focus || '').toLowerCase()
+    if (BLIND_PATTERNS.some((pat) => focus.includes(pat))) blindPages++
+  }
+  // 超过三分之一页面读不出内容，就认为这次通读无效
+  return blindPages > Math.max(0, Math.floor(pages.length / 3))
+}
+
+function modelSupportsImages(m) {
+  if (!m) return false
+  return m.supportsImages === true || m.multimodal === true || m.capabilities?.images === true || m.capabilities?.vision === true
+}
+
+// 已知「目录里标着支持图片、实际却读不到图」的模型。
+// 实测：hy4flash-free 生成的 overview 总是说 "slide images were omitted"。
+// 把它们排到候选列表最后，避免每次都先浪费一次完整调用。
+const KNOWN_BLIND_MODELS = ['hy4flash-free']
+function isKnownBlind(model) {
+  const m = String(model || '').toLowerCase()
+  return KNOWN_BLIND_MODELS.some((k) => m === k || m.includes(k))
+}
+
+// 默认首选模型：验证过能看图、速度快（13 页两遍约 40 秒）。
+// 没有指定环境变量时排在所有候选最前面；可用 TUTORABC_SCRIPT_MODEL 覆盖。
+const DEFAULT_SCRIPT_MODEL = { provider: 'workbuddy', model: 'deepseek-v4.1-flash' }
+function isDefaultModel(c) {
+  return (
+    String(c.provider || '').toLowerCase() === DEFAULT_SCRIPT_MODEL.provider &&
+    String(c.model || '').toLowerCase() === DEFAULT_SCRIPT_MODEL.model
+  )
+}
+
+// 按优先级给出候选模型列表：
+//   默认用 DEFAULT_SCRIPT_MODEL（用户要求默认首选 deepseek-v4.1-flash）；
+//   如果设了 TUTORABC_SCRIPT_MODEL，则以它为首选（覆盖默认）。
+async function pickScriptModels(ctx) {
+  const out = []
+  const seen = new Set()
+  const push = (provider, model, supportsImages) => {
+    if (!provider || !model) return
+    const key = `${provider}/${model}`
+    if (seen.has(key)) return
+    seen.add(key)
+    out.push({ provider, model, supportsImages: supportsImages === true })
+  }
+
+  // 1) 环境变量显式指定：用户主动换了模型，就让它排第一
+  const forced = String(process.env[SCRIPT_MODEL_ENV] || '').trim()
+  let forcedKey = ''
+  if (forced) {
+    const m = forced.match(/^([^/]+)\/(.+)$/)
+    const fp = m ? m[1] : 'workbuddy'
+    const fm = m ? m[2] : forced
+    push(fp, fm, true)
+    forcedKey = `${fp}/${fm}`
+  }
+
+  // 2) 默认首选：没有环境变量时排第一（用户明确要求）
+  push(DEFAULT_SCRIPT_MODEL.provider, DEFAULT_SCRIPT_MODEL.model, true)
+
+  // 3) 当前会话选中的模型（用户可能自己切到了别的能看图模型）
+  try {
+    const sel = ctx.agentDefaultModel && ctx.agentDefaultModel.currentSelection && ctx.agentDefaultModel.currentSelection()
+    if (sel && sel.provider && sel.model) {
+      push(sel.provider, sel.model, sel.supportsImages === true || sel.capabilities?.images === true)
+    }
+  } catch (e) {}
+
+  // 4) 遍历所有 provider 的模型：声明支持图片的排前面
+  try {
+    const providers = ctx.llm.listProviders() || []
+    for (const p of providers) {
+      let models = []
+      try { models = (await ctx.llm.listModels(p.id)) || [] } catch (e) { continue }
+      for (const m of models) push(p.id, m.id, modelSupportsImages(m))
+    }
+  } catch (e) {}
+
+  // 排序：环境变量指定 → 默认模型 → 能看图 → 已知盲写垫底；同组内保持原有顺序。
+  const key = (c) => `${c.provider}/${c.model}`
+  const rank = (c) => {
+    if (forcedKey && key(c) === forcedKey) return -2
+    if (isDefaultModel(c)) return -1
+    if (isKnownBlind(c.model)) return 2
+    return c.supportsImages ? 0 : 1
+  }
+  return out.sort((a, b) => rank(a) - rank(b))
+}
+
 // 严格校验模型输出：必须是数组，长度与 slide 集合一致，字段类型正确
 function validateAndMerge(script, raw) {
   let arr
@@ -366,10 +478,19 @@ export async function handleGenerate(ctx, { sessionSn, refresh = false } = {}) {
   } catch (e) {}
 
   // 学生画像（只取开头几行，够模型了解水平/偏好即可）
+  // 一节课可能有多位学生：student.md 里每位一段，这里要把每位都带上，
+  // 但每人只取前面若干行，避免把整份档案塞进 prompt。
   let student = ''
   try {
     const sf = join(dir, 'student.md')
-    if (existsSync(sf)) student = readFileSync(sf, 'utf8').split('\n').slice(0, 24).join('\n')
+    if (existsSync(sf)) {
+      const md = readFileSync(sf, 'utf8')
+      // 按 '---' 分隔的每位学生块
+      const blocks = md.split(/^---$/m).map((b) => b.trim()).filter(Boolean)
+      student = blocks
+        .map((b) => b.split('\n').slice(0, 20).join('\n'))
+        .join('\n\n---\n\n')
+    }
   } catch (e) {}
 
   const structured = planStructure(slideCount, Number(meta.duration) || 45)
@@ -385,30 +506,48 @@ export async function handleGenerate(ctx, { sessionSn, refresh = false } = {}) {
   }
   const hasImages = slideImages.length > 0
 
-  // 选模型：当前会话选择；失败则退回第一个可用模型。
-  // 阶段 1 看图需要多模态能力；若当前模型不支持图片，会在调用后降级（见下方）或报错提示。
-  let provider, model, supportsImages = false
-  try {
-    const sel = ctx.agentDefaultModel && ctx.agentDefaultModel.currentSelection && ctx.agentDefaultModel.currentSelection()
-    if (sel && sel.provider && sel.model) {
-      provider = sel.provider; model = sel.model
-      supportsImages = sel.supportsImages === true || sel.capabilities?.images === true
-    }
-  } catch (e) {}
-  if (!provider) {
+  // 选模型：必须真的能看图。候选按「声明支持图片」优先排序，
+  // 逐个尝试；如果某次通读看起来是盲写的（没读到图），换下一个模型重来。
+  const candidates = await pickScriptModels(ctx)
+  if (!candidates.length) return { ok: false, error: '没有可用的模型，未生成讲稿' }
+
+  // 逐个候选尝试生成。只有通过「真的读到图」校验的那次才算成功。
+  let lastError = ''
+  const attempts = []
+  for (const cand of candidates) {
+    const provider = cand.provider
+    const model = cand.model
+    const supportsImages = cand.supportsImages
     try {
-      const providers = ctx.llm.listProviders()
-      if (providers && providers.length) {
-        provider = providers[0].id
-        const models = await ctx.llm.listModels(provider)
-        if (models && models.length) {
-          model = models[0].id
-          supportsImages = models[0].supportsImages === true || models[0].multimodal === true
-        }
-      }
-    } catch (e) {}
+      const r = await generateWithModel(ctx, {
+        provider, model, supportsImages, dir, file, metaPath, meta, sn,
+        student, guideByPage, structured, pages, slideImages, hasImages, slideCount,
+      })
+      attempts.push({ provider, model, ok: true, note: r.note || '' })
+      return { ...r, attempts }
+    } catch (e) {
+      const msg = String((e && e.message) || e)
+      attempts.push({ provider, model, ok: false, note: msg })
+      lastError = msg
+      // 「模型盲写」或「该模型不可用」都换下一个；其它致命错误（如磁盘写失败）保持原样抛出
+      continue
+    }
   }
-  if (!provider || !model) return { ok: false, error: '没有可用的模型，未生成讲稿' }
+
+  return {
+    ok: false,
+    error: `所有候选模型都没能基于真实课件生成讲稿。最后一次错误：${lastError}`,
+    attempts,
+    hint: `可以设置环境变量 ${SCRIPT_MODEL_ENV}=provider/model 指定一个确认能看图的模型。`,
+  }
+}
+
+// 用指定模型跑一次完整的两阶段生成。成功返回结果对象；失败抛错（由调用方换模型重试）。
+async function generateWithModel(ctx, opts) {
+  const {
+    provider, model, supportsImages, dir, file, metaPath, meta, sn,
+    student, guideByPage, structured, pages, slideImages, hasImages, slideCount,
+  } = opts
 
   try {
     // 阶段 1：全局通读（有图片就把图片一起喂进去；没有图片时退化为纯文字分析）。
@@ -426,6 +565,20 @@ export async function handleGenerate(ctx, { sessionSn, refresh = false } = {}) {
     const analysisRaw = await collectText(ctx.llm.stream(analyzeOpts))
     logResult({ purpose: 'tutorabc-script-analyze', provider, model, raw: analysisRaw, ok: !!analysisRaw })
     if (!analysisRaw || !analysisRaw.trim()) throw new Error('全局分析没有返回内容，未生成讲稿')
+
+    // 关键校验：模型是不是真的看到了图？
+    // 有些模型口口声声 supportsImages，实际把图片当占位符 —— 这种输出必须丢弃，换模型重来，
+    // 否则会静默产出一份完全对不上课件的讲稿（这就是之前那个 bug）。
+    if (hasImages) {
+      let blind = false
+      try {
+        blind = looksBlind(JSON.parse(stripFence(analysisRaw).replace(/^[^{]*/, '').replace(/[^}]*$/, '')), slideCount)
+      } catch (e) {
+        blind = true // 解析不了就更不能信
+      }
+      if (blind) throw new Error(`${provider}/${model} 没有真正读到课件图片（输出是盲写占位内容），换下一个模型`)
+    }
+
     const analysis = validateAnalysis(analysisRaw, slideCount)
 
     // 阶段 2：基于全局理解逐页写稿（也带图片，让写稿时能对上画面细节）。
@@ -482,14 +635,13 @@ export async function handleGenerate(ctx, { sessionSn, refresh = false } = {}) {
       provider,
       model,
       pages: newPages.length,
-      provider,
-      model,
       imageCount: slideImages.length,
       scriptUrl: `${DATA_URL}/${sn}/script.json`,
       message: `已用 ${provider}/${model} 通读 ${slideImages.length} 页真实课件并生成全部 ${newPages.length} 页讲稿`,
     }
   } catch (e) {
-    return { ok: false, error: String((e && e.message) || e) }
+    // 抛给外层：让 handleGenerate 换下一个候选模型重试
+    throw e
   }
 }
 

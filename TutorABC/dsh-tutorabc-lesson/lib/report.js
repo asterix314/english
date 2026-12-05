@@ -35,15 +35,18 @@ export const PROGRESS_MAX = 950
 
 const PRESENCE = { ontime: 1, late: 2, missed: 0 }
 
-// Teachers' Note 的标签值（站点用数字编码，这里按顺序给出；不确定的标签宁可不传）
+// Teachers' Note 的标签。
+// 站点的复选框 name="SuggestionTag_<clientSn>"，value 是英文文案（实测，不是数字编码）；
+// 同时还有一个隐藏副本 ProgressReportClientInfoList[i].SuggestionTag，
+// 内容是所有勾选标签用 ", " 连接的字符串。
 export const SUGGESTION_TAGS = {
   parentalInvolvement: 'Excessive parental involvement',
   backgroundNoise: 'Background noise',
   inappropriateBehavior: 'Inappropriate behavior',
   concentration: 'Concentration difficulty',
   accountSharing: 'Account sharing anomaly',
-  learningDifficulty: 'Student learning difficulty',
-  outperforming: 'Student outperforming',
+  learningDifficulty: 'Student learning difficulty - set goal for teachers to follow up',
+  outperforming: 'Student outperforming - set higher goal for teachers to follow up',
   other: 'Other',
 }
 
@@ -53,55 +56,157 @@ export function countChars(text) {
 
 // 把参数组装成「表单字段 → 值」的 patch，并做校验。
 // 只放确实要写的字段：没传的项不覆盖，避免把已有值清空。
-export function buildReportPayload(args, sessionSn, clientSn) {
+//
+// 一节课可能有多位学生，站点用 ProgressReportClientInfoList[i] 一人一块。
+// 两种传法：
+//   1) 扁平（旧）：args.clientProgress / ratings / ...  → 写第 0 位（用 clientSn 定位）
+//   2) 多人（新）：args.students = [{ clientSn, clientProgress, teachersNote, ratings, ... }, ...]
+//      → 每位学生写各自的 index（由 clientSn → index 映射决定）
+export function buildReportPayload(args, sessionSn, clientSn, indexMap = {}) {
   // clientSn 是学生 id（如 700004170），评分字段名要用它；sessionSn 不是同一个东西
   const cSn = String(clientSn ?? '')
   const payload = {}
   const plan = {}
   const problems = []
+  const indexOf = (sn) => (indexMap[sn] !== undefined ? Number(indexMap[sn]) : 0)
 
-  // ---- 客户可见正文
-  const progress = typeof args?.clientProgress === 'string' ? args.clientProgress.trim() : ''
-  if (progress !== '') {
-    const n = countChars(progress)
-    if (n < PROGRESS_MIN) problems.push(`Client's Progress 只有 ${n} 字符，少于下限 ${PROGRESS_MIN}。`)
-    if (n > PROGRESS_MAX) problems.push(`Client's Progress 有 ${n} 字符，超过上限 ${PROGRESS_MAX}。`)
-    payload['ProgressReportClientInfoList[0].Comments'] = progress
-    plan.clientProgress = { chars: n, text: progress }
-  }
-
-  // ---- 内部备注
-  const note = typeof args?.teachersNote === 'string' ? args.teachersNote.trim() : ''
-  if (note !== '') {
-    payload['ProgressReportClientInfoList[0].Suggestion'] = note
-    plan.teachersNote = note
-  }
-
-  // ---- 评分
-  const ratings = args?.ratings && typeof args.ratings === 'object' ? args.ratings : {}
-  const ratingFields = {
+  const RATING_FIELDS = {
     participation: 'Participation',
     pronunciation: 'Pronunciation',
     comprehension: 'Comprehension',
     creativity: 'Creativity',
     fluency: 'Fluency',
   }
-  const applied = {}
-  for (const [key, field] of Object.entries(ratingFields)) {
-    if (ratings[key] === undefined) continue
-    const value = toRating(ratings[key])
-    if (value === null) {
-      problems.push(`评分 ${key} 的值 "${ratings[key]}" 无法识别（用 1-5 或 Outstanding/Excellent/Great/Good/Fair）。`)
-      continue
-    }
-    // 站点表单实际用的是 <Field>_<clientSn>（页面里同时存在 List[0].Field 的隐藏副本，
-    // 但带 checked 的是前者）。这里必须写前者，否则不生效。
-    payload[`${field}_${cSn}`] = String(value)
-    applied[key] = RATING_NAMES[value]
-  }
-  if (Object.keys(applied).length > 0) plan.ratings = applied
 
-  // ---- 课件评分
+  // 写一位学生的所有字段。返回该学生的 plan 片段。
+  function applyStudent(student, index, sn) {
+    const out = { progress: null, note: null, ratings: {}, tags: [] }
+
+    // ---- 客户可见正文
+    const progress = typeof student?.clientProgress === 'string' ? student.clientProgress.trim() : ''
+    if (progress !== '') {
+      const n = countChars(progress)
+      if (n < PROGRESS_MIN) problems.push(`Client's Progress（${student?.name || sn || '学生'}）只有 ${n} 字符，少于下限 ${PROGRESS_MIN}。`)
+      if (n > PROGRESS_MAX) problems.push(`Client's Progress（${student?.name || sn || '学生'}）有 ${n} 字符，超过上限 ${PROGRESS_MAX}。`)
+      payload[`ProgressReportClientInfoList[${index}].Comments`] = progress
+      out.progress = { chars: n, text: progress }
+    }
+
+    // ---- 内部备注
+    const note = typeof student?.teachersNote === 'string' ? student.teachersNote.trim() : ''
+    if (note !== '') {
+      payload[`ProgressReportClientInfoList[${index}].Suggestion`] = note
+      out.note = note
+    }
+
+    // ---- 评分
+    const ratings = student?.ratings && typeof student.ratings === 'object' ? student.ratings : {}
+    for (const [key, field] of Object.entries(RATING_FIELDS)) {
+      if (ratings[key] === undefined) continue
+      const value = toRating(ratings[key])
+      if (value === null) {
+        problems.push(`评分 ${key} 的值 "${ratings[key]}" 无法识别（用 1-5 或 Outstanding/Excellent/Great/Good/Fair）。`)
+        continue
+      }
+      // 站点表单实际用的是 <Field>_<clientSn>（页面里同时存在 List[i].Field 的隐藏副本，
+      // 但带 checked 的是前者）。这里必须写前者，否则不生效。
+      payload[`${field}_${sn}`] = String(value)
+      out.ratings[key] = RATING_NAMES[value]
+    }
+
+    // ---- Learning Goals（学习目标）
+    // 站点字段名是 <pointId>_<clientSn>（由 getScoreRecord 返回的 point.id 决定）。
+    // goalRatings 形如 { "697": 4, "715": 3 }；值为 0/空表示这道题不评（不写）。
+    const goalRatings = student?.goalRatings && typeof student.goalRatings === 'object' ? student.goalRatings : {}
+    const appliedGoals = {}
+    for (const [id, raw] of Object.entries(goalRatings)) {
+      if (!/^\d+$/.test(String(id))) continue
+      // 0 / 空 = 这道题未评，不写（站点也是不选）
+      if (raw === undefined || raw === null || raw === '' || Number(raw) === 0) continue
+      const value = toRating(raw)
+      if (value === null) {
+        problems.push(`学习目标 ${id} 的评分 "${raw}" 无法识别（用 1-5 或 Outstanding/Excellent/Great/Good/Fair）。`)
+        continue
+      }
+      payload[`${id}_${sn}`] = String(value)
+      appliedGoals[id] = RATING_NAMES[value]
+    }
+    if (Object.keys(appliedGoals).length > 0) out.goalRatings = appliedGoals
+
+    // ---- 出勤 / 技术问题
+    if (student?.presenceStatus !== undefined) {
+      const key = String(student.presenceStatus).trim().toLowerCase().replace(/[\s_-]/g, '')
+      if (PRESENCE[key] === undefined) {
+        problems.push(`presenceStatus "${student.presenceStatus}" 无法识别（onTime / late / missed）。`)
+      } else {
+        payload[`PresenceStatus_${sn}`] = String(PRESENCE[key])
+        out.presenceStatus = student.presenceStatus
+      }
+    }
+    if (student?.hasTechnicalProblem !== undefined) {
+      const v = student.hasTechnicalProblem === true
+      payload[`HasTechnicalProblem_${sn}`] = String(v)
+      out.hasTechnicalProblem = v
+    }
+
+    // ---- Teachers' Note 标签
+    // 站点的复选框 name="SuggestionTag_<clientSn>"，value 是英文文案；
+    // 隐藏副本 ProgressReportClientInfoList[i].SuggestionTag 是逗号连接的字符串。
+    if (typeof student?.suggestionTag === 'string' && student.suggestionTag.trim() !== '') {
+      const wanted = student.suggestionTag.split(',').map((s) => s.trim()).filter(Boolean)
+      const unknown = wanted.filter((t) => SUGGESTION_TAGS[t] === undefined)
+      if (unknown.length > 0) {
+        problems.push(`未知的 suggestionTag：${unknown.join(', ')}（可用：${Object.keys(SUGGESTION_TAGS).join(', ')}）`)
+      } else {
+        const texts = wanted.map((t) => SUGGESTION_TAGS[t])
+        // 复选框：同一个 name 可以有多个值，payload 里用数组存
+        payload[`SuggestionTag_${sn}`] = texts
+        // 隐藏副本：逗号连接
+        payload[`ProgressReportClientInfoList[${index}].SuggestionTag`] = texts.join(',')
+        out.tags = texts
+      }
+    }
+
+    return out
+  }
+
+  // ---- 多人模式
+  const students = Array.isArray(args?.students) ? args.students.filter((s) => s && typeof s === 'object') : []
+  if (students.length > 0) {
+    plan.students = []
+    for (const s of students) {
+      const sn = String(s.clientSn ?? '')
+      if (sn === '') {
+        problems.push('students 里有一位没给 clientSn，无法定位表单字段。')
+        continue
+      }
+      const index = indexOf(sn)
+      const r = applyStudent(s, index, sn)
+      plan.students.push({ clientSn: sn, name: s.name || '', index, ...r })
+    }
+    if (plan.students.length) plan.clientCount = plan.students.length
+  }
+
+  // ---- 扁平模式（旧接口）：写第 0 位
+  const flat = applyStudent({
+    clientProgress: args?.clientProgress,
+    teachersNote: args?.teachersNote,
+    ratings: args?.ratings,
+    presenceStatus: args?.presenceStatus,
+    hasTechnicalProblem: args?.hasTechnicalProblem,
+    suggestionTag: args?.suggestionTag,
+  }, indexOf(cSn), cSn)
+
+  if (!students.length) {
+    if (flat.progress) plan.clientProgress = flat.progress
+    if (flat.note) plan.teachersNote = flat.note
+    if (Object.keys(flat.ratings).length > 0) plan.ratings = flat.ratings
+    if (flat.presenceStatus) plan.presenceStatus = flat.presenceStatus
+    if (flat.hasTechnicalProblem !== undefined) plan.hasTechnicalProblem = flat.hasTechnicalProblem
+    if (flat.tags.length > 0) plan.suggestionTags = flat.tags
+  }
+
+  // ---- 课件评分（整节课一份，不分学生）
   const mat = args?.material && typeof args.material === 'object' ? args.material : {}
   const matApplied = {}
   for (const [key, field] of Object.entries({ length: 'RadioMaterialLength', purpose: 'RadioMaterialPurpose', usability: 'RadioMaterialUsability' })) {
@@ -124,35 +229,6 @@ export function buildReportPayload(args, sessionSn, clientSn) {
   }
   if (Object.keys(matApplied).length > 0) plan.material = matApplied
 
-  // ---- 出勤 / 技术问题
-  if (args?.presenceStatus !== undefined) {
-    const key = String(args.presenceStatus).trim().toLowerCase().replace(/[\s_-]/g, '')
-    if (PRESENCE[key] === undefined) {
-      problems.push(`presenceStatus "${args.presenceStatus}" 无法识别（onTime / late / missed）。`)
-    } else {
-      payload[`PresenceStatus_${cSn}`] = String(PRESENCE[key])
-      plan.presenceStatus = args.presenceStatus
-    }
-  }
-  if (args?.hasTechnicalProblem !== undefined) {
-    const v = args.hasTechnicalProblem === true
-    payload[`HasTechnicalProblem_${cSn}`] = String(v)
-    plan.hasTechnicalProblem = v
-  }
-
-  // ---- Teachers' Note 标签
-  if (typeof args?.suggestionTag === 'string' && args.suggestionTag.trim() !== '') {
-    const wanted = args.suggestionTag.split(',').map((s) => s.trim()).filter(Boolean)
-    const unknown = wanted.filter((t) => SUGGESTION_TAGS[t] === undefined)
-    if (unknown.length > 0) {
-      problems.push(`未知的 suggestionTag：${unknown.join(', ')}（可用：${Object.keys(SUGGESTION_TAGS).join(', ')}）`)
-    } else {
-      // 站点把标签存成 SuggestionTag_<clientSn>，值是按标签顺序拼的数字串；这里只记录意图，
-      // 具体编码留给提交脚本按页面实际字段处理
-      plan.suggestionTags = wanted.map((t) => SUGGESTION_TAGS[t])
-    }
-  }
-
   return { payload, plan, problems }
 }
 
@@ -173,19 +249,43 @@ export function renderReportText(value) {
   }
 
   const plan = value.plan || {}
-  if (plan.clientProgress) {
+  // 多人模式：逐位学生列出
+  if (Array.isArray(plan.students) && plan.students.length) {
     lines.push('')
-    lines.push(`Client's Progress（${plan.clientProgress.chars}/${PROGRESS_MAX} 字符，客户可见）：`)
-    lines.push(plan.clientProgress.text)
-  }
-  if (plan.teachersNote) {
-    lines.push('')
-    lines.push('Teachers\' Note（内部可见）：')
-    lines.push(plan.teachersNote)
-  }
-  if (plan.ratings) {
-    lines.push('')
-    lines.push('评分：' + Object.entries(plan.ratings).map(([k, v]) => `${k}=${v}`).join(' · '))
+    lines.push(`本节课共 ${plan.students.length} 位学生，逐位写入：`)
+    for (const s of plan.students) {
+      lines.push('')
+      lines.push(`── ${s.name || '未知学生'}（clientSn ${s.clientSn}，表单 index ${s.index}）──`)
+      if (s.progress) {
+        lines.push(`Client's Progress（${s.progress.chars}/${PROGRESS_MAX} 字符，客户可见）：`)
+        lines.push(s.progress.text)
+      }
+      if (s.note) {
+        lines.push('Teachers\' Note（内部可见）：')
+        lines.push(s.note)
+      }
+      if (Object.keys(s.ratings || {}).length) {
+        lines.push('评分：' + Object.entries(s.ratings).map(([k, v]) => `${k}=${v}`).join(' · '))
+      }
+      if (s.tags && s.tags.length) lines.push('标签：' + s.tags.join(' · '))
+      if (s.presenceStatus) lines.push(`出勤：${s.presenceStatus}`)
+      if (s.hasTechnicalProblem !== undefined) lines.push(`技术问题：${s.hasTechnicalProblem}`)
+    }
+  } else {
+    if (plan.clientProgress) {
+      lines.push('')
+      lines.push(`Client's Progress（${plan.clientProgress.chars}/${PROGRESS_MAX} 字符，客户可见）：`)
+      lines.push(plan.clientProgress.text)
+    }
+    if (plan.teachersNote) {
+      lines.push('')
+      lines.push('Teachers\' Note（内部可见）：')
+      lines.push(plan.teachersNote)
+    }
+    if (plan.ratings) {
+      lines.push('')
+      lines.push('评分：' + Object.entries(plan.ratings).map(([k, v]) => `${k}=${v}`).join(' · '))
+    }
   }
   if (plan.material) {
     const m = plan.material
@@ -199,9 +299,17 @@ export function renderReportText(value) {
   }
   if (plan.presenceStatus) lines.push(`出勤：${plan.presenceStatus}`)
   if (plan.hasTechnicalProblem !== undefined) lines.push(`技术问题：${plan.hasTechnicalProblem}`)
+  if (plan.suggestionTags && plan.suggestionTags.length) lines.push('标签：' + plan.suggestionTags.join(' · '))
 
   const ex = value.existing
-  if (ex && ex.client && ex.client.comments) {
+  if (ex && Array.isArray(ex.clients) && ex.clients.length) {
+    lines.push('')
+    lines.push('表单里已有的 Client\'s Progress（会被覆盖）：')
+    for (const c of ex.clients) {
+      const txt = String(c.comments || '').trim()
+      lines.push(`  · ${c.name || c.clientSn || '未知'}：${txt === '' ? '（空）' : txt.slice(0, 200)}`)
+    }
+  } else if (ex && ex.client && ex.client.comments) {
     lines.push('')
     lines.push('表单里已有的 Client\'s Progress（会被覆盖）：')
     lines.push(ex.client.comments.trim() === '' ? '  （空）' : ex.client.comments.trim().slice(0, 300))

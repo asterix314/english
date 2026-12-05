@@ -148,7 +148,8 @@ export async function handleSubmit(body) {
   const ensured = await ensureLogin(moli)
   if (!ensured.ok) return { ok: false, error: `登录态已过期，且自动续期失败：${ensured.note}` }
 
-  // 先读表单拿 clientSn（评分字段名要用）
+  // 先读表单拿 clientSn（评分字段名要用）和 clientSn → index 映射
+  // （一节课可能有多位学生，表单里每人一块 ProgressReportClientInfoList[i]）
   const url = reportUrl(sessionSn, { conSn: conSn || DEFAULT_CONSN })
   const readRes = await runEval(moli, readScript(url), {
     disablePageJs: true, wait: 'domcontentloaded', delayMs: 300,
@@ -158,19 +159,42 @@ export async function handleSubmit(body) {
   const read = parseJson(readRes.stdout)
   if (!read || read.ok !== true) return { ok: false, error: '读取表单失败' }
   const clientSn = read.clientSn || ''
-  if (clientSn === '') return { ok: false, error: '读不到 clientSn，无法写评分' }
+  const formClients = Array.isArray(read.clients) ? read.clients : []
+  const indexMap = {}
+  for (const c of formClients) {
+    if (c && c.clientSn) indexMap[String(c.clientSn)] = Number(c.index)
+  }
+  if (clientSn === '' && formClients.length === 0) {
+    return { ok: false, error: '读不到 clientSn，无法写评分' }
+  }
+
+  // 多人模式：把每个学生的 clientSn 定位到表单 index
+  let effectiveFields = fields
+  if (Array.isArray(fields?.students) && fields.students.length) {
+    effectiveFields = {
+      ...fields,
+      students: fields.students.map((s, i) => {
+        const sn = String(s?.clientSn || formClients[i]?.clientSn || '')
+        const fc = formClients.find((c) => String(c.clientSn) === sn) || formClients[i]
+        return { ...s, clientSn: sn, name: s?.name || fc?.name || '' }
+      }),
+    }
+  }
 
   const { payload, plan, problems } = buildReportPayload(
     {
-      clientProgress: fields.clientProgress,
-      teachersNote: fields.teachersNote,
-      ratings: fields.ratings,
-      material: fields.material,
-      presenceStatus: fields.presenceStatus,
-      hasTechnicalProblem: fields.hasTechnicalProblem,
+      clientProgress: effectiveFields.clientProgress,
+      teachersNote: effectiveFields.teachersNote,
+      ratings: effectiveFields.ratings,
+      material: effectiveFields.material,
+      presenceStatus: effectiveFields.presenceStatus,
+      hasTechnicalProblem: effectiveFields.hasTechnicalProblem,
+      suggestionTag: effectiveFields.suggestionTag,
+      students: effectiveFields.students,
     },
     sessionSn,
     clientSn,
+    indexMap,
   )
 
   if (problems.length > 0) return { ok: false, error: '校验未通过', problems, plan }
@@ -180,7 +204,8 @@ export async function handleSubmit(body) {
     return { ok: true, dryRun: true, plan, payload, message: '未提交（confirm 不为 true）' }
   }
 
-  const subRes = await runEval(moli, submitScript(url, payload), {
+  const submitPayload = { ...payload, __indexMap: indexMap, __clientSn: clientSn }
+  const subRes = await runEval(moli, submitScript(url, submitPayload), {
     disablePageJs: true, wait: 'domcontentloaded', delayMs: 300,
     page: SESSION_PAGE, timeoutMs: 120_000,
   })

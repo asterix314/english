@@ -35,13 +35,116 @@ export function readScript(url) {
       const el = doc.querySelector('textarea[name="' + name + '"]')
       return el ? (el.textContent || '') : ''
     }
-    // 站点用畸形属性 =check；DOMParser 会把它当成无效属性丢掉，
-    // 所以要在原始 HTML 里按 name+value 定位，再看紧跟着的那段有没有 check
-    const checked = (prefix) => {
-      const re = new RegExp('name="' + prefix + '_[0-9]+"[^>]*value="([0-9])"[^>]*check', 'i')
-      const m = html.match(re)
-      return m ? m[1] : ''
+    // 站点把被选中的 radio/checkbox 写成 checked="checked"（HTML 实体转义成 &quot;），
+    // 同时每个 input 还带一个畸形属性 =check（无效属性）。
+    // 早先的正则 'value="x"[^>]*check' 会把「上一个 input 的 =check」当成选中标记，
+    // 导致总是读到每组的第一个值（评分全变成 5）——这是报告页数据错误的根因。
+    // 正确做法：逐个 input 标签看它自己的属性里有没有 checked=。
+    const isCheckedTag = (tag) => /checked\s*=/i.test(tag)
+    // 在一组同名 radio 里找被选中的那个，返回它的 value（没有就返回空串）
+    const checkedFor = (prefix, sn) => {
+      const name = prefix + '_' + (sn || '[0-9]+')
+      // 精确匹配某个 name 的所有 input 标签
+      const re = new RegExp('<input[^>]*name="' + name + '"[^>]*>', 'gi')
+      for (const m of html.matchAll(re)) {
+        if (!isCheckedTag(m[0])) continue
+        const v = m[0].match(/value="([^"]*)"/i)
+        if (v) return v[1]
+      }
+      return ''
     }
+    const checked = (prefix) => checkedFor(prefix, null)
+
+    // 不带 clientSn 后缀的 radio 组（课件评分 RadioMaterialLength 等）：
+    // 同样不能直接取第一个 input 的 value —— 那永远是 "5"，而站点选中可能是 4。
+    const checkedPlain = (name) => {
+      const re = new RegExp('<input[^>]*name="' + name + '"[^>]*>', 'gi')
+      for (const m of html.matchAll(re)) {
+        if (!isCheckedTag(m[0])) continue
+        const v = m[0].match(/value="([^"]*)"/i)
+        if (v) return v[1]
+      }
+      return ''
+    }
+
+    // 一节课可能有多位学生，站点用 ProgressReportClientInfoList[i] 一人一块。
+    // 逐块读出来，每块带上自己的 clientSn。
+    const idxs = [...new Set([...html.matchAll(/ProgressReportClientInfoList\\[(\\d+)\\]\\.ClientSn/g)].map(m => Number(m[1])))]
+      .sort((a, b) => a - b)
+    const clients = []
+    for (const i of idxs) {
+      const cs = val('ProgressReportClientInfoList[' + i + '].ClientSn')
+      // 学生显示名在 <label for="ProgressReportClientInfoList_N__ClientName"> 里
+      const nameEl = doc.querySelector('[for="ProgressReportClientInfoList_' + i + '__ClientName"]')
+      const name = nameEl ? String(nameEl.textContent || '').trim() : ''
+      // 等级同理：<label for="ProgressReportClientInfoList_N__Level">
+      const lvlEl = doc.querySelector('[for="ProgressReportClientInfoList_' + i + '__Level"]')
+      const level = lvlEl ? String(lvlEl.textContent || '').trim() : ''
+      // SuggestionTag 是复选框，值是英文文案（不是数字编码）。
+      // 同样只能逐标签判断 checked，不能用 [^>]*check 那种跨标签正则。
+      const tagName = 'SuggestionTag_' + (cs || '[0-9]+')
+      const tagInputRe = new RegExp('<input[^>]*name="' + tagName + '"[^>]*>', 'gi')
+      const tags = []
+      for (const m of html.matchAll(tagInputRe)) {
+        if (!isCheckedTag(m[0])) continue
+        const v = m[0].match(/value="([^"]*)"/i)
+        if (v) tags.push(v[1])
+      }
+      clients.push({
+        index: i,
+        clientSn: cs,
+        name,
+        level,
+        participation: checkedFor('Participation', cs),
+        pronunciation: checkedFor('Pronunciation', cs),
+        comprehension: checkedFor('Comprehension', cs),
+        creativity: checkedFor('Creativity', cs),
+        fluency: checkedFor('Fluency', cs),
+        presenceStatus: checkedFor('PresenceStatus', cs),
+        hasTechnicalProblem: checkedFor('HasTechnicalProblem', cs),
+        suggestionTags: tags,
+        comments: area('ProgressReportClientInfoList[' + i + '].Comments'),
+        suggestion: area('ProgressReportClientInfoList[' + i + '].Suggestion'),
+      })
+    }
+
+    // ---- Learning Goals（学习目标）----
+    // 这一块不在静态 HTML 里：站点用 JS 调 mobileclt 的 getScoreRecord 拿到
+    // pointList（每题 id/name 和已评分数 grade），再动态生成 <id>_<clientSn> 的 radio。
+    // 我们不跑页面 JS（--disable-js），所以要自己调一次这个接口补上。
+    // 注意：该接口返回 Access-Control-Allow-Origin: *，带 credentials 会被 CORS 拒绝，
+    // 所以必须不带 credentials 调用。
+    const conSn = val('ConsultantSn')
+    const sessionSnVal = val('SessionSn')
+    let goalsError = ''
+    try {
+      const payload = clients
+        .filter((c) => c.clientSn)
+        .map((c) => ({ conSn, sessionSn: sessionSnVal, clientsn: c.clientSn }))
+      if (payload.length) {
+        const gr = await fetch('https://mobileclt.tutorabc.com/consultant//consultantEvaluation/getScoreRecord', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json;charset=utf-8' },
+          body: JSON.stringify(payload),
+        })
+        const gj = await gr.json().catch(() => null)
+        if (gj && gj.code === 200 && Array.isArray(gj.data)) {
+          for (const objx of gj.data) {
+            const target = clients.find((c) => String(c.clientSn) === String(objx.clientSn))
+            if (!target) continue
+            target.learningGoals = (objx.pointList || []).map((p) => ({
+              id: p.id, name: p.name || '', desc: p.descp || '', grade: Number(p.grade) || 0,
+            }))
+          }
+        } else {
+          goalsError = '学习目标接口返回异常'
+        }
+      }
+    } catch (e) {
+      goalsError = String((e && e.message) || e)
+    }
+    // 未拿到学习目标的学生补空数组，前端保持一致
+    for (const c of clients) if (!Array.isArray(c.learningGoals)) c.learningGoals = []
 
     // 从字段名里抽 clientSn（形如 Participation_700004170）
     const m = html.match(/name="[A-Za-z]+_(\\d{5,})"/)
@@ -51,13 +154,28 @@ export function readScript(url) {
       ok: true,
       clientSn: clientSn,
       material: {
-        length: val('RadioMaterialLength'),
-        purpose: val('RadioMaterialPurpose'),
-        usability: val('RadioMaterialUsability'),
+        length: checkedPlain('RadioMaterialLength'),
+        purpose: checkedPlain('RadioMaterialPurpose'),
+        usability: checkedPlain('RadioMaterialUsability'),
         containsError: val('ContainsError'),
         comments: area('MaterialComments'),
       },
-      client: {
+      // 全部学生（多人一节课时有多条）
+      clients,
+      clientCount: clients.length,
+      // 学习目标拉取失败时的原因（不影响主流程，只用于提示）
+      goalsError,
+      // 兼容旧字段：第一位学生
+      client: clients.length ? {
+        participation: clients[0].participation,
+        pronunciation: clients[0].pronunciation,
+        comprehension: clients[0].comprehension,
+        creativity: clients[0].creativity,
+        fluency: clients[0].fluency,
+        presenceStatus: clients[0].presenceStatus,
+        comments: clients[0].comments,
+        suggestion: clients[0].suggestion,
+      } : {
         participation: checked('Participation'),
         pronunciation: checked('Pronunciation'),
         comprehension: checked('Comprehension'),
@@ -110,25 +228,47 @@ export function submitScript(url, payload) {
     }
 
     // 3. 覆盖要改的字段（先删同名，再追加）
+    // 值是数组时，同一个 name 要追加多次（复选框多选，如 SuggestionTag_<clientSn>）
     const set = (name, value) => {
       body.delete(name)
-      if (value !== undefined && value !== null) body.append(name, String(value))
+      if (value === undefined || value === null) return
+      if (Array.isArray(value)) {
+        for (const v of value) body.append(name, String(v))
+        return
+      }
+      body.append(name, String(value))
     }
     // 页面里每个评分字段有两套名字：Participation_<clientSn>（带 checked 的真字段）
-    // 和 ProgressReportClientInfoList[0].Participation（隐藏副本）。只写后者不生效，
+    // 和 ProgressReportClientInfoList[i].Participation（隐藏副本）。只写后者不生效，
     // 两套同时存在还可能冲突，所以写入时把「另一种命名」删掉。
+    //
+    // 多人一节课时每个 index 对应不同的 clientSn，所以隐藏副本的 index
+    // 要按 clientSn 反查，不能一律用 0。
+    // patch 里可带 __indexMap: { "<clientSn>": <index> }。
+    const indexMap = patch.__indexMap || {}
+    const snToIndex = (sn) => (indexMap[sn] !== undefined ? indexMap[sn] : 0)
     const altName = (name) => {
       const m = name.match(/^(.+)_(\\d{5,})$/)
-      if (m) return 'ProgressReportClientInfoList[0].' + m[1]
-      const m2 = name.match(/^ProgressReportClientInfoList\\[0\\]\\.(.+)$/)
-      if (m2) return m2[1] + '_' + (patch.__clientSn || '')
+      if (m) return 'ProgressReportClientInfoList[' + snToIndex(m[2]) + '].' + m[1]
+      const m2 = name.match(/^ProgressReportClientInfoList\\[(\\d+)\\]\\.(.+)$/)
+      if (m2) {
+        // 反查该 index 的 clientSn
+        for (const [sn, idx] of Object.entries(indexMap)) {
+          if (Number(idx) === Number(m2[1])) return m2[2] + '_' + sn
+        }
+        return m2[2] + '_' + (patch.__clientSn || '')
+      }
       return null
     }
+    // 另一种命名如果自己也在 patch 里，就别删——否则后写的字段会把先写的同名字段抹掉。
+    // 例：SuggestionTag_<clientSn>（复选框）和 List[i].SuggestionTag（隐藏副本）成对出现，
+    // 互相删除会互相抵消。
+    const patchNames = new Set(Object.keys(patch))
     for (const [name, value] of Object.entries(patch)) {
-      if (name === '__clientSn') continue
+      if (name === '__clientSn' || name === '__indexMap') continue
       set(name, value)
       const alt = altName(name)
-      if (alt) body.delete(alt)
+      if (alt && !patchNames.has(alt)) body.delete(alt)
     }
 
     // 4. 提交

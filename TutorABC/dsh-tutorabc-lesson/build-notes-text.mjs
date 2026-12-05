@@ -27,6 +27,17 @@ const pageOf = (n) => pages.find((p) => Number(p.slide) === n) || null
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
 const hasGuide = notesMd.trim() && !/没有教师备注|no teacher/i.test(notesMd)
 
+// 教师备注按 "## P<n>" 拆成逐页文本，这样每页只带自己那一段，
+// 而不是把整份 notes.md 重复贴到每一页（那会让导出文件膨胀十几倍）。
+const guideByPage = {}
+if (hasGuide) {
+  const parts = notesMd.split(/^## P(\d+)\s*$/m)
+  for (let i = 1; i + 1 < parts.length; i += 2) {
+    guideByPage[Number(parts[i])] = String(parts[i + 1] || '').trim()
+  }
+}
+const guideOf = (n) => guideByPage[n] || ''
+
 // ---------- Markdown ----------
 function md() {
   const L = []
@@ -52,7 +63,8 @@ function md() {
     } else {
       L.push('*(这一页没有讲稿)*', '')
     }
-    if (hasGuide) L.push(`<details><summary>TutorABC teaching guides</summary>\n\n${notesMd.trim()}\n\n</details>`, '')
+    const g = guideOf(n)
+    if (g) L.push(`<details><summary>TutorABC teaching guides</summary>\n\n${g}\n\n</details>`, '')
   }
   if (studentMd.trim()) L.push('---', '', '## 学生档案', '', '```', studentMd.trim(), '```', '')
   return L.join('\n')
@@ -67,6 +79,8 @@ function html() {
     audioTracks: script?.meta?.audioTracks || [],
     studentMd, notesMd: hasGuide ? notesMd : '',
     pages: Array.from({ length: slideCount }, (_, i) => pageOf(i + 1)),
+    // 逐页教师备注：每页只带自己那一段
+    guides: Array.from({ length: slideCount }, (_, i) => guideOf(i + 1)),
   }
   const json = JSON.stringify(D).replace(/<\/script/gi, '<\\/script')
   return `<!DOCTYPE html>
@@ -178,7 +192,8 @@ function pageHtml(p,n){if(!p)return '<div class="empty">这一页还没有讲稿
  if(p.ipa&&p.ipa.length){h+='<div class="s-sec">Boardwords / IPA</div><div>';for(const [w,ipa] of p.ipa)h+='<span class="ipa-chip">'+esc(w)+' '+esc(ipa)+'</span>';h+='</div>';}
  if(p.watch)h+='<div class="s-sec">Watch / correct</div><div class="s-watch">'+p.watch+'</div>';
  if(p.notes)h+='<div class="s-sec">Script notes</div><div class="s-notes">'+esc(p.notes)+'</div>';
- if(D.notesMd)h+='<div class="s-sec">TutorABC teaching guides</div><div class="guide">'+esc(D.notesMd)+'</div>';
+ const g=(D.guides&&D.guides[n-1])||'';
+ if(g)h+='<div class="s-sec">TutorABC teaching guides</div><div class="guide">'+esc(g)+'</div>';
  return h;}
 const box=$('pages');
 D.pages.forEach((p,i)=>{const n=i+1;const d=document.createElement('div');d.className='page';d.id='pg'+n;
