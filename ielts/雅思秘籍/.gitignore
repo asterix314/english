@@ -1,0 +1,9 @@
+# Typst build artifacts
+*.pdf
+*.log
+*.aux
+*.out
+*.synctex.gz
+
+# Typst cache
+.typst-cache/
