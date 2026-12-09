@@ -17,7 +17,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/上班族时间分配.png", width: 70%),
+  image("../images/上班族时间分配.png", width: 70%),
   supplement: [图],
   caption: [上班族时间分配])<上班族时间分配>
 
@@ -113,7 +113,7 @@ As regards to going out, travel to work and sleeping activities, they were all d
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/三餐与零食营养摄入占比.png", width: 70%),
+  image("../images/三餐与零食营养摄入占比.png", width: 70%),
   supplement: [图],
   caption: [美国人三餐营养摄入])<美国人三餐营养摄入>
 
@@ -147,7 +147,7 @@ As for added sugar, the comparison is more drastic. As much as 42% of added suga
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/三国出口商品目的地.png", width: 85%),
+  image("../images/三国出口商品目的地.png", width: 85%),
   supplement: [图],
   caption: [三国出口商品目的地])<三国出口商品目的地>
 
@@ -181,7 +181,7 @@ In contrast, the large majority of Mexico’s exports were to the USA, at 82%. T
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/两顿晚餐营养成分.png", width: 50%),
+  image("../images/两顿晚餐营养成分.png", width: 50%),
   supplement: [图],
   caption: [两顿晚餐营养成分])<两顿晚餐营养成分>
 

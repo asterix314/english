@@ -288,7 +288,8 @@ The United Kingdom has the lowest population of the four countries with just und
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/纽约人口与城区变化.png", width: 70%),
+  //image("/res/纽约人口与城区变化.png", width: 70%),
+  image("../images/纽约人口与城区变化.png", width: 70%),
   supplement: [图],
   caption: [纽约市人口变化])<纽约市人口变化>
 
@@ -322,7 +323,7 @@ In absolute terms however, the trend is less clear. Manhattan's population went 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/欧洲澳洲交换学生人数.png", width: 75%),
+  image("../images/欧洲澳洲交换学生人数.png", width: 75%),
   supplement: [图],  
   caption: [欧洲澳洲交换学生],
 )<欧洲澳洲交换学生>

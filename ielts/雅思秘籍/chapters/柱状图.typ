@@ -17,7 +17,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/英格兰住房产权变化.png", width: 70%),
+  image("../images/英格兰住房产权变化.png", width: 70%),
   supplement: [图],
   caption: [英国家庭住房类型])<英国家庭住房类型>
 
@@ -51,7 +51,7 @@ as high as 69% 与最高值搭配没问题，但全文别连着堆程度词。�
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/十国电力生产与消费.png", width: 70%),
+  image("../images/十国电力生产与消费.png", width: 70%),
   supplement: [图],
   caption: [电力生产与消费])<电力生产与消费>
 
@@ -86,7 +86,7 @@ Note that only in Germany, there was... 逗号多余，改成 Germany was the on
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/美国各年龄独居比例.png", width: 90%),
+  image("../images/美国各年龄独居比例.png", width: 90%),
   supplement: [图],
   caption: [美国各年龄独居比例])<美国各年龄独居比例>
 
@@ -124,7 +124,7 @@ Additionally, Americans aged 27-36 did not start living alone until 1900, beginn
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/家庭每周支出构成.png", width: 70%),
+  image("../images/家庭每周支出构成.png", width: 70%),
   supplement: [图],
   caption: [家庭周支出结构])<家庭周支出结构>
 
@@ -159,7 +159,7 @@ Among the categories that had seen a significant rise between the two years as a
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/两城建房数量变化.png", width: 90%),
+  image("../images/两城建房数量变化.png", width: 90%),
   supplement: [图],
   caption: [两城建房数量])<两城建房数量>
 
@@ -195,7 +195,7 @@ Turning to another main feature, whereas in 2007 the figure for houses in Derby 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/五城市咖啡茶消费习惯.png", width: 70%),
+  image("../images/五城市咖啡茶消费习惯.png", width: 70%),
   supplement: [图],
   caption: [咖啡与茶饮习惯])<咖啡与茶饮习惯>
 
@@ -227,7 +227,7 @@ This pattern is also observed in 后面跟一串数字，像在报数，换成 M
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/各国奥运奖牌数量.png", width: 80%),
+  image("../images/各国奥运奖牌数量.png", width: 80%),
   supplement: [图],
   caption: [各国奥运奖牌数量])<各国奥运奖牌数量>
 

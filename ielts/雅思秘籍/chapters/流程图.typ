@@ -16,7 +16,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/混凝土帆布储水仓建造.png", width: 100%),
+  image("../images/混凝土帆布储水仓建造.png", width: 100%),
   supplement: [图],
   caption: [混凝土帆布储水仓建造])<混凝土帆布储水仓建造>
 
@@ -71,7 +71,7 @@ Then, under the covered area, some air is pumped through an air pump facing the 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/塑料瓶回收流程.png", width: 70%),
+  image("../images/塑料瓶回收流程.png", width: 70%),
   supplement: [图],
   caption: [塑料瓶回收流程])<塑料瓶回收流程>
 
@@ -105,7 +105,7 @@ These are picked up 里的 These 指代 used plastic bottles，没问题。结�
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/方便面生产流程.png", width: 75%),
+  image("../images/方便面生产流程.png", width: 75%),
   supplement: [图],
   caption: [方便面制作流程])<方便面制作流程>
 
@@ -139,7 +139,7 @@ In the next step, the fried and dried discs are placed into container cups toget
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/水电站发电流程.png", width: 75%),
+  image("../images/水电站发电流程.png", width: 75%),
   supplement: [图],
   caption: [水电站发电流程])<水电站发电流程>
 
@@ -173,7 +173,7 @@ During the night, the turbines of the generator operate in reverse, pumping wate
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/甘蔗制糖流程.png", width: 75%),
+  image("../images/甘蔗制糖流程.png", width: 75%),
   supplement: [图],
   caption: [甘蔗制糖流程])<甘蔗制糖流程>
 
@@ -206,7 +206,7 @@ sugar-rich canes 用得好，可以保留。把概述独立出来、句子理顺
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("/res/竹纤维制布流程.png", width: 80%),
+  image("../images/竹纤维制布流程.png", width: 80%),
   supplement: [图],
   caption: [竹子制布流程])<竹子制布流程>
 
