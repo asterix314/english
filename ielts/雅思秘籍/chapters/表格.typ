@@ -156,22 +156,18 @@ It can be seen that Sweden had the lowest percentages of national consumer expen
 #resp(src: "某考生")[
 The table shows the percentages of people who watched different television programs in a European country in 2012. The data is split into three different age categories (11-15, 15-20, 21-25).
 
-Overall, feature films and sports programs were quite popular amongst all age groups and attracted similar percentages of viewers(1). Meanwhile, news programs and cartoons showed the biggest disparity(2) in the percentages of viewers from the different age groups.
+Overall, feature films and sports programs were quite popular amongst all age groups and attracted similar percentages of viewers. Meanwhile, news programs and cartoons showed the biggest disparity in the percentages of viewers from the different age groups.
 
-The biggest similarities(3) between the three groups can be seen in the percentages of people who viewed feature films and sports programs. Both programs attracted approximately 20% of viewers from each age group. TV dramas also saw similar percentages from each group, at around 10%.
+The biggest similarities between the three groups can be seen in the percentages of people who viewed feature films and sports programs. Both programs attracted approximately 20% of viewers from each age group. TV dramas also saw similar percentages from each group, at around 10%.
 
-The biggest differences(4) between viewing preferences(5) of all the age groups were in cartoons and news programs. 29% of 11-15-year-olds watched cartoons, compared with only 4% of 21-25-year-olds. In contrast(6), 23% of 21-25-year- olds watched news programs, compared to(7) only 6% of 11-15-year-olds. Additionally(8), while soap operas attracted similar percentages of 11-15-year-olds and 21-25-year-olds (17% and 19%), only 12% of 15-20-year-olds viewed them.
+The biggest differences between viewing preferences of all the age groups were in cartoons and news programs. 29% of 11-15-year-olds watched cartoons, compared with only 4% of 21-25-year-olds. In contrast, 23% of 21-25-year- olds watched news programs, compared to only 6% of 11-15-year-olds. Additionally, while soap operas attracted similar percentages of 11-15-year-olds and 21-25-year-olds (17% and 19%), only 12% of 15-20-year-olds viewed them.
 ]
 
 #appraise(ta:8, cc:8, lr:8.5, gra:8.5)[四段齐整，概述点出两类共性高、两类差异大，主体两段分述相似与差异，选点合理：卡通 29%→4% 与新闻 6%→23% 这一降一升抓得准，肥皂剧 17/12/19 也点到了。数据都对得上表。
 
-文中 (1)–(8) 的序号是讲解用的标注，正式答卷要删掉，直接行文即可，viewers 后面也漏了空格。
+用词上有两处值得斟酌：
 
-用词上有几处值得换：
-
-- programs → programmes，与题目的英式拼法统一；
-- disparity → variation 或 simply differences，前者在这类表格里显得偏大；
-- viewed → watched，与题目一致；
+- disparity → variation 或 differences，前者在这类表格里显得偏大；
 - the biggest similarities → the closest similarities，更像在说"接近"而非"最大"。
 
 Meanwhile 放在概述里表并列略生硬，换成 Similarly 或干脆去掉；21-25-year- olds 的断词要连写；compared to 反复出现，可穿插 compared with、against、whereas 换着用。]
@@ -213,6 +209,7 @@ It can also be seen that Somalia produced 5,000 barrels of oil each day in 2000,
 衔接上，Meanwhile、In contrast、Finally 各自管住了对比和顺序，路标词用得克制。两处可以微调：
 
 - In contrast 后面接的是刚果"产量最高但逐年下降"，它和尼日利亚的小幅波动更多是差异而非对立，换成 By comparison 更贴切。
+
 - "It can also be seen that..." 有点机械，不如直接写 Somalia, by contrast, increased steadily...
 
 真正要改的是概述段的严谨性。Congo was the leading producer... during the five-year period 把动态写成了静态：刚果从 275,000 一路降到 203,000，2004 年被尼日利亚的 213,000 反超，说"全程领先"只说对了一部分。可改为：

@@ -1,5 +1,6 @@
 #import "@preview/bookly:5.2.0": *
 #import "utils.typ": *
+#import "custom-theme.typ": *
 
 #let config-colors = (
   primary: rgb("#1d90d0"),
@@ -8,24 +9,24 @@
 
 #let version-usage = [
   #set text(size: 0.75em)
-  最近更新：2026年11月9日
+  最近更新：2026年12月9日
 ]
 
 #show: bookly.with(
-  title: "雅思学术写作梳理（草稿）",
+  title: "雅思学术写作秘籍（草稿）",
   author: "张晨晖",
   fonts: (
     size: 11pt,
-    body: "Noto Sans SC",
+    body: "Noto Serif SC",
     //  math: ("Fira Math", "LXGW WenKai"),
     raw: ("Fira Code", "LXGW WenKai Mono"),
   ),
   // theme: custom,
   // theme: classic,
-  theme: fancy,
+  // theme: fancy,
   // theme: modern,
   // theme: obook,
-  // theme: orly,
+  theme: orly,
   // theme: pretty,
   // tufte: true,
   lang: "zh",
@@ -33,9 +34,9 @@
   title-page: book-title-page(
     series: none, //"华华雅思系列",
     institution: "华华留美",
-    subtitle: "范文、词汇、句型",
+    subtitle: "内功与招式",
     edition: none, // "2026年11月9日更新",
-    // logo: image("images/typst-logo.svg"),
+    logo: image("images/huahua.png"),
     // cover: image("images/book-cover.jpg", width: 45%),
     show-cover-author: false,
     version-usage: version-usage,
@@ -45,7 +46,7 @@
     open-right: false,
     // par-indent: true,
     // show-cover-author: true,
-    // paper-size: "a4",
+    paper-size: "a4",
     // alt-margins: true,
     part-numbering: none
   )
@@ -58,7 +59,10 @@
 ))
 
 // #set figure(placement: auto)
-#set ref(supplement: auto)
+
+// #set ref(supplement: auto)
+
+#show figure: set text(font: "Noto Sans SC", size: 10pt)
 
 #show heading.where(level: 2): it => pagebreak(weak: true) + it
 

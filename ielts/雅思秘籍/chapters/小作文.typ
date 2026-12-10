@@ -27,7 +27,7 @@
 
 四项同等重要，但考生最容易在 Task Achievement 上吃亏，因为它是"方向分"：图读错了、overview 没写、主要特征选偏了，后面三项写得再漂亮也救不回来。下面这套整体打法，就是围绕这四项展开的。
 
-考场上拿到题，先别急着写。用一两分钟做三件事，能避免大部分灾难性的失分。
+考场上拿到题目后仔细审题，能避免大部分灾难性的失分：
 
 + *判断题型*。是动态图还是静态图？是一个图还是多个图？是数据图还是示意图？题型决定结构、时态与动词。
 
@@ -105,38 +105,16 @@
 
 这个节奏里最容易被挤掉的是"检查"。留出两分钟，能挽回许多本来可以避免的语法与拼写错误。宁可正文少写一个次要数字，也不要把检查时间省掉。
 
-篇章结构上，小作文的通用结构是四段：开头、概述、两个主体段。图特别简单时可以压成三段（把两个特征合在一段），但概述不能省。
+篇章结构上，小作文的通用结构是四段：开头、概述、两个主体段。图特别简单时可以压成三段（把两个特征合在一段），但概述不能省。通用4段结构为：
 
-#tip-box[
-  小作文的通用 4 段结构为：
-
-  + 改写题目，1–2 句。只交代图的内容，不写趋势，不写数据。
-  + 概述：概括主要特征，1–2 句。如果只能用一句话概括这张图，你会说什么？
-  + 主要特征一，用数据展开，3–4 句。
-  + 主要特征二，用数据展开，3–4 句。
-]
++ 改写题目，1–2 句。只交代图的内容，不写趋势，不写数据。
++ 概述：概括主要特征，1–2 句。如果只能用一句话概括这张图，你会说什么？
++ 主要特征一，用数据展开，3–4 句。
++ 主要特征二，用数据展开，3–4 句。
 
 === 开头段：改写题目，仅此而已
 
-开头只需一句话，作用是告诉考官"我看懂题目了"。方法是把题目的核心词换成同义表达，而不是原句照抄。
-
-#figure(
-  table(
-    columns: 3,
-    table.header(
-      align(center)[*题目原句*], 
-      align(center)[*不合格：照抄*], 
-      align(center)[*合格：改写*]),
-    align: left + horizon,
-    [The graph shows the number of visitors to a museum between 2000 and 2010.],
-    [The graph shows the number of visitors to a museum between 2000 and 2010.],
-    [The line graph illustrates how many people visited a museum over the decade from 2000 to 2010.],
-  ),
-  caption: [开头段改写示例],
-  placement: none,
-)
-
-改写时有几条稳妥的套路：
+开头只需一句话，作用是告诉考官"我看懂题目了"。方法是把题目的核心词换成同义表达，而不是原句照抄。改写时有几条稳妥的套路：
 
 - show → illustrate / depict / compare / provide information about；
 - the number of → how many / the figure for；
@@ -146,19 +124,19 @@
 
 === 概述：全篇最重要的一段
 
-概述（overview）用 1–2 句概括整张图最主要的一两个特征。可以把它当作一道测试题：*如果只能说一句话告诉别人这张图讲了什么，你会说什么？* 那句话就是 overview。
+概述（overview）用 1–2 句概括整张图最主要的一两个特征。可以把它当作一道测试题：*如果只能说一句话告诉别人这张图讲了什么，你会说什么？* 那句话就是概述。
 
-#important-box[
-  概述里*不要出现具体数字*。它要的是概括性语言：总体上升、基本持平、A 始终高于 B、最显著的变化发生在……。具体的百分比和数值留到主体段去写。把数字搬进概述，会让它退化成正文的重复。
+#warning[
+  概述里*不要出现具体数字*。它要的是概括性语言：总体上升、基本持平、A 始终高于 B、最显著的变化发生在哪里。具体的百分比和数值留到主体段去写。把数字搬进概述，会让它退化成正文的重复。
 ]
 
-- 动态图写总体趋势：The number of X rose steadily over the period, while that of Y remained relatively stable.
+/ 动态图写总体趋势: The number of X rose steadily over the period, while that of Y remained relatively stable.
 
-- 静态图写最大差异：A was by far the largest category, whereas B and C accounted for similar, much smaller proportions. 
+/ 静态图写最大差异: A was by far the largest category, whereas B and C accounted for similar, much smaller proportions. 
 
-- 地图写最显著的布局变化：The most striking change is the replacement of the ... by a .... 
+/ 地图写最显著的布局变化: The most striking change is the replacement of the ... by a .... 
 
-- 流程图写整体过程：The process consists of several stages, beginning with ... and ending with ....
+/ 流程图写整体过程: The process consists of several stages, beginning with ... and ending with ....
 
 没有概述是Task Achievement最常见的硬伤之一，往往直接把这一项压在较低分档。请把它写成独立的、以 Overall、It is clear that、The most striking feature is 开头的自然段。
 
@@ -203,9 +181,11 @@
 - *中幅*：steady / gradual / moderate / significant + change
 - *大幅*：substantial / considerable / dramatic / sharp + rise / fall
 
-/ 表示速度: abrupt / rapid / quick / swift（快）、steady / gradual / moderate（中）、slow / gentle / marginal（慢）；副词对应 abruptly / rapidly / quickly / swiftly、steadily / gradually / moderately、slowly / gently / marginally。表示变化幅度另有 substantial / considerable / significant / huge / enormous（大）、moderate / slight（小 / 中），副词形式 substantially / considerably / significantly / hugely / enormously / moderately / slightly / minimally。
+/ 表示速度: abrupt / rapid / quick / swift（快）、steady / gradual / moderate（中）、slow / gentle / marginal（慢）。
 
-/ 峰值与谷值: reach a peak / hit a high of 表示最高点，bottom out / hit a low of 表示最低点；peak 和 bottom out 可直接作动词。crest、summit、pinnacle、apex / vertex 同为"顶点"，trough、nadir、floor 为"谷底"，但偏夸张，图表写作里 reach a peak / hit a low 已经够用，知道其余词即可，不必硬塞。
+/ 表示变化幅度另有: substantial / considerable / significant / huge / enormous（大）、moderate / slight / minimal（小 / 中）。
+
+/ 峰值与谷值: reach a peak / hit a high of （最高点），bottom out / hit a low of （最低点）；peak 和 bottom out 可直接作动词。crest、summit、pinnacle、apex / vertex 同为"顶点"，trough、nadir、floor 为"谷底"，但偏夸张，图表写作里 reach a peak / hit a low 已经够用，知道其余词即可，不必硬塞。
 
 / 倍数变化: double / triple（treble）/ quadruple / halve 比 "increase by X times" 干净。两倍说 twice as high as 或 twice the figure for，三倍说 three times as much。注意 doubled 是"变成两倍"，increased by two times 容易被理解成"增加了两倍"，含义不同。表示"相同 / 大约相同"可用 exactly / precisely the same、roughly / practically the same。
 
@@ -227,7 +207,9 @@
 
 === 正式语体与过渡衔接
 
-小作文是正式报告，避免 go up / go down / a lot of / kids 这类口语词，改用 increase / decrease / much / many / children。下面是常见的口语—正式对照：look at → examine、find out → discover、point out → indicate、get → obtain、think about → consider、seem → appear、show → demonstrate / illustrate、start → commence、keep → retain、but → however、so → therefore / thus、also → in addition / additionally、in the meantime → in the interim、in the end → finally、lots of → much / many、cheap → inexpensive、get together → assemble、put off → postpone、end up → conclude、make up → compose、huge → enormous、tiny → minuscule。同义替换要谨慎："100% 规则"——没把握是同义词就不要换，照抄原词远远好过用错词。
+小作文是正式报告，避免 go up / go down / a lot of / kids 这类口语词，改用 increase / decrease / much / many / children。下面是常见的口语—正式对照：
+
+look at → examine、find out → discover、point out → indicate、get → obtain、think about → consider、seem → appear、show → demonstrate / illustrate、start → commence、keep → retain、but → however、so → therefore / thus、also → in addition / additionally、in the meantime → in the interim、in the end → finally、lots of → much / many、cheap → inexpensive、get together → assemble、put off → postpone、end up → conclude、make up → compose、huge → enormous、tiny → minuscule。同义替换要谨慎："100% 规则"——没把握是同义词就不要换，照抄原词远远好过用错词。
 
 段落过渡词按时间顺序有 then、next、after、afterwards、subsequently、following that、followed by、previously / former / latter、prior to、simultaneously、during、finally；按逻辑关系有 in addition、additionally、while、likewise、in contrast、however、besides、moreover、on top of that、on the other hand、furthermore、similarly、nonetheless。描述数据时还常用 reached、attained、surpassed、achieved、maintained、retained、peaked、bottomed out、varied、fluctuated、hovered、marginally。段落内部的过渡要准确，不要为了"显得有连接"而堆砌。
 
@@ -270,12 +252,11 @@
 - *语言*：单复数、主谓一致、拼写是否过关？有没有重复堆砌同一个词或同一个连接词？
 - *边界*：有没有出现图中没有的原因、评价或图外信息？
 
-把这张清单变成习惯，考场上就不用临场回忆规则——它已经变成动作了。
 
 下面的范文集合中，我们按图形逐类拆解，把这套整体打法落实到每一种题型上。
 
 
-== 范文集合
+== 范文合集
 
 === #awesome[表格]
 #include "表格.typ"
