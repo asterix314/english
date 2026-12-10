@@ -124,10 +124,6 @@ For many years, the high content of sugar in snacks and beverages has raised pub
 
 ==== #awesome[科技]
 
-
-
-
-
 ===== 纸质读物还有未来吗？
 
 #prompt(src: "剑15-2")[
