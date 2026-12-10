@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.2.0": *
-#import "../utils.typ": *
+#import "@preview/bookly:5.3.1": *
+#import "../../utils.typ": *
 
 流程图用一步步的图示展示某个过程或系统的运作，可以是生产制造的流程、自然生物的过程，也可以是一个装置或系统的示意图。它的目的在于呈现事件的先后顺序，以及各环节如何连接、如何相互作用。小作文里你要描述这个过程如何运作、指出投入与产出，以及各环节之间的关系。
 
@@ -14,7 +14,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/混凝土帆布储水仓建造.png", width: 100%),
+  image("../../images/混凝土帆布储水仓建造.png", width: 100%),
   caption: [混凝土帆布储水仓建造])<混凝土帆布储水仓建造>
 
 #resp(src: "某考生", ord: 1)[
@@ -68,7 +68,7 @@ Then, under the covered area, some air is pumped through an air pump facing the 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/塑料瓶回收流程.png", width: 70%),
+  image("../../images/塑料瓶回收流程.png", width: 70%),
   caption: [塑料瓶回收流程])<塑料瓶回收流程>
 
 #resp[
@@ -101,7 +101,7 @@ These are picked up 里的 These 指代 used plastic bottles，没问题。结�
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/方便面生产流程.png", width: 75%),
+  image("../../images/方便面生产流程.png", width: 75%),
   caption: [方便面制作流程])<方便面制作流程>
 
 #resp[
@@ -134,7 +134,7 @@ In the next step, the fried and dried discs are placed into container cups toget
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/水电站发电流程.png", width: 75%),
+  image("../../images/水电站发电流程.png", width: 75%),
   caption: [水电站发电流程])<水电站发电流程>
 
 #resp[
@@ -167,7 +167,7 @@ During the night, the turbines of the generator operate in reverse, pumping wate
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/甘蔗制糖流程.png", width: 75%),
+  image("../../images/甘蔗制糖流程.png", width: 75%),
   caption: [甘蔗制糖流程])<甘蔗制糖流程>
 
 #resp[
@@ -199,7 +199,7 @@ sugar-rich canes 用得好，可以保留。把概述独立出来、句子理顺
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/竹纤维制布流程.png", width: 80%),
+  image("../../images/竹纤维制布流程.png", width: 80%),
   caption: [竹子制布流程])<竹子制布流程>
 
 #resp[

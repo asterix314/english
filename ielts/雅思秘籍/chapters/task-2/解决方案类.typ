@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.2.0": *
-#import "../utils.typ": *
+#import "@preview/bookly:5.3.1": *
+#import "../../utils.typ": *
 
 解决方案类（Problem/Solution Essay）描述一个现象或问题，要求分析其原因（或问题表现）并提出解决办法。这类题目最看重原因与方案之间的对应关系，以及方案是否具体、可执行。
 

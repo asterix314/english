@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.2.0": *
-#import "../utils.typ": *
+#import "@preview/bookly:5.3.1": *
+#import "../../utils.typ": *
 
 柱状图用纵向或横向的柱子比较不同类别的数据，柱子的高度或长度与数值成正比。它适合呈现可以分组的数据，比如各科目的人数、各产品的销量、各国游客数量。柱图既可能是静态的同一时间横向对比，也可能是跨年份的动态变化，动笔前要先判断属于哪一种，以决定时态与分组方式。
 
@@ -14,7 +14,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/英格兰住房产权变化.png", width: 70%),
+  image("../../images/英格兰住房产权变化.png", width: 70%),
   caption: [英国家庭住房类型])<英国家庭住房类型>
 
 #resp[
@@ -47,7 +47,7 @@ as high as 69% 与最高值搭配没问题，但全文别连着堆程度词。�
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/十国电力生产与消费.png", width: 70%),
+  image("../../images/十国电力生产与消费.png", width: 70%),
   caption: [电力生产与消费])<电力生产与消费>
 
 #resp[
@@ -81,7 +81,7 @@ Note that only in Germany, there was... 逗号多余，改成 Germany was the on
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/美国各年龄独居比例.png", width: 90%),
+  image("../../images/美国各年龄独居比例.png", width: 90%),
   caption: [美国各年龄独居比例])<美国各年龄独居比例>
 
 #resp(src: "某考生")[
@@ -118,7 +118,7 @@ Additionally, Americans aged 27-36 did not start living alone until 1900, beginn
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/家庭每周支出构成.png", width: 70%),
+  image("../../images/家庭每周支出构成.png", width: 70%),
   caption: [家庭周支出结构])<家庭周支出结构>
 
 #resp[
@@ -152,7 +152,7 @@ Among the categories that had seen a significant rise between the two years as a
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/两城建房数量变化.png", width: 90%),
+  image("../../images/两城建房数量变化.png", width: 90%),
   caption: [两城建房数量])<两城建房数量>
 
 #resp(src: "某考生")[
@@ -187,7 +187,7 @@ Turning to another main feature, whereas in 2007 the figure for houses in Derby 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/五城市咖啡茶消费习惯.png", width: 70%),
+  image("../../images/五城市咖啡茶消费习惯.png", width: 70%),
   caption: [咖啡与茶饮习惯])<咖啡与茶饮习惯>
 
 #resp[
@@ -218,7 +218,7 @@ This pattern is also observed in 后面跟一串数字，像在报数，换成 M
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/各国奥运奖牌数量.png", width: 80%),
+  image("../../images/各国奥运奖牌数量.png", width: 80%),
   caption: [各国奥运奖牌数量])<各国奥运奖牌数量>
 
 #resp(src: "某考生")[

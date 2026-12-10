@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.2.0": *
-#import "../utils.typ": *
+#import "@preview/bookly:5.3.1": *
+#import "../../utils.typ": *
 
 双问题类（Two-part Question Essay）包含两个彼此独立的问句，通常一问偏事实或原因，一问偏评价或判断。两个问题都要回答，且篇幅大致均衡，结构上最好一段对应一问。
 

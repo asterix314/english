@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.2.0": *
+#import "@preview/bookly:5.3.1": *
 #import "utils.typ": *
 
 #let config-colors = (
@@ -12,11 +12,11 @@
 ]
 
 #show: bookly.with(
-  title: "雅思学术写作秘籍（草稿）",
+  title: "雅思作文秘籍（草稿）",
   author: "张晨晖",
   fonts: (
     size: 11pt,
-    body: "Noto Serif SC",
+    body: ("Noto Serif", "Noto Serif SC"),
     //  math: ("Fira Math", "LXGW WenKai"),
     raw: ("Fira Code", "LXGW WenKai Mono"),
   ),
@@ -58,7 +58,7 @@
 ))
 
 #set figure(placement: auto)
-#show figure: set text(font: "Noto Sans SC", size: 10pt)
+#show figure: set text(font: ("Noto Sans", "Noto Sans SC"), size: 10pt)
 #show figure.where(kind: table): set block(breakable: true)
 #show figure.where(kind: image): set figure(supplement: [图])
 #show figure.where(kind: table): set figure(supplement: [表])
@@ -66,11 +66,6 @@
 #show heading.where(level: 2): it => pagebreak(weak: true) + it
 
 #set ref(supplement: auto)
-
-// Noto Serif SC 的 U+2019 按全角设计（1em 宽，墨迹只占左侧一小条），
-// 未转义的单引号被 Typst 智能引号转成 U+2019 后会撑出大空隙。
-// 统一换回正常宽度的直撇号 U+0027。
-#show "'": [\']
 
 #set table(row-gutter: 0.3em, stroke: none, align: left + horizon)
 
@@ -101,14 +96,14 @@ todo
 // #include "chapters/游戏规则.typ"
 
 #include "chapters/小作文.typ"
-
 #include "chapters/大作文.typ"
 
 #show: appendix
 
-#include "appendix/精选词汇搭配.typ"
-
 #include "appendix/雅思考试简介.typ"
+#include "appendix/精选词汇搭配.typ"
+#include "appendix/备用题库.typ"
+
 
 
 // #bibliography("bibliography/sample.yml")

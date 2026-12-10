@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.2.0": *
-#import "../utils.typ": *
+#import "@preview/bookly:5.3.1": *
+#import "../../utils.typ": *
 
 讨论类（Discussion Essay）给出两种对立观点，要求考生讨论双方并给出自己的看法。写作时既要把两种观点都交代清楚，又不能在表态上含糊，最稳妥的做法是让讨论为立场服务。
 

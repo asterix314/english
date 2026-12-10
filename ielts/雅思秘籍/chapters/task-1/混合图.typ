@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.2.0": *
-#import "../utils.typ": *
+#import "@preview/bookly:5.3.1": *
+#import "../../utils.typ": *
 
 雅思小作文有时会把两张或多张图放在一起，比如柱状图配表格、曲线图配饼图，本节就是这类"多图组合"。这时你要做的，是分别读懂每一块材料，再说明它们之间的联系，而不是孤立地各写一段。
 
@@ -14,7 +14,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/全球用水与两国消耗.png", width: 70%),
+  image("../../images/全球用水与两国消耗.png", width: 70%),
   caption: [全球用水与两国消耗])<全球用水与两国消耗>
 
 #resp(src: "某考生")[
@@ -44,7 +44,7 @@ In the year 2000, the populations of Brazil and the Congo were 176 million and 5
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/澳洲观影调查.png", width: 80%),
+  image("../../images/澳洲观影调查.png", width: 80%),
   caption: [澳洲观影调查])<澳洲观影调查>
 
 #resp(src: "某考生")[
@@ -79,7 +79,7 @@ Initially, the youngest group went to the cinema 12 times yearly, followed by 10
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/三城市气温与日照.png", width: 70%),
+  image("../../images/三城市气温与日照.png", width: 70%),
   caption: [三城市气温与日照])<三城市气温与日照>
 
 #resp(src: "某考生")[
@@ -113,7 +113,7 @@ Overall, the temperature patterns for London and New York are similar with the h
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/人类学毕业生去向与薪资.png", width: 70%),
+  image("../../images/人类学毕业生去向与薪资.png", width: 70%),
   caption: [人类学毕业生去向])<人类学毕业生去向>
 
 #resp[
@@ -146,7 +146,7 @@ Salary-wise and 5 years later, 50% of the students working in the government sec
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/某国出口额与类别变化.png", width: 70%),
+  image("../../images/某国出口额与类别变化.png", width: 70%),
   caption: [出口额变化])<出口额变化>
 
 #resp[
@@ -182,7 +182,7 @@ Notably, the category of Gems and jewellery, which scored \$42 billion in 2015, 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/小镇图书馆使用情况.png", width: 70%),
+  image("../../images/小镇图书馆使用情况.png", width: 70%),
   caption: [小镇图书馆使用情况])<小镇图书馆使用情况>
 
 #resp[

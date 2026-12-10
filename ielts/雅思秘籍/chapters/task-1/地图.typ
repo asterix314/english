@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.2.0": *
-#import "../utils.typ": *
+#import "@preview/bookly:5.3.1": *
+#import "../../utils.typ": *
 
 #set figure(placement: auto)
 
@@ -16,7 +16,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/学生宿舍两期平面.png", width: 85%),
+  image("../../images/学生宿舍两期平面.png", width: 85%),
   caption: [学生宿舍两期平面])<学生宿舍两期平面>
 
 #resp(src: "某考生")[
@@ -44,7 +44,7 @@ In 2010 there were three outdoor designated gardens. One at the back, one at the
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/公园今昔布局变化.png", width: 70%),
+  image("../../images/公园今昔布局变化.png", width: 70%),
   caption: [公园的变迁])<公园的变迁>
 
 #resp[
@@ -78,7 +78,7 @@ In today's plan, the old fountain at the center is replaced by a big, square ros
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/学校场地改建规划.png", width: 70%),
+  image("../../images/学校场地改建规划.png", width: 70%),
   caption: [学校场地改建规划])<学校场地改建规划>
 
 #resp(src: "某考生")[
@@ -113,7 +113,7 @@ As the third building and a second car park will be built on the site of the ori
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/医院道路通达变化.png", width: 70%), 
+  image("../../images/医院道路通达变化.png", width: 70%), 
   caption: [城市医院的变迁])<城市医院的变迁>
 
 #resp[
@@ -147,7 +147,7 @@ In 2010, a number of improvements were made to the road system. First, a new bus
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/机场改扩建布局.png", width: 70%), 
+  image("../../images/机场改扩建布局.png", width: 70%), 
   caption: [机场规划])<机场规划>
 
 #resp[
@@ -180,7 +180,7 @@ In the departures hall, a new bag drop platform will be added where the old chec
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/港口今昔布局变化.png", width: 65%),
+  image("../../images/港口今昔布局变化.png", width: 65%),
   caption: [海港的变迁])<海港的变迁>
 
 #resp[
@@ -214,7 +214,7 @@ Today, a new dock has been added next to the older two. Also, the castle is conv
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/农场今昔布局变化.png", width: 70%),
+  image("../../images/农场今昔布局变化.png", width: 70%),
   caption: [农场的变迁])<农场的变迁>
 
 #resp[

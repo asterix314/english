@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.2.0": *
-#import "../utils.typ": *
+#import "@preview/bookly:5.3.1": *
+#import "../../utils.typ": *
 
 利弊类（Advantages/Disadvantages Essay）要求分析某一现象或趋势的好处与坏处，部分题目还会追问利弊孰大。动笔前先看清题目是否要求作权衡判断，再决定主体段是并列分析还是给出明确结论。
 

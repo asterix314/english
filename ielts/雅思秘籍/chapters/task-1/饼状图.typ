@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.2.0": *
-#import "../utils.typ": *
+#import "@preview/bookly:5.3.1": *
+#import "../../utils.typ": *
 
 
 饼状图把一个整体切成若干扇区，每个扇区的大小与它所代表的类别占比成正比，因此展示的永远是百分比或构成比例。它适合表现可以分解成类别的数据，比如各年龄段人口比例、各产品的销售占比、家庭预算的支出分布。
@@ -15,7 +15,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/上班族时间分配.png", width: 70%),
+  image("../../images/上班族时间分配.png", width: 70%),
   caption: [上班族时间分配])<上班族时间分配>
 
 #resp(src: "某考生", ord: 1)[
@@ -110,7 +110,7 @@ As regards to going out, travel to work and sleeping activities, they were all d
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/三餐与零食营养摄入占比.png", width: 70%),
+  image("../../images/三餐与零食营养摄入占比.png", width: 70%),
   caption: [美国人三餐营养摄入])<美国人三餐营养摄入>
 
 #resp[
@@ -143,7 +143,7 @@ As for added sugar, the comparison is more drastic. As much as 42% of added suga
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/三国出口商品目的地.png", width: 85%),
+  image("../../images/三国出口商品目的地.png", width: 85%),
   caption: [三国出口商品目的地])<三国出口商品目的地>
 
 #resp(src: "某考生")[
@@ -176,7 +176,7 @@ In contrast, the large majority of Mexico's exports were to the USA, at 82%. The
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/两顿晚餐营养成分.png", width: 50%),
+  image("../../images/两顿晚餐营养成分.png", width: 50%),
   caption: [两顿晚餐营养成分])<两顿晚餐营养成分>
 
 #resp(src: "某考生")[

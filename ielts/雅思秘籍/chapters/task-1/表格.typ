@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.2.0": *
-#import "../utils.typ": *
+#import "@preview/bookly:5.3.1": *
+#import "../../utils.typ": *
 
 表格以行列的形式呈现数据，常见内容有人口统计、销售数字、产量数据等。它不像图形那样直观，所有线索都要从标题、行列标题和单位里读出来——先弄清每一行、每一列代表什么，把单位记牢，再去找最高值、最低值、变化最大的格子。
 
@@ -283,7 +283,7 @@ The United Kingdom has the lowest population of the four countries with just und
 
 #figure(
   //image("/res/纽约人口与城区变化.png", width: 70%),
-  image("../images/纽约人口与城区变化.png", width: 70%),
+  image("../../images/纽约人口与城区变化.png", width: 70%),
   caption: [纽约市人口变化])<纽约市人口变化>
 
 #resp[
@@ -316,7 +316,7 @@ In absolute terms however, the trend is less clear. Manhattan's population went 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../images/欧洲澳洲交换学生人数.png", width: 75%),
+  image("../../images/欧洲澳洲交换学生人数.png", width: 75%),
   caption: [欧洲澳洲交换学生],
 )<欧洲澳洲交换学生>
 

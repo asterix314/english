@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.2.0": *
+#import "@preview/bookly:5.3.1": *
 
 #show: chapter.with(
   title: [写作备考路线图：两个月，够用],

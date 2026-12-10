@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.2.0": *
+#import "@preview/bookly:5.3.1": *
 
 #show: chapter.with(
   title: [雅思写作的“游戏规则”],

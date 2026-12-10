@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.2.0": *
+#import "@preview/bookly:5.3.1": *
 #import "../utils.typ": *
 
 #show: chapter.with(
@@ -835,20 +835,20 @@ PEEL管的是*段内*怎么长，接下来是*段与段*怎么接。考官读一
 
 === 观点类
 
-#include "观点类.typ"
+#include "task-2/观点类.typ"
 
 === 讨论类
 
-#include "讨论类.typ"
+#include "task-2/讨论类.typ"
 
 === 利弊类
 
-#include "利弊类.typ"
+#include "task-2/利弊类.typ"
 
 === 解决方案类
 
-#include "解决方案类.typ"
+#include "task-2/解决方案类.typ"
 
 === 双问题类
 
-#include "双问题类.typ"
+#include "task-2/双问题类.typ"

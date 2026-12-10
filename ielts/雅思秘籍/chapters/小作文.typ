@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.2.0": *
+#import "@preview/bookly:5.3.1": *
 #import "../utils.typ": *
 
 
@@ -259,22 +259,22 @@ look at → examine、find out → discover、point out → indicate、get → o
 == 范文合集
 
 === #awesome[表格]
-#include "表格.typ"
+#include "task-1/表格.typ"
 
 === #awesome[柱状图]
-#include "柱状图.typ"
+#include "task-1/柱状图.typ"
 
 === #awesome[曲线图]
-#include "曲线图.typ"
+#include "task-1/曲线图.typ"
 
 === #awesome[饼状图]
-#include "饼状图.typ"
+#include "task-1/饼状图.typ"
 
 === #awesome[混合图]
-#include "混合图.typ"
+#include "task-1/混合图.typ"
 
 === #awesome[地图]
-#include "地图.typ"
+#include "task-1/地图.typ"
 
 === #awesome[流程图]
-#include "流程图.typ"
+#include "task-1/流程图.typ"
