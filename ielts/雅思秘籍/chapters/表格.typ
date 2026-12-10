@@ -1,9 +1,6 @@
 #import "@preview/bookly:5.2.0": *
 #import "../utils.typ": *
 
-#set figure(placement: auto)
-
-
 表格以行列的形式呈现数据，常见内容有人口统计、销售数字、产量数据等。它不像图形那样直观，所有线索都要从标题、行列标题和单位里读出来——先弄清每一行、每一列代表什么，把单位记牢，再去找最高值、最低值、变化最大的格子。
 
 写表格时，重点是把数据描述准确、组织清楚，并作相关比较：谁最多谁最少、谁是谁的几倍、哪些数值随年份上升或保持不变。用 increased / decreased / remained constant / the highest / the lowest 这类词把数据关系和排序说明白，不必把每个格子都念一遍。
@@ -199,7 +196,7 @@ Meanwhile 放在概述里表并列略生硬，换成 Similarly 或干脆去掉�
 #resp(src: "某考生")[
 The diagram illustrates the daily production of oil in four countries during the period between 2000 and 2004. Overall, Congo was the leading producer of oil per day during the five-year period, while Chad produced the least amount of oil per day over the same period. Meanwhile, the amount of oil generated per day each year in Congo decreased over time, while the opposite was true for that of other countries.
 
-Starting with 205,000 barrels per day in 2000, Nigeria’s daily oil production slightly fluctuated around 200,000 to end up at 213,000 barrels per day in 2004. In contrast, Congo’s oil production figures were the highest in the first year of the period at 275,000 barrels per day, however, gradually decreased over the years to reach 203,000 barrels per day in 2004.
+Starting with 205,000 barrels per day in 2000, Nigeria's daily oil production slightly fluctuated around 200,000 to end up at 213,000 barrels per day in 2004. In contrast, Congo's oil production figures were the highest in the first year of the period at 275,000 barrels per day, however, gradually decreased over the years to reach 203,000 barrels per day in 2004.
 
 It can also be seen that Somalia produced 5,000 barrels of oil each day in 2000, but later boosted its daily production capability considerably to 10 times more barrels per day in 2004. Finally, oil production in Chad did not begin until 2003, generating 8,000 barrels per day, sharply increasing to 50,000 barrels per day in 2004.
 ]
@@ -287,7 +284,6 @@ The United Kingdom has the lowest population of the four countries with just und
 #figure(
   //image("/res/纽约人口与城区变化.png", width: 70%),
   image("../images/纽约人口与城区变化.png", width: 70%),
-  supplement: [图],
   caption: [纽约市人口变化])<纽约市人口变化>
 
 #resp[
@@ -321,7 +317,6 @@ In absolute terms however, the trend is less clear. Manhattan's population went 
 
 #figure(
   image("../images/欧洲澳洲交换学生人数.png", width: 75%),
-  supplement: [图],  
   caption: [欧洲澳洲交换学生],
 )<欧洲澳洲交换学生>
 

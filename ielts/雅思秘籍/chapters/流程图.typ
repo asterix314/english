@@ -1,8 +1,6 @@
 #import "@preview/bookly:5.2.0": *
 #import "../utils.typ": *
 
-#set figure(placement: auto)
-
 流程图用一步步的图示展示某个过程或系统的运作，可以是生产制造的流程、自然生物的过程，也可以是一个装置或系统的示意图。它的目的在于呈现事件的先后顺序，以及各环节如何连接、如何相互作用。小作文里你要描述这个过程如何运作、指出投入与产出，以及各环节之间的关系。
 
 写流程图，先分清线性（有明确起止点）还是循环（周而复始），再数清步骤、划分阶段，用顺序词与被动语态串起来。常用的词有 sequence / progression / input / output / interact 等；只客观描述步骤，不加入个人评价。
@@ -17,7 +15,6 @@
 
 #figure(
   image("../images/混凝土帆布储水仓建造.png", width: 100%),
-  supplement: [图],
   caption: [混凝土帆布储水仓建造])<混凝土帆布储水仓建造>
 
 #resp(src: "某考生", ord: 1)[
@@ -72,7 +69,6 @@ Then, under the covered area, some air is pumped through an air pump facing the 
 
 #figure(
   image("../images/塑料瓶回收流程.png", width: 70%),
-  supplement: [图],
   caption: [塑料瓶回收流程])<塑料瓶回收流程>
 
 #resp[
@@ -106,7 +102,6 @@ These are picked up 里的 These 指代 used plastic bottles，没问题。结�
 
 #figure(
   image("../images/方便面生产流程.png", width: 75%),
-  supplement: [图],
   caption: [方便面制作流程])<方便面制作流程>
 
 #resp[
@@ -140,7 +135,6 @@ In the next step, the fried and dried discs are placed into container cups toget
 
 #figure(
   image("../images/水电站发电流程.png", width: 75%),
-  supplement: [图],
   caption: [水电站发电流程])<水电站发电流程>
 
 #resp[
@@ -174,7 +168,6 @@ During the night, the turbines of the generator operate in reverse, pumping wate
 
 #figure(
   image("../images/甘蔗制糖流程.png", width: 75%),
-  supplement: [图],
   caption: [甘蔗制糖流程])<甘蔗制糖流程>
 
 #resp[
@@ -207,7 +200,6 @@ sugar-rich canes 用得好，可以保留。把概述独立出来、句子理顺
 
 #figure(
   image("../images/竹纤维制布流程.png", width: 80%),
-  supplement: [图],
   caption: [竹子制布流程])<竹子制布流程>
 
 #resp[

@@ -4,16 +4,20 @@
 观点类（Opinion Essay）是大作文中最常见的题型之一，要求考生针对一个给定观点表明同意或不同意的程度。写作的关键在于立场清晰、贯穿全文，用两到三个理由支撑判断，而不是罗列各方看法。
 
 - *题目特征*：题目给出一个观点，问你在多大程度上同意/不同意（To what extent do you agree or disagree?）。有时问 "Do you agree or disagree?"
+
 - *典型题目*：Some people believe that university education should be free for all students. To what extent do you agree or disagree?
+
 - *推荐结构（4段）*
   + 引言：改写题目 + 明确亮出你的立场（同意/不同意/部分同意）
   + 主体段1：第一个支持你立场的理由 + 解释 + 例证
   + 主体段2：第二个理由（或让步段：承认对方合理之处，再反驳）
   + 结论：重申立场，总结主要论点
+
 - *写作要点*
   - 立场必须贯穿全文，引言亮明、主体论证、结论重申，保持一致
   - 可以用"部分同意"（partially agree）的立场，但必须说清楚在什么条件下同意、什么条件下不同意，不能模棱两可
   - 每个主体段围绕一个核心论点展开，用"观点→解释→举例→回扣"（PEEL）的结构
+
 - *常见陷阱*
   - 引言不亮立场，等到结论才说
   - 主体段写成“列举所有观点”而非“论证自己的立场”
@@ -462,7 +466,7 @@ To conclude, it would be better for schools to focus on academic topics, leaving
   ]
 It is said that all children should continue schooling until the age of eighteen. While this policy may prove to be beneficial to a certain extent, I hold the view that it is not fit for all.
 
-To begin with, there are a number of apparent reasons for keeping school leaving age to eighteen. First, it is of paramount importance to equip youngsters with fundamental life skills and knowledge so that they can enter the workforce as highly-qualified candidates. Working at an early age, albeit providing valuable hands-on experience, is likely to deter kids from pursuing higher education. In fact, without the proper education and training, rarely could children under eighteen make right career decisions as well as possess appropriate skill sets to negotiate higher base salary. Moreover, teenage years are theoretical milestones of adolescents’ development in shaping their personality traits. Thus, only by staying in education under the guidance and orientation of adults could young people grasp moral behaviours and become law-abiding citizens.
+To begin with, there are a number of apparent reasons for keeping school leaving age to eighteen. First, it is of paramount importance to equip youngsters with fundamental life skills and knowledge so that they can enter the workforce as highly-qualified candidates. Working at an early age, albeit providing valuable hands-on experience, is likely to deter kids from pursuing higher education. In fact, without the proper education and training, rarely could children under eighteen make right career decisions as well as possess appropriate skill sets to negotiate higher base salary. Moreover, teenage years are theoretical milestones of adolescents' development in shaping their personality traits. Thus, only by staying in education under the guidance and orientation of adults could young people grasp moral behaviours and become law-abiding citizens.
 
 On the other hand, I strongly believe that not all children are obliged to attend a school until eighteen. A notable exception is for those with poor academic performance. There are multiple cases of successful entrepreneurs who drop out of school, yet managed to establish a thriving business without any formal education background. In other words, there is no one-size-fits-all approach to learning. Some individuals would learn best through direct contacts with real life circumstances. In addition, gifted kids with special talents should be noticed and nurtured in a different training course to boost their innate ability to the fullest. For example, a girl bestowed with a great voice should spend time on practicing singing skills so that her talent can prosper instead of learning subjects which are not her forte.
 

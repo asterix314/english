@@ -1,6 +1,5 @@
 #import "@preview/bookly:5.2.0": *
 #import "utils.typ": *
-#import "custom-theme.typ": *
 
 #let config-colors = (
   primary: rgb("#1d90d0"),
@@ -58,13 +57,22 @@
   ]
 ))
 
-// #set figure(placement: auto)
-
-// #set ref(supplement: auto)
-
+#set figure(placement: auto)
 #show figure: set text(font: "Noto Sans SC", size: 10pt)
+#show figure.where(kind: table): set block(breakable: true)
+#show figure.where(kind: image): set figure(supplement: [图])
+#show figure.where(kind: table): set figure(supplement: [表])
 
 #show heading.where(level: 2): it => pagebreak(weak: true) + it
+
+#set ref(supplement: auto)
+
+// Noto Serif SC 的 U+2019 按全角设计（1em 宽，墨迹只占左侧一小条），
+// 未转义的单引号被 Typst 智能引号转成 U+2019 后会撑出大空隙。
+// 统一换回正常宽度的直撇号 U+0027。
+#show "'": [\']
+
+#set table(row-gutter: 0.3em, stroke: none, align: left + horizon)
 
 
 // #show: front-matter

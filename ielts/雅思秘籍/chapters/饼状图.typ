@@ -1,8 +1,6 @@
 #import "@preview/bookly:5.2.0": *
 #import "../utils.typ": *
 
-#set figure(placement: auto)
-
 
 饼状图把一个整体切成若干扇区，每个扇区的大小与它所代表的类别占比成正比，因此展示的永远是百分比或构成比例。它适合表现可以分解成类别的数据，比如各年龄段人口比例、各产品的销售占比、家庭预算的支出分布。
 
@@ -18,13 +16,12 @@
 
 #figure(
   image("../images/上班族时间分配.png", width: 70%),
-  supplement: [图],
   caption: [上班族时间分配])<上班族时间分配>
 
 #resp(src: "某考生", ord: 1)[
 Information is presented in two pie charts which compare the amount of time, in percentage, that employees spent on six different activities in a country between 1958 and 2008.
 
-Overall, it can be clearly seen that while each activity that working adults did experienced a wide variety of changes, working and sleeping were the most and the second most popular categories in both years respectively. In addition, the most significant change in employees’ behavior was travelling to work.
+Overall, it can be clearly seen that while each activity that working adults did experienced a wide variety of changes, working and sleeping were the most and the second most popular categories in both years respectively. In addition, the most significant change in employees' behavior was travelling to work.
 
 Turning to first main feature, working ranked first in activity that working adults spent their time on over the survey period, contributing to 33% in 1958 and 42% in 2008. Next, sleeping ranked second in the activity that employees did. In 1958 the amount of time that employees slept was an exact 32%, before decreasing slightly to a precise 25% in 2008.
 
@@ -114,7 +111,6 @@ As regards to going out, travel to work and sleeping activities, they were all d
 
 #figure(
   image("../images/三餐与零食营养摄入占比.png", width: 70%),
-  supplement: [图],
   caption: [美国人三餐营养摄入])<美国人三餐营养摄入>
 
 #resp[
@@ -148,17 +144,16 @@ As for added sugar, the comparison is more drastic. As much as 42% of added suga
 
 #figure(
   image("../images/三国出口商品目的地.png", width: 85%),
-  supplement: [图],
   caption: [三国出口商品目的地])<三国出口商品目的地>
 
 #resp(src: "某考生")[
 The given pie charts illustrate the percentage breakdown of goods exported from three South American countries, in 2010.
 
-It is clear that while Argentina and Chile’s exports were distributed more evenly amongst other nations, the large majority of Mexico's exports were to the USA.
+It is clear that while Argentina and Chile's exports were distributed more evenly amongst other nations, the large majority of Mexico's exports were to the USA.
 
-From the charts it can be seen that Argentina and Chile’s export trends were almost identical, with the majority of their exports going to other Latin American countries, at 38% for Argentina, and 31% for Chile. Meanwhile, 26% of Argentina’s exports went to Europe, 16% to the USA, and 20% to other countries. Similarly, Chile’s exports consisted of 30% to Europe, 18% to the USA, and 21% to other countries.
+From the charts it can be seen that Argentina and Chile's export trends were almost identical, with the majority of their exports going to other Latin American countries, at 38% for Argentina, and 31% for Chile. Meanwhile, 26% of Argentina's exports went to Europe, 16% to the USA, and 20% to other countries. Similarly, Chile's exports consisted of 30% to Europe, 18% to the USA, and 21% to other countries.
 
-In contrast, the large majority of Mexico’s exports were to the USA, at 82%. The remaining exports from Mexico were to Europe, at 6%, other Latin American countries, at 6%, and other countries, also receiving 6%.]
+In contrast, the large majority of Mexico's exports were to the USA, at 82%. The remaining exports from Mexico were to Europe, at 6%, other Latin American countries, at 6%, and other countries, also receiving 6%.]
 
 #appraise(ta:8, cc:8, lr:8, gra:8)[四段结构清楚，开头一句改写题目，概述用 Argentina and Chile 对 Mexico 的对比立住全文主线，主体两段分别铺开两国数据和墨西哥，思路好找。数字与原图逐项对得上：阿根廷 38% 流向拉美、智利 31%、墨西哥 82% 输美，都没有写错，这是这篇最扎实的地方。概述说阿根廷和智利出口分布更均匀属实，两国四大去向都在 16–38% 之间，没有过度集中到某一家。
 
@@ -182,7 +177,6 @@ In contrast, the large majority of Mexico’s exports were to the USA, at 82%. T
 
 #figure(
   image("../images/两顿晚餐营养成分.png", width: 50%),
-  supplement: [图],
   caption: [两顿晚餐营养成分])<两顿晚餐营养成分>
 
 #resp(src: "某考生")[

@@ -1,9 +1,6 @@
 #import "@preview/bookly:5.2.0": *
 #import "../utils.typ": *
 
-#set figure(placement: auto)
-
-
 雅思小作文有时会把两张或多张图放在一起，比如柱状图配表格、曲线图配饼图，本节就是这类"多图组合"。这时你要做的，是分别读懂每一块材料，再说明它们之间的联系，而不是孤立地各写一段。
 
 写多图组合，先想清楚每张图的目的和语境，再按逻辑组织：通常 overview 覆盖各自最显著的特征，主体段分别处理不同材料，最后用 while / in contrast / similarly / unlike 这类词把信息连起来。描述每组数据都要准确，并放在整体语境下去解读。
@@ -18,7 +15,6 @@
 
 #figure(
   image("../images/全球用水与两国消耗.png", width: 70%),
-  supplement: [图],
   caption: [全球用水与两国消耗])<全球用水与两国消耗>
 
 #resp(src: "某考生")[
@@ -49,7 +45,6 @@ In the year 2000, the populations of Brazil and the Congo were 176 million and 5
 
 #figure(
   image("../images/澳洲观影调查.png", width: 80%),
-  supplement: [图],
   caption: [澳洲观影调查])<澳洲观影调查>
 
 #resp(src: "某考生")[
@@ -85,7 +80,6 @@ Initially, the youngest group went to the cinema 12 times yearly, followed by 10
 
 #figure(
   image("../images/三城市气温与日照.png", width: 70%),
-  supplement: [图],
   caption: [三城市气温与日照])<三城市气温与日照>
 
 #resp(src: "某考生")[
@@ -93,7 +87,7 @@ The line graph and the table gives data on average temperatures and yearly hours
 
 London, New York and Sydney.
 
-Overall, the temperature patterns for London and New York are similar with the hottest weather being in July while the highest average temperature in Sydney is in January. The sunshine hours in New York and Sydney are nearly the same and much higher than the figure for London. Looking at the monthly average temperatures in more detail, the changes in temperatures in London and New York show a similarity although the city in North America has warmer summers and colder winters. The average temperatures in both London and New York respectively peak at 23 degrees and 29 degrees in July, whereas January is the month when Sydney experiences the warmest weather with 25 degrees. New York’s temperatures decrease to an average of around 5 degrees in December/January, 3 degrees lower than the figure for London, while Sydney shows the lowest average temperatures in July, reaching just over 15 degrees. As far as sunshine duration is concerned, New York and Sydney have relatively similar averages of 2,535 and 2,473 hours respectively. However, the annualy average number of sunshine hours across London stands at a much lower rate with 1,180 hours per year.
+Overall, the temperature patterns for London and New York are similar with the hottest weather being in July while the highest average temperature in Sydney is in January. The sunshine hours in New York and Sydney are nearly the same and much higher than the figure for London. Looking at the monthly average temperatures in more detail, the changes in temperatures in London and New York show a similarity although the city in North America has warmer summers and colder winters. The average temperatures in both London and New York respectively peak at 23 degrees and 29 degrees in July, whereas January is the month when Sydney experiences the warmest weather with 25 degrees. New York's temperatures decrease to an average of around 5 degrees in December/January, 3 degrees lower than the figure for London, while Sydney shows the lowest average temperatures in July, reaching just over 15 degrees. As far as sunshine duration is concerned, New York and Sydney have relatively similar averages of 2,535 and 2,473 hours respectively. However, the annualy average number of sunshine hours across London stands at a much lower rate with 1,180 hours per year.
 ]
 
 #appraise(ta:7.5, cc:8, lr:8.5, gra:8)[结构标准：改写题目、Overview、主体两段（气温、日照）依次展开，Overview 把悉尼和伦敦/纽约的季节错位、纽约悉尼日照远高于伦敦这两点都点到了，符合概述抓最显著特征的要求。气温数据大体吻合：伦敦、纽约七月见顶，悉尼一月最热，纽约冬冷夏热，悉尼七月落在约 16 度、正是全年低点，文中 just over 15 degrees 说得准；日照三城 1,180/2,535/2,473 与表格一致。
@@ -120,7 +114,6 @@ Overall, the temperature patterns for London and New York are similar with the h
 
 #figure(
   image("../images/人类学毕业生去向与薪资.png", width: 70%),
-  supplement: [图],
   caption: [人类学毕业生去向])<人类学毕业生去向>
 
 #resp[
@@ -148,13 +141,12 @@ Salary-wise and 5 years later, 50% of the students working in the government sec
 ==== 出口额变化
 
 #prompt(src: "剑14-2")[
-  The chart below（@出口额变化）shows the value of one country’s exports in various categories during 2015 and 2016. The table shows the percentage change in each category of exports in 2016 compared with 2015.
+  The chart below（@出口额变化）shows the value of one country's exports in various categories during 2015 and 2016. The table shows the percentage change in each category of exports in 2016 compared with 2015.
 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
   image("../images/某国出口额与类别变化.png", width: 70%),
-  supplement: [图],
   caption: [出口额变化])<出口额变化>
 
 #resp[
@@ -191,7 +183,6 @@ Notably, the category of Gems and jewellery, which scored \$42 billion in 2015, 
 
 #figure(
   image("../images/小镇图书馆使用情况.png", width: 70%),
-  supplement: [图],
   caption: [小镇图书馆使用情况])<小镇图书馆使用情况>
 
 #resp[

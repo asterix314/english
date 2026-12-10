@@ -4,16 +4,20 @@
 解决方案类（Problem/Solution Essay）描述一个现象或问题，要求分析其原因（或问题表现）并提出解决办法。这类题目最看重原因与方案之间的对应关系，以及方案是否具体、可执行。
 
 - *题目特征*：描述一个现象/问题，要求分析问题/原因并提出解决方案（What are the causes? What solutions can you suggest?）
+
 - *典型题目*：In many cities, traffic congestion is becoming a serious problem. What are the causes of this problem and what measures could be taken to solve it?
+
 - *推荐结构（4段）*
   + 引言：改写题目 + 表示将分析原因并提出解决方案
   + 主体段1：原因2个左右，搭配解释和例证
   + 主体段2：对应原因提出解决方案，说明如何实施、为何有效
   + 结论：总结原因与方案
+
 - *写作要点*
   - 原因和方案要对应：方案最好能针对你提出的原因，形成逻辑闭环
   - 方案要有可操作性，不能只说“政府应该采取措施”——请具体说明*谁来做、做什么、怎么做*
   - 看清题目问的是 "causes" 还是 "problems"：问原因写原因，问问题写问题表现，不要混淆
+
 - *常见陷阱*
   - 原因和方案脱节（原因说 A，方案解决 B）
   - 方案空泛，缺乏具体可操作性
@@ -35,11 +39,11 @@
     + P2: gov $->$ laws, green transport; people $->$ reuse, recycle
     + conclusion: shared responsibility reduces damage
   ]
-Since several environmental problems have been caused by humans’ forces, we need to act responsibly to reduce the damage that we are doing to the Earth. This essay will explain environmental problems and what governments and individuals can do to address these problems.
+Since several environmental problems have been caused by humans' forces, we need to act responsibly to reduce the damage that we are doing to the Earth. This essay will explain environmental problems and what governments and individuals can do to address these problems.
 
 Two of the threats to the environment are air pollution and waste. Global warming, which is well-known as a global issue because of its devastating effect on the environment, is a result of gas emissions from factories and exhaust fumesfrom vehicles. In addition, the increase in human population comes along with a huge quantity of waste, which contaminates the Earth and pollutes rivers and oceans.
 
-On one hand, governments could reduce air pollution in many ways. First, they could introduce laws to put a limit on factories’ gas emissions or force companies to use renewable energy in production. Second, they could also innovate the public transport system to become more convenient and greener. By this way, governments can encourage people to take public transport instead of driving, therefore reducing emissions.
+On one hand, governments could reduce air pollution in many ways. First, they could introduce laws to put a limit on factories' gas emissions or force companies to use renewable energy in production. Second, they could also innovate the public transport system to become more convenient and greener. By this way, governments can encourage people to take public transport instead of driving, therefore reducing emissions.
 
 On the other hand, individuals should also be responsible to lower down pollution level in their surroundings. They can take buses and subways or other means of public transportation rather than driving, which could reduce the amount of exhaust fumes from vehicles. Also, people should purchase reusable products and recycle as much as possible to avoid releasing too much waste. For example, Vietnamese people are recommended to use resuable or paper bags when going shopping instead of plastic bags to cut down on plastic bags consumption.
 
@@ -217,7 +221,7 @@ Over the last few decades, many cities around the world have seen alarming incre
 
 The first reason is connected with the family. In order for a child to grow up in a balanced way, it is very important that he or she is nurtured well by his or her parents. However, these days, it is often the case that children are neglected. This may be because of the fact that many parents in cities now both have to work so are often not around to give their children support when needed. Another factor is the increasing levels of poverty around the world. We have seen with globalization the rich get richer and the poor get poorer, and this inevitably means that those who are poorer will have to resort to illegal means to get what others have. Of course, this will include the children in the poorer families.
 
-However, there are ways to tackle such problems. Firstly, one of the ways to combat the problem is to have stricter punishments. Although, as discussed above, it can be outside factors that lead to crime, it is still important to have severe punishments to deter teenagers from crime. All too often, because they are young, the courts are too lenient. Parents also have to take more responsibility for their children’s actions. They too should be punished if their children commit crime.
+However, there are ways to tackle such problems. Firstly, one of the ways to combat the problem is to have stricter punishments. Although, as discussed above, it can be outside factors that lead to crime, it is still important to have severe punishments to deter teenagers from crime. All too often, because they are young, the courts are too lenient. Parents also have to take more responsibility for their children's actions. They too should be punished if their children commit crime.
 
 To sum up, several factors have led to increases in youth crime, but measures are available to tackle this problem.]
 
@@ -263,7 +267,7 @@ People these days do not choose cycling to travel even though cycling is one of 
 
 One main explanation for people losing interest in cycling is due to the need for a more efficient mode of travel. Given the fact that people do not want to spend too much time and effort while commuting, motor vehicles tend to be a more suitable and preferred choice. Another reason is that the majority of people are becoming less environmentally conscious and more concerned about their own interests. Many people, although fully aware of how beneficial cycling is to the environment, still choose to use other means of transport that are harmful to the surroundings but more convenient for their lives.
 
-The authorities can attempt to promote the use of bicycles through a number of measures. Firstly, city councils can provide more cycling lanes throughout towns and cities so it will be safer and more convenient to travel by bicycle. In Amsterdam, for example, there is more space for cycling than for cars, which leads to a large proportion of the city’s population using bicycles as their main form of travel. Furthermore, levying higher taxes on other types of vehicles, together with raising social awareness of environmental protection, may help increase the likelihood of people turning to cycling.
+The authorities can attempt to promote the use of bicycles through a number of measures. Firstly, city councils can provide more cycling lanes throughout towns and cities so it will be safer and more convenient to travel by bicycle. In Amsterdam, for example, there is more space for cycling than for cars, which leads to a large proportion of the city's population using bicycles as their main form of travel. Furthermore, levying higher taxes on other types of vehicles, together with raising social awareness of environmental protection, may help increase the likelihood of people turning to cycling.
 
 In conclusion, most people tend to use motor vehicles instead of bicycles owing to the demand for efficient travel and the lack of environmental consciousness. The government is largely responsible for increasing the use of bicycles through the construction of more cycling zones and the imposition of heavier taxes on other forms of transport.]
 
@@ -387,13 +391,13 @@ Therefore, it is clear that the problems caused by overpopulation in urban areas
     + P2: solutions $->$ financial literacy course at school
     + conclusion: teach money management early
   ]
-High school students are studying up on literature, chemistry and world history; however, most are not learning fundamental money lessons to help them financially navigate the real world. Parents’ lack of financial knowledge and negligence towards the matter are the biggest culprits; thus, several measures need to be taken to tackle those heightened concerns.
+High school students are studying up on literature, chemistry and world history; however, most are not learning fundamental money lessons to help them financially navigate the real world. Parents' lack of financial knowledge and negligence towards the matter are the biggest culprits; thus, several measures need to be taken to tackle those heightened concerns.
 
 On the one hand, regardless of the fact that an overwhelming majority of teens desire more financial education, neither parents nor educational institutions are paying proper attention to financial literacy. It is said that a number of high schools are doing the bare minimum to equip students with the required skills for money management. In other words, state governments are focused on teaching the core subjects of Maths and English that personal finance often gets overlooked. In addition, parents today are not confident in their abilities to teach their kids about money management. Sadly enough, many parents have not learned critical financial values themselves; hence, they may be passing bad financial habits to their kids.
 
 In essence, most teenagers lack personal money management skill as noone around them talks about it. Therefore, it is vital for parents to use financial hardships and strained budgets as an opportunity to talk about finances and teach kids about managing money around the dinner table. Teenage kids should also be included in budget planning through a weekly or monthly allowance. Another feasible approach is the embedding of financial literacy course into the school curriculum. Amongst traditional core subjects, students should be required to complete personal-finance classes to graduate.
 
-In conclusion, lack of financial knowledge could leave serious implications on a kid’s livelihood. This is calling for collective actions of parents and schools to bring money-related education into everyday conversations as well as the official curriculum.]
+In conclusion, lack of financial knowledge could leave serious implications on a kid's livelihood. This is calling for collective actions of parents and schools to bring money-related education into everyday conversations as well as the official curriculum.]
 
 #appraise(ta:7.5, cc:7.5, lr:8, gra:7)[题目问原因和办法，本文归因为学校只重核心科目、家长自身不懂且不便开口，方案给出家庭餐桌交流、零花钱预算实践与学校开设必修课，原因与方案衔接紧密，是这一册中对应性处理得最好的文章之一。词汇亦见功力——bare minimum、strained budgets、passing bad financial habits、heightened concerns 都用得妥帖，不似套用模板。将家长不懂也列为一条原因，视角较只归咎学校全面，值得借鉴。
 

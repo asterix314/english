@@ -4,16 +4,20 @@
 讨论类（Discussion Essay）给出两种对立观点，要求考生讨论双方并给出自己的看法。写作时既要把两种观点都交代清楚，又不能在表态上含糊，最稳妥的做法是让讨论为立场服务。
 
 - *题目特征*：题目给出两种对立观点，要求讨论双方观点并给出自己的看法（Discuss both views and give your own opinion）。
+
 - *典型题目*：Some people think children should start school as early as possible, while others believe they should start at a later age. Discuss both views and give your own opinion.
+
 - *推荐结构（4或5段）*
   + 引言：改写题目 + 双方观点 + 预告自己的立场
   + 主体段1：讨论观点 A（支持者的理由 + 解释 + 例证）
   + 主体段2：讨论观点 B + 明确阐述自己的看法（亦可单独成段）
   + 结论：总结双方观点 + 重申自己的立场
+
 - *写作要点*
   - 双方都必须讨论，不能只写自己支持的那一方——这是Task Response的硬性要求
   - 不能只讨论不表态。应有“I believe”、“In my view”等明确表达个人观点的句子，
   - 讨论双方时篇幅可以不完全对等，但弱势一方也不能一笔带过
+
 - *常见陷阱*
   - 只讨论一方，另一方一句带过
   - 没有自己的立场
@@ -83,9 +87,9 @@ For many people, the disappearance of certain plants and animal species constitu
   ]
 Sustainable development has gradually become a growing concern on a global scale. While some people believe that balancing economic growth and environment protection is nearly impractical, I am more convinced of the opposite views for the following reasons.
 
-First, it is common for the society to be induced to think that economic progress is associated with pollutant emission growth and depletable resource consumption. For instant, accelerating urbanization, despite an important instrument for economic development, is one of the driving forces behind the loss of agricultural land. As a result, not only natural habitats that are home to wildlife is endangered but also arable land is shrinking due to urban expansion. In addition, exhaust emissions from manufacturing factories, consisting of harmful particles suspended in the air as well as heavier materials that remain on the surface are contaminating the environment at an alarming rate. The pursuit of high growth at all costs, for example of China - world’s second-largest economy could lead to severe pollution.
+First, it is common for the society to be induced to think that economic progress is associated with pollutant emission growth and depletable resource consumption. For instant, accelerating urbanization, despite an important instrument for economic development, is one of the driving forces behind the loss of agricultural land. As a result, not only natural habitats that are home to wildlife is endangered but also arable land is shrinking due to urban expansion. In addition, exhaust emissions from manufacturing factories, consisting of harmful particles suspended in the air as well as heavier materials that remain on the surface are contaminating the environment at an alarming rate. The pursuit of high growth at all costs, for example of China - world's second-largest economy could lead to severe pollution.
 
-On the other hand, I still hold a strong belief that the combination of economic and environment sustainability is within our reach. In this era of high technology, scientists have developed multiple alternatives to replace traditional sources of exploitation in many fields. The rise of renewable energy from wind, sunlight or ocean waves would be the answer for escalating demand. What’s even more encouraging is the fact that many countries are joining hands and pooling their resources to cut down industrial pollution. Commitment to protect the environment and prioritize sustainable development over resource extraction would allow the economy to thrive in the long run.
+On the other hand, I still hold a strong belief that the combination of economic and environment sustainability is within our reach. In this era of high technology, scientists have developed multiple alternatives to replace traditional sources of exploitation in many fields. The rise of renewable energy from wind, sunlight or ocean waves would be the answer for escalating demand. What's even more encouraging is the fact that many countries are joining hands and pooling their resources to cut down industrial pollution. Commitment to protect the environment and prioritize sustainable development over resource extraction would allow the economy to thrive in the long run.
 
 In short, even though achieving economic goals is of utmost importance, each nation should incorporate environmental issues in the policy making process. Only then can human race exist in perfect harmony with nature.]
 

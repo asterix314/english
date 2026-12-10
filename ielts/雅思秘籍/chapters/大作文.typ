@@ -26,12 +26,11 @@
 
 很多考生把功夫下错了地方：背了一堆"教育类"、"科技类"词汇，却没看清题目问的到底是"同意与否"还是"讨论双方"，结果整篇跑题；或者津津乐道于复杂句和高级词，写出来的文章却观点单薄、例子空泛。高分不是靠运气或天赋，而是*准确地给考官他需要的东西*。
 
-大作文会综合多位考官的评分，且权重高于小作文。四项标准同等重要，但各自的侧重点不同。（@大作文四项评分标准）
+大作文会综合多位考官的评分，且权重高于小作文。四项标准同等重要，但各自的侧重点不同（见@大作文四项评分标准）。四项中，考生最容易吃亏的是 Task Response——它是"方向分"：任务答错了、立场没表态、例子离题，后面三项写得再漂亮也救不回来。而决定你能不能从 6 分跨到 7 分、8 分的，往往是*观点有没有被展开*。@大作文四项标准的差距 概括了各分数段的典型差距（依据官方 band descriptors）：
 
 #figure(
   table(
     columns: (2fr, 3fr, 3fr),
-    align: left + horizon,
     table.header(
       align(center)[*评分标准*],
       align(center)[*考官看什么*],
@@ -58,13 +57,10 @@
   placement: none,
 )<大作文四项评分标准>
 
-四项中，考生最容易吃亏的是 Task Response——它是"方向分"：任务答错了、立场没表态、例子离题，后面三项写得再漂亮也救不回来。而决定你能不能从 6 分跨到 7 分、8 分的，往往是*观点有没有被展开*。下表（@大作文四项标准的差距）概括了各分数段的典型差距（依据官方 band descriptors）：
-
 #figure(
   table(
     columns: (auto, 1fr, 1fr, 1fr),
-    align: left + horizon,
-    table.header(
+        table.header(
       align(center)[*标准*],
       align(center)[*5 分典型表现*],
       align(center)[*6–7 分典型表现*],
@@ -88,6 +84,7 @@
     [结构多样、使用灵活准确；大多数句子完全无误，错误不影响交流。],
   ),
   caption: [从 5 分到 8 分：四项标准的差距],
+//  placement: none,
 )<大作文四项标准的差距>
 
 #warning[
@@ -100,12 +97,11 @@
 
 === 五大题型：任务词决定结构
 
-大作文常见的五大题型，与本书范文集合的分类一致。下表给出每类题目的识别标志和主体段安排，作为动笔前的速查表：
+大作文常见的五大题型，与本书范文集合的分类一致。@大作文五种题型速查表 给出每类题目的识别标志和主体段安排，作为动笔前的速查表：
 
 #figure(
   table(
-    columns: (auto, 1fr, 1.4fr, 1fr),
-    align: left + horizon,
+    columns: (auto, 2fr, 1fr, 1fr),
     table.header(
       align(center)[*题型*],
       align(center)[*典型任务词*],
@@ -113,7 +109,9 @@
       align(center)[*主体段安排*],
     ),
     [观点类],
-    [Do you agree or disagree? / To what extent do you agree or disagree?],
+    [
+      - Do you agree or disagree?
+      - To what extent do you agree or disagree?],
     [明确表态（同意或不同意），并用理由贯穿全文。],
     [两段各一个支持立场的理由。],
     [讨论类],
@@ -121,11 +119,15 @@
     [讨论双方观点，且给出自己的立场，三件事缺一不可。],
     [一段讲一方，段内表明你为何认同或反对。],
     [利弊类],
-    [What are the advantages and disadvantages? / Do the advantages outweigh the disadvantages?],
+    [
+      - What are the advantages and disadvantages? 
+      - Do the advantages outweigh the disadvantages?],
     [分析利弊；若问 outweigh，必须明确判断利大还是弊大。],
     [一段写利、一段写弊；有权衡要求时结论表态。],
     [解决方案类],
-    [What are the causes/problems? What solutions/measures can you suggest?],
+    [
+      - What are the causes/problems? 
+      - What solutions/measures can you suggest?],
     [分析原因（或问题表现）并提出对应方案；注意区分 causes 与 problems。],
     [一段讲原因／问题，一段讲方案，方案要对应原因。],
     [双问题类],
@@ -134,7 +136,7 @@
     [一段回答第一个问题，一段回答第二个。],
   ),
   caption: [五种题型速查表],
-)
+)<大作文五种题型速查表>
 
 几点补充说明：
 
@@ -160,12 +162,11 @@
 
 === 六种话题
 
-话题看着无穷无尽，但本书范文集合归下来只有六类：环境、科技、社会生活、城市化与全球化、教育、媒体。每种话题下面都能出五种题型中的任何一种，所以话题决定你调动哪批词汇和例子，题型才决定文章怎么搭。
+话题看着无穷无尽，但本书范文集合归下来只有六类：环境、科技、社会生活、城市化与全球化、教育、媒体（@大作文六种话题）。每种话题下面都能出五种题型中的任何一种，所以话题决定你调动哪批词汇和例子，题型才决定文章怎么搭。
 
 #figure(
   table(
     columns: (auto, 1.5fr, 1fr),
-    align: left + horizon,
     table.header(
       align(center)[*话题*],
       align(center)[*本书题目涉及*],
@@ -190,15 +191,14 @@
     [艺术投资、广告影响力、小学生学农、工作与生活平衡、产品宣传与创新、外国电影。],
     [传播与消费环境对照文化价值与个体福祉。],
   ),
-  caption: [六种话题及其常用落点],
-  placement: none,
-)
+  caption: [大作文的六种话题],
+)<大作文六种话题>
 
 把这两件事分开考虑，看到陌生题目时就不会一下子慌。
 
 === 审题：按三步漏斗锁定那一问
 
-审题可以按三步漏斗来做，从大到小锁定题目真正问的东西：
+审题可以按三步漏斗来做（@审题三步漏斗），从大到小锁定题目真正问的东西：
 
 #figure(
   grid(
@@ -221,8 +221,8 @@
     ],
   ),
   caption: [审题三步漏斗],
-  supplement: [图],
-)
+  placement: none,
+)<审题三步漏斗>
 
 以"医疗进步让人们活得更久"那类题目为例：话题词是 medical care，微观话题词是 living longer / life expectancy rising，指令词是 Do the advantages outweigh the disadvantages?。许多考生只看到第一个词就动笔，结果写成泛泛的"医疗进步好不好"，而没有回答题目真正锁定的那一问——这就是"写话题而不是写题目"，也是最隐蔽的跑题。精准审题好比*用狙击枪而不是霰弹枪答题*：写作不是知识测试，考官不关心你知道多少，只看你能否准确命中题目那一问。
 
@@ -242,7 +242,6 @@
 #figure(
   table(
     columns: 3,
-    align: left + horizon,
     table.header(
       align(center)[*阶段*],
       align(center)[*用时*],
@@ -255,7 +254,6 @@
     [检查], [5 分钟], [查任务是否漏答、词数、时态与冠词、单复数、拼写，以及开头是否照抄题目。],
   ),
   caption: [大作文 40 分钟写作节奏],
-  placement: none,
 )<大作文40分钟写作节奏>
 
 最容易被挤掉的是"检查"。留足五分钟，能挽回大量本可避免的失分。宁可主体段少写一个次要例子，也不要把检查时间省掉——尤其要回头核对：题目里有几个问号，你答了几个。
@@ -268,7 +266,7 @@
 
 === 四段式骨架
 
-大作文的通用结构是四段：引言、两个主体段、结论。它像一条流水线：引言立靶，两段各射一箭，结论收网。这是默认写法，适合大多数题目；三段、五段以及问题—方案逐对展开的排布见本节后半。
+大作文的通用结构是四段：引言、两个主体段、结论。它像一条流水线：引言立靶，两段各射一箭，结论收网（@大作文四段结构流程）。这是默认写法，适合大多数题目；三段、五段以及问题—方案逐对展开的排布见本节后半。
 
 #figure(
   grid(
@@ -296,22 +294,23 @@
     ],
   ),
   caption: [大作文四段结构流程],
-  supplement: [图],
-)
+  placement: none,
+)<大作文四段结构流程>
 
 
 引言只有 2–3 句，但要完成三件事：
 
 + *改写题目*（paraphrase）。把题目核心词换成同义表达，证明你看懂了题。照抄题目不算字数，也不会加分。
+
 + *立场句*（thesis statement）。用一句话说明你对整个问题的态度。观点类通常统一用 "This essay agrees/disagrees that..." 开头，避免用 "I think"，因为文章本身是正式的议论文。
+
 + *提纲句*（outline）。一句话预告两段要讲什么，让考官对接下来的论证有预期。
 
-立场句怎么写，取决于任务词。下面是五种题型的常见写法：
+立场句该怎么写？取决于任务词。@五种题型的立场句 是五种题型的常见写法。
 
 #figure(
   table(
     columns: (auto, 1fr),
-    align: left + horizon,
     table.header(
       align(center)[*题型*],
       align(center)[*立场句示例*],
@@ -328,12 +327,11 @@
     [This essay will first suggest fair pay as a key factor in job satisfaction, and will then argue that satisfaction for all workers is unrealistic.],
   ),
   caption: [五种题型的立场句],
-  placement: none,
-)
+)<五种题型的立场句>
 
 主体段是全文的心脏。评分标准里，5 分作文的典型症状是"一段塞进好几个想法"，而 7、8 分作文每段只有一个中心句，其余句子都用来解释和支持它。
 
-本书用 *PEEL* 四步写一个主体段：
+本书推荐用 *PEEL* 四步写一个主体段：
 
 - *P*\oint：段首句亮出本段核心论点，让考官一眼看出这段讲什么。
 - *E*\xplanation：解释这个论点为什么成立，回答"为什么会这样"。
@@ -358,14 +356,13 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
 
 改写措辞时不必每个词都换：想不出替换就准确重复，好过改错。例如引言说 "students should be taught real-life skills"，结论可以写成 "teenagers ought to learn functional subjects like financial planning"——supports 换 agrees、students 换 teenagers、real-life skills 换 functional subjects，既呼应又不重复。
 
-=== 主体段怎么排：两段、三段与逐对展开
+=== 主体段落展开
 
-四段式（引言＋两主体＋结论）是默认，但不是唯一。选哪种排布，取决于*题目问了几件事*和*你的论点是不是同质的*。
+四段式（引言＋两主体＋结论）是默认，但不是唯一。选哪种排布，取决于*题目问了几件事*和*你的论点是不是同质的*（@主体段的四种排布）。下面结合解决方案和利弊类问题具体谈谈。
 
 #figure(
   table(
-    columns: (1.5fr, 1.9fr, 2fr, 1.7fr),
-    align: left + horizon,
+    columns: (1fr, 1.5fr, 2fr, 1.5fr),
     table.header(
       align(center)[*排布*],
       align(center)[*结构*],
@@ -376,75 +373,74 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
     [引言 + 论点一 + 论点二 + 结论],
     [两个独立论点；观点类、讨论类、双问题类的默认写法。],
     [两个论点同质时，两段会互相重复。],
-    [三段：两正一反],
+    [三段：\
+    两正一反],
     [引言 + 支持一 + 支持二 + 让步/反面 + 结论],
     [立场强硬、需要先承认对方再压过去；或"利大于弊"型写成两利一弊。],
     [每段只剩四五句，展开容易不足。],
-    [三段：逐对展开],
+    [三段：\
+    逐对展开],
     [引言 + 问题一/方案一 + 问题二/方案二 + 问题三/方案三 + 结论],
     [解决方案类；问题与方案严格一一对应时，逻辑最紧。],
     [问题超过三个就退化成清单，每个都写不透。],
-    [两段：问题集中、方案集中],
+    [两段：\
+    问题集中、方案集中],
     [引言 + 问题（两三个）+ 对应方案 + 结论],
     [方案少而集中，或题目只问"如何解决"。],
     [对应关系容易松，需要在方案句里显式回指问题。],
   ),
   caption: [主体段的四种排布],
-  placement: none,
-)
+)<主体段的四种排布>
 
-=== 逐对展开怎么写
+解决方案类最稳的写法是*问题与方案在同一段里成对出现*，而不是"一段讲完所有问题、一段讲完所有方案"。后者的毛病是：写完问题已经过了两段，读者要自己回忆第一个问题对应哪个方案。逐对展开的段内节奏是四步：*问题是什么 → 它具体表现成什么样 → 对应的措施 → 这个措施为什么有效*。例如：
 
-解决方案类最稳的写法是*问题与方案在同一段里成对出现*，而不是"一段讲完所有问题、一段讲完所有方案"。后者的毛病是：写完问题已经过了两段，读者要自己回忆第一个问题对应哪个方案。
+- 第一段: 城市人口密集导致可负担住房短缺 → 在几个大城市，空间不足使市中心租金过高，大量人口被迫住到郊区 → 政府应在市中心提供更多保障性住房 → 曼彻斯特、伦敦的政府住房就在承担这个功能。
 
-逐对展开的段内节奏是四步：*问题是什么 → 它具体表现成什么样 → 对应的措施 → 这个措施为什么有效*。例如：
-
-/ 段一: 城市人口密集导致可负担住房短缺 → 在几个大城市，空间不足使市中心租金过高，大量人口被迫住到郊区 → 政府应在市中心提供更多保障性住房 → 曼彻斯特、伦敦的政府住房就在承担这个功能。
-/ 段二: 住得远迫使人们每天通勤，造成拥堵 → 上海从东到西可能要开七个小时 → 政府必须改善交通基础设施以管理流量 → 大量人口每天通勤，高效的公共交通直接决定生活质量。
+- 第二段: 住得远迫使人们每天通勤，造成拥堵 → 上海从东到西可能要开七个小时 → 政府必须改善交通基础设施以管理流量 → 大量人口每天通勤，高效的公共交通直接决定生活质量。
 
 每一段的方案都咬住本段的问题，读者不需要回头。这是"问题—方案"型作文在 Coherence 上最容易得分的地方。
 
-=== 利大于弊型的战术：两利一弊
-
-当题目问 Do the advantages outweigh the disadvantages?，而你的判断是利大，可以写成*两个优点段 + 一个缺点段*。关键在第三段的处理：*承认但浅写*。
+再比如，当题目问 Do the advantages outweigh the disadvantages?，而你的判断是利大，可以写成*两个优点段 + 一个缺点段*。关键在第三段的处理：*承认但浅写*。
 
 如果某条弊端本身很复杂（比如多元文化社会若管理不当会引发冲突），用一整段去讲清它反而会削弱你的立场，也吃掉篇幅。正确做法是把它压成三四句：承认存在、说明它是有条件的（"若整合不当"）、立刻指出这个条件可以被政策解决。承认得越干脆，后面的"利大于弊"越可信；纠缠得越久，读者越会觉得你在替反方写作文。
 
-=== 字数预算
+最后，不要平均分段。一个可行方案是：引言约50词，主体段合计170词以上，结论30–40词。全文落在270–290词之间最从容——既明显超过 250 的下限，又不至于因为太长而多犯错、挤掉检查时间。四段时每段主体约70–90词，三段时每段约 55–70 词，宁可少一个例子，也不要让某一段只剩两句。
 
-不要平均分段。一个可用的预算：引言约 50 词，主体段合计 170 词以上，结论 30–40 词。全文落在 270–290 词之间最从容——既明显超过 250 的下限，又不至于因为太长而多犯错、挤掉检查时间。四段时每段主体约 70–90 词，三段时每段约 55–70 词，宁可少一个例子，也不要让某一段只剩两句。
+写得熟练了以后，大作文写到320词以上一般来说是会有利于把观点讲的更清楚、例子更加丰富的，因此分数也会高一些。但需要计划好时间。多写不等于废话连篇，每一句都应该有它的意义和价值。
 
 
 == 写作技巧
 
-上面两节解决"考什么、怎么搭"。这一节往下钻一层，处理真正把 6 分和 8 分分开的东西：引言怎么改写，段落之间怎么缝合，立场怎么摆得既明确又留有余地，语言怎么在保证准确的前提下变得高效，以及一套可以直接抄用的功能句型与红线清单。顺序也大致按一篇文章从头写到底的过程来排。
+上面两节解决"考什么、怎么搭"。这一节往下钻一层，处理真正把6分和8分拉开的东西：引言怎么改写，段落之间怎么缝合，立场怎么摆得既明确又留有余地，语言怎么在保证准确的前提下变得高效，以及一套可以直接抄用的功能句型与红线清单。顺序也大致按一篇文章从头写到底的过程来排。
 
 === 引言与段落衔接
 
 一篇文章最先被读到的是引言，上一节已经讲过它要做的三件事。这里专说其中的改写题目：常用四种方法，写作时词汇和语法变化并用，且只用百分之百有把握的。
 
-+ *同义词替换*：car → vehicle / motor vehicle。注意"100% 规则"——没把握是同义词就不要换（teenagers 不等于 young people，后者范围过大，用 adolescents 才精确）。 loose synonym（松散同义）会让整篇偏题：young children → young people 年龄范围变了，travelling → commuting 从"旅行"变成"通勤"。核心词不确定就照抄原词——照抄单词可以，照抄整句不行。
-+ *改变语序*：把从句前后调换，或把形容词改成定语从句。
-+ *改变词性*：life spans → live，名词与动词互相转换。
-+ *主动变被动*：People say global warming is caused by cars. → Global warming is said to be caused by cars.
+/ 同义词替换: car → vehicle / motor vehicle。注意"100% 规则"——没把握是同义词就不要换（teenagers 不等于 young people，后者范围过大，用 adolescents 才精确）。 loose synonym（松散同义）会让整篇偏题：young children → young people 年龄范围变了，travelling → commuting 从"旅行"变成"通勤"。核心词不确定就照抄原词——照抄单词可以，照抄整句不行。
 
-写进主体，PEEL 管的是*段内*怎么长，接下来是*段与段*怎么接。考官读一篇作文，往往先扫每段的第一句：把这些首句单独连起来读，如果能读成一条完整的思路，这篇的连贯分就稳了；如果读不通，文章在他眼里就是散的。所以一个合格的段首句要同时做三件事：
+/ 改变语序: 把从句前后调换，或把形容词改成定语从句。
+
+/ 改变词性: life spans → live，名词与动词互相转换。
+
+/ 主动变被动: People say global warming is caused by cars. → Global warming is said to be caused by cars.
+
+PEEL管的是*段内*怎么长，接下来是*段与段*怎么接。考官读一篇作文，往往先扫每段的第一句：把这些首句单独连起来读，如果能读成一条完整的思路，这篇的连贯分（CC）就有了；反之如果读不通，文章在他眼里就是散的。所以一个合格的段首句要同时做三件事：
 
 + *接上文*：告诉读者上一段已经收束，这一段是新的一层。However, / Another argument in favour of... / Building on this, 都在做这件事。
 + *亮本段*：一句话说清这段要论证的判断，而不是做背景介绍。
 + *预告走向*：让读者对接下来三四句有预期，读起来不费劲。
 
-失败的首句几乎都是同一个毛病——写成了事实陈述，观点要读到段中才浮出来：
+失败的首句几乎都是同一个毛病——写成了事实陈述，观点要读到段中才浮出来。试比较：
 
 / 差: Computers are now used in many schools. —— 这是事实，不是论点。
 / 好: The most immediate benefit of classroom technology is that it frees teachers from routine tasks. —— 一句话亮出本段要论证的判断。
 
-要做到这三件事，英文段落靠少量固定的信号词，告诉读者这一段在做什么。把这几个信号用准，段首句就不再是随机发挥：
+要做到这三件事，英文段落靠少量固定的信号词（@段首信号词），告诉读者这一段在做什么。把这几个信号用准，段首句就不再是随机发挥：
 
 #figure(
   table(
-    columns: (2.2fr, 1.4fr, 2fr),
-    align: left + horizon,
+    columns: (2fr, 1.5fr, 2fr),
     table.header(
       align(center)[*段首信号*],
       align(center)[*交代了什么*],
@@ -469,9 +465,8 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
     [同一方向的追加，不引入转折。],
     [与 However 严格分工：一个递进，一个转折，别混。],
   ),
-  caption: [段首信号词与它们的职责],
-  placement: none,
-)
+  caption: [段首信号词举例],
+)<段首信号词>
 
 判断用得对不对，只需回读一句：*写了 However 后面是不是真转折？写了 Another 前面是不是真有一条同类理由？* 信号词与内容错位，比完全不用信号词更伤分。
 
@@ -495,8 +490,7 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
 
 #figure(
   table(
-    columns: (1.5fr, 2fr, 2fr, 1.6fr),
-    align: left + horizon,
+    columns: (auto, 1fr, 1fr, 1fr),
     table.header(
       align(center)[*立场*],
       align(center)[*适用题目*],
@@ -511,17 +505,18 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
     [同上。],
     [This essay disagrees that ...，理由要正面立起替代判断。],
     [两个反对理由，逐条打掉题目的前提。],
-    [部分同意（有条件的同意）],
+    [部分同意\
+    （有条件的同意）],
     [To what extent 型，题目明显过强。],
     [This essay agrees in principle, but argues that ... 把条件说死。],
     [一段讲同意的部分，一段讲条件的边界。],
-    [平衡式（各取一部分）],
+    [平衡式\
+    （各取一部分）],
     [题目给双方观点、问 What is your opinion。],
     [先承认双方各有一半道理，再给出可判定的结论。],
     [一段讲A合理在哪，一段讲 B 合理在哪，结论必须落到一边。],
   ),
   caption: [四种立场与它们的写法],
-  placement: none,
 )
 
 四种都合法，但有一条底线：*结论必须是可判定的*。考官读完要能一句话复述你的主张。四种立场里最危险的是"平衡式"，因为它离骑墙只有一步之遥。平衡式的正确形状是"*总体倒向一边，但给出条件*"，而不是"两边都有道理，所以我不选"。
@@ -534,12 +529,11 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
 
 立场摆好之后，还要注意说话的人是谁。I think / I believe 并非禁用，但*位置*有讲究：*引言与结论*可以用第一人称表态（I would argue that ... / I firmly believe that ... / In my view ...，一句话就够）；*主体段*则改用无人称表达，把主张挂在"人们""证据""事实"上，显得客观（Some people believe that ... / Others argue that ... / It is probably true to say that ... / There is evidence that suggests ... / It is often claimed that ...）。主体段里通篇 I think 的文章，读起来像日记；而全篇一次表态都没有的文章，又会被判"立场不明"。正确的比例是：首尾各一次明确表态，主体段零次。
 
-人称之外，分寸感体现在措辞的强弱上。雅思作文里，除了"水在 100°C 沸腾"这类事实，几乎所有判断都只在一定条件下成立，所以要用*谨慎语*（hedging）给判断留余地：
+人称之外，分寸感体现在措辞的强弱上。雅思作文里，除了"水在 100°C 沸腾"这类事实，几乎所有判断都只在一定条件下成立，所以要用*谨慎语*（hedging）给判断留余地，如（@谨慎语的改写示例）所示。
 
 #figure(
   table(
-    columns: (2fr, 2fr),
-    align: left + horizon,
+    columns: (2fr, 3fr),
     table.header(
       align(center)[*说满了*],
       align(center)[*留有余地*],
@@ -554,8 +548,7 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
     [Most parents want their children to succeed.],
   ),
   caption: [谨慎语的改写示例],
-  placement: none,
-)
+)<谨慎语的改写示例>
 
 常用手段：may / might / could、is likely to、tends to、arguably、it seems that、there is evidence to suggest that、in most cases、to a large extent。
 
@@ -567,39 +560,53 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
 
 四项评分标准里没有"字数"这一栏，但字数和分数关系密切——不是越多越好，而是*每个词都要有活干*。效率的定义是"最少的浪费"，在作文里它意味着：*不重复、不铺陈、不为凑字数拉长句子*。三条可操作的原则：
 
-+ *一句一义*：一句话只推进一个意思。三个 and 连成一串的句子，拆成两句，节奏立刻利落。
-+ *删掉不改变意思的成分*：It is very extremely important → It is essential；In my opinion, I think → I believe；The reason is because → The reason is that。
-+ *词数是下限，不是上限*：题目写 at least 250，目标应是 270–290。写不到 250 会扣分；写到 350 以上，多出来的部分几乎全是语法和词汇错误的来源，还挤掉了检查时间。
+- *一句一义*：一句话只推进一个意思。三个 and 连成一串的句子，拆成两句，节奏立刻利落。
+
+- *删掉不改变意思的成分*：It is very extremely important → It is essential；In my opinion, I think → I believe；The reason is because → The reason is that。
+
+- *词数是下限，不是上限*：题目写 at least 250，目标应是 270–290。写不到 250 会扣分；写到 350 以上，多出来的部分几乎全是语法和词汇错误的来源，还挤掉了检查时间。
 
 一个自查动作：写完每段，问自己*这句话删掉，本段论证还成立吗？* 如果成立，就删。删不下去的地方，才是真正的内容。
 
 句子删干净之后，还可以让剩下的内容更密。学术写作大量使用名词短语，因为名词短语能在同样的篇幅里塞进更多信息。对比一下：
 
-/ 动词句: They have increased the temperature.
-/ 名词化: the increase in temperature
-/ 动词句: If governments implement this strategy, pollution may fall.
-/ 名词化: The implementation of this strategy by governments may lead to reductions in pollution.
-/ 动词句: The area would benefit if businesses increased the amount they produced.
-/ 名词化: The area would benefit from an increase in business productivity.
+#grid(
+  columns: 1,
+  row-gutter: 1.2em,
+  [
+    / 动词句: They have increased the temperature.
+    / 名词化: the increase in temperature],
+  [
+    / 动词句: If governments implement this strategy, pollution may fall.
+    / 名词化: The implementation of this strategy by governments may lead to reductions in pollution.
+  ],
+  [
+    / 动词句: The area would benefit if businesses increased the amount they produced.
+    / 名词化: The area would benefit from an increase in business productivity.
+  ]
+)
 
 改写的操作步骤只有一步：*先找出句中的动词，再把其中一两个变成名词短语*。常见的转换是 increase → an increase in、reduce → a reduction in、implement → the implementation of、fail → failure to、grow → growth in。名词化的好处是紧凑、正式、便于概括趋势与因果；坏处是堆多了会让句子失去动作感、读起来发闷。正确用法是*与动词句交替*：一段里用一两处名词化收束观点，其余仍用动词句推进。全段名词化的文章，考官读两句就要停下来喘气。
 
-紧凑还有一层是词的正式度：把口语词换成书面词。
+紧凑还有一层是词的正式度：把口语词换成书面词（@口语表达与书面替换）。
 
 #figure(
   table(
-    columns: (2fr, 2fr),
-    align: left + horizon,
+    columns: 2,
     table.header(
       align(center)[*口语/随意*],
       align(center)[*书面/正式*],
     ),
     [more businesses],
-    [an increasing number of businesses（可数）/a growing amount of waste（不可数）],
+    [
+      - an increasing number of businesses（可数）
+      - a growing amount of waste（不可数）],
     [quite a lot more],
     [significantly more],
     [a lot of businesses],
-    [a significant number of / a sizeable number of],
+    [
+      - a significant number of
+      - a sizeable number of],
     [can't pay],
     [be unable to pay],
     [get / receive],
@@ -611,18 +618,17 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
     [like A, B],
     [such as A and B / for instance],
   ),
-  caption: [口语表达与书面替换],
+  caption: [口语表达与书面替换举例],
   placement: none,
-)
+)<口语表达与书面替换>
 
-=== 论证功能句型库
+=== 论证功能句型
 
-常见的句型表按"难度"排列（保命句型、加分句型），这里换一个维度：按*论证功能*分层——你缺的往往不是更难的句子，而是"这一步该说什么"的现成说法。每类记两三个，够用一整场考试。
+@论证句型模板 是按*论证功能*分类的句型模板。你缺的往往不是更难的句子，而是"这一步该怎么说"的现成句型。每类记两三个，够用一整场考试。
 
 #figure(
   table(
     columns: (auto, 2fr, 1fr),
-    align: left + horizon,
     table.header(
       align(center)[*功能*],
       align(center)[*句型*],
@@ -688,9 +694,9 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
       - To conclude / In summary, ...],
     [结论首句，比反复用 In conclusion 有变化。],
   ),
-  caption: [按论证功能分类的句型],
+  caption: [论证句型模板],
   placement: none,
-)
+)<论证句型模板>
 
 句型之外，落地到句子之间靠的是连接词。连接词不是越多越好，而是*用在该用的地方*，所以按频率分成两级，写作时按级取用：
 
@@ -704,12 +710,11 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
 
 前面几节讲的是"该怎么做"，这一节反过来讲"什么绝对不能做"，再给一套收尾时能用的核对办法。
 
-先看红线。下面这些东西，出现在大作文里几乎一定是减分项。它们不属于"语言水平不够"，而属于"不知道这是考试"。
+先看红线。下面这些东西（@大作文的九条红线），出现在大作文里几乎一定是减分项。它们不属于"语言水平不够"，而属于"不知道这是考试"。
 
 #figure(
   table(
-    columns: (1.6fr, 2fr, 2.4fr),
-    align: left + horizon,
+    columns: (auto, 1.4fr, 2fr),
     table.header(
       align(center)[*不要出现*],
       align(center)[*为什么*],
@@ -744,8 +749,8 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
     [most students（大多数学生）/almost all students（几乎所有学生）。],
   ),
   caption: [大作文的九条红线],
-  placement: none,
-)
+  placement: none
+)<大作文的九条红线>
 
 还有一条不是语言问题、但同样致命：*别把题目写成"我国的情况"*。题目问的是普遍现象，通篇写"在我所在的城市""我们国家"，会把一篇议论文降格成个人经历陈述。要写就用全球视角：Many people ... / A large number of cities ... / Factories across the world ...。个人经验可以用，但要*概括成普遍现象*再用。
 
@@ -791,9 +796,8 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
 
 #figure(
   table(
-    columns: (auto, 1fr, 1.8fr),
-    align: left + horizon,
-    table.header(
+    columns: (auto, auto, 1fr),
+        table.header(
       align(center)[*标准*],
       align(center)[*一句话自问*],
       align(center)[*具体查什么*],
@@ -812,8 +816,7 @@ PEEL 管的是段内。段与段之间怎么接、首句要不要承担"信号"�
     [简单句与复合句是否交替；冠词、单复数、时态是否集中出错；标点是否规范。],
   ),
   caption: [四项标准的自评问题],
-  placement: none,
-)
+)<四项标准的自评问题>
 
 最后三问，专治"看起来写完了"：
 
