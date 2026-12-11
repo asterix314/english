@@ -2,16 +2,16 @@
 #import "../utils.typ": *
 
 #show: chapter.with(
-  title: [真题库],
+  title: [近年真题库],
   abstract: [todo],
 )
 
 
-== 小作文真题库
+== 小作文近年真题
 
 #include "小作文真题库.typ"
 
 
-== 大作文真题库
+== 大作文近年真题
 
 #include "大作文真题库.typ"
