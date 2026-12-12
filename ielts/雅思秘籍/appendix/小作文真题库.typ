@@ -1,7 +1,14 @@
 #import "@preview/bookly:5.3.1": *
 #import "../utils.typ": *
 
+#show: chapter.with(
+  title: [小作文真题库],
+  abstract: [todo],
+)
+
 #set figure(placement: auto)
+
+== 数据分析
 
 以下为从官方真题库筛选出的50道学术类小作文真题，按考试日期倒序排列。题型分布与真实考场一致，覆盖表格、柱状图、曲线图、饼状图、混合图、地图与流程图七类。其中2026年32道、2025年14道、更早4道。
 
@@ -9,7 +16,7 @@
 
 这批题目取自公开真题库，并与另外两个独立来源——ielts-blog 考生回忆与 ieltsactualtests 按月归档的考场回忆——交叉核对过：两类图形（柱状图与曲线图）在三个来源中都是占比最高的类别，样本中七类图形的占比与真题池自身的分布一致。
 
-=== 真题列表
+== 真题列表
 
 + #prompt(src: "2026-11-30")[
   The chart gives information about the average amount of time per day spent on two common leisure activities of different age groups in New Zealand. （@新西兰各年龄段休闲活动时间）

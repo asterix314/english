@@ -102,7 +102,8 @@ todo
 
 #include "appendix/雅思考试简介.typ"
 #include "appendix/精选词汇搭配.typ"
-#include "appendix/近年真题库.typ"
+#include "appendix/小作文真题库.typ"
+#include "appendix/大作文真题库.typ"
 
 
 
