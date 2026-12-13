@@ -46,7 +46,8 @@ In my opinion, traditional music should be valued over the international music t
 
 In conclusion, music is a necessary part of human existence, and I believe that traditional music should be given more importance than international music.]
 
-#appraise(ta:8, cc:8, lr:7.5, gra:8)[开篇一句同时接住两个问句：音乐为人人所需，传统音乐较国际流行乐更为重要，后文未回避任何一问。前两段回答“为何需要”（儿时学歌、群体歌唱建立联结，成年后歌曲承载情感与人生故事），第三段单独比较传统与国际化，结尾各收一句，篇幅无明显偏科。一段一问的布局清楚，可作为双问题类的结构参考。
+#appraise(ta:8, cc:8, lr:7.5, gra:8)[
+  开篇一句同时接住两个问句：音乐为人人所需，传统音乐较国际流行乐更为重要，后文未回避任何一问。前两段回答“为何需要”（儿时学歌、群体歌唱建立联结，成年后歌曲承载情感与人生故事），第三段单独比较传统与国际化，结尾各收一句，篇幅无明显偏科。一段一问的布局清楚，可作为双问题类的结构参考。
 
   再提升，几处得收紧：
 

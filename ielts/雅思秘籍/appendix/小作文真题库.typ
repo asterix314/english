@@ -1,22 +1,62 @@
 #import "@preview/bookly:5.3.1": *
 #import "../utils.typ": *
+#import "../charts.typ": *
 
 #show: chapter.with(
   title: [小作文真题库],
-  abstract: [todo],
+  abstract: [真实的考场到底爱考哪些图？这一附录从近年的真题池里选出50道学术类小作文，按考试日期倒序排好，题目和图表一并给出。开头先用数据说清七类图形的分布——哪些是常客，哪些只是偶尔露面——再往下就是你用来练手、计时、对照的真题。没有玄机，练就是了。],
 )
 
 #set figure(placement: auto)
 
 == 数据分析
 
-以下为从官方真题库筛选出的50道学术类小作文真题，按考试日期倒序排列。题型分布与真实考场一致，覆盖表格、柱状图、曲线图、饼状图、混合图、地图与流程图七类。其中2026年32道、2025年14道、更早4道。
+本附录小作文真题主要取自新东方在线（koolearn）雅思真经题库，并与另外两个独立来源（ielts-blog、ieltsactualtests）进行了交叉核对。通过分析2023年以来共148道真题，不难发现一些有意思的规律。
 
-每道题的指令部分均为同一句话：『Summarise the information by selecting and reporting the main features, and make comparisons where relevant.』（原题还要求 Write at least 150 words），为节省篇幅在下面的题目中一并省略。
+从图表类型看（@小作文题型分布），*柱状图是绝对的第一大类，约占30\%*——差不多每三道题就有一道；其次是表格（20\%）与曲线图（18\%），三者合计占了近七成。地图、混合图各占约一成，饼状图与流程图最少，都只有6\%。换句话说，*练好柱状图、表格、曲线图这三类，就能覆盖考场上的大部分小作文*；而饼状图、流程图虽然练起来费时，真遇上的概率其实不高。
 
-这批题目取自公开真题库，并与另外两个独立来源——ielts-blog 考生回忆与 ieltsactualtests 按月归档的考场回忆——交叉核对过：两类图形（柱状图与曲线图）在三个来源中都是占比最高的类别，样本中七类图形的占比与真题池自身的分布一致。
+#figure(
+  bar-chart(
+    ("柱状图", "表格", "曲线图", "混合图", "地图", "饼状图", "流程图"),
+    (30.4, 19.6, 18.2, 10.1, 9.5, 6.1, 6.1),
+    ylabel: [占比（\%）],
+    width: 12cm,
+  ),
+  caption: [近年小作文题型分布（n = 148，2023 年以来）],
+  placement: none,
+)<小作文题型分布>
+
+逐年看（@小作文年度题型），柱状图从2023年到2026年始终保持在每年10～12道，是唯一每年都稳居第一的题型；曲线图在2026年波动明显；地图与流程图在2025、2026年略有增加，但绝对数量仍然很小。最突出的变化是混合图，数量从2024年以来稳步增加，占比从约5\%爬到15\%。这提示复合图表（柱状图+表格、曲线图+表格这类组合）正在变多，值得引起重视。
+
+#figure(
+  table(
+    columns: 8,
+    table.header(
+      align(center)[年份],
+      align(center)[柱状图],
+      align(center)[表格],
+      align(center)[曲线图],
+      align(center)[混合图],
+      align(center)[地图],
+      align(center)[饼状图],
+      align(center)[流程图],
+    ),
+    [2023], [12], [6], [8], [4], [3], [1], [1],
+    [2024], [12], [10], [8], [2], [2], [4], [3],
+    [2025], [11], [5], [9], [4], [5], [1], [4],
+    [2026], [10], [8], [2], [5], [4], [3], [1],
+  ),
+  caption: [2023 年以来各年小作文题型题数（合计 n = 148）],
+  placement: none,
+)<小作文年度题型>
+
 
 == 真题列表
+
+下面这50道题，是从上述148道近年真题抽取出来的。我们没有人为均衡各类题型，而是*按真题池自身的分布配额抽样*。其中柱状图15道、表格10道、曲线图9道，恰好也是前三名；地图与流程图各3～5道，与它们在真实考场里的稀有度一致。题目按考试日期倒序排列。其中2026年32道、2025年14道、更早4道。
+
+每道题的指令部分都是相同的“Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words” ，为节省篇幅都省略掉了。
+
 
 + #prompt(src: "2026-11-30")[
   The chart gives information about the average amount of time per day spent on two common leisure activities of different age groups in New Zealand. （@新西兰各年龄段休闲活动时间）
@@ -52,13 +92,7 @@
 ]
 
   #figure(
-    [],
-    caption: [lilaq replacement],
-    numbering: none
-  )
-
-  #figure(
-    image("../images/澳洲五行业就业占比.png", width: 80%),
+    image("../images/澳洲五行业就业占比.png", width: 90%),
     caption: [澳洲五行业就业占比],
   )<澳洲五行业就业占比>
 
@@ -85,7 +119,7 @@
 ]
 
   #figure(
-    image("../images/煤矿场地改建前后.png", width: 120%),
+    image("../images/煤矿场地改建前后.png", width: 110%),
     caption: [煤矿场地改建前后],
   )<煤矿场地改建前后>
 
@@ -94,7 +128,7 @@
 ]
 
   #figure(
-    image("../images/澳洲医生性别与出生地.png", width: 80%),
+    image("../images/澳洲医生性别与出生地.png"),
     caption: [澳洲医生性别与出生地],
   )<澳洲医生性别与出生地>
 
@@ -112,7 +146,7 @@
 ]
 
   #figure(
-    image("../images/五国青年高等教育学历.png", width: 85%),
+    image("../images/五国青年高等教育学历.png", width: 90%),
     caption: [五国青年高等教育学历],
   )<五国青年高等教育学历>
 
@@ -130,7 +164,7 @@
 ]
 
   #figure(
-    image("../images/能源来源产量.png", width: 76%),
+    image("../images/能源来源产量.png", width: 70%),
     caption: [能源来源产量],
   )<能源来源产量>
 
@@ -139,7 +173,7 @@
 ]
 
   #figure(
-    image("../images/两年龄段马拉松参赛人数.png", width: 70%),
+    image("../images/两年龄段马拉松参赛人数.png", width: 60%),
     caption: [两年龄段马拉松参赛人数],
   )<两年龄段马拉松参赛人数>
 
@@ -148,7 +182,7 @@
 ]
 
   #figure(
-    image("../images/海平面上升损失与人口.png", width: 80%),
+    image("../images/海平面上升损失与人口.png"),
     caption: [海平面上升损失与人口],
   )<海平面上升损失与人口>
 
@@ -157,7 +191,7 @@
 ]
 
   #figure(
-    image("../images/英国城乡昼夜噪音影响.png", width: 82%),
+    image("../images/英国城乡昼夜噪音影响.png"),
     caption: [英国城乡昼夜噪音影响],
   )<英国城乡昼夜噪音影响>
 
@@ -211,7 +245,7 @@
 ]
 
   #figure(
-    image("../images/东亚四国游客与旅游收入.png", width: 78%),
+    image("../images/东亚四国游客与旅游收入.png"),
     caption: [东亚四国游客与旅游收入],
   )<东亚四国游客与旅游收入>
 
@@ -220,7 +254,7 @@
 ]
 
   #figure(
-    image("../images/澳洲四城住房周租金.png", width: 78%),
+    image("../images/澳洲四城住房周租金.png"),
     caption: [澳洲四城住房周租金],
   )<澳洲四城住房周租金>
 
@@ -229,7 +263,7 @@
 ]
 
   #figure(
-    image("../images/美加国际学生人数.png", width: 70%),
+    image("../images/美加国际学生人数.png", width: 120%),
     caption: [美加国际学生人数],
   )<美加国际学生人数>
 
@@ -319,7 +353,7 @@
 ]
 
   #figure(
-    image("../images/英国四机场乘客出行目的.png", width: 76%),
+    image("../images/英国四机场乘客出行目的.png", width: 82%),
     caption: [英国四机场乘客出行目的],
   )<英国四机场乘客出行目的>
 
