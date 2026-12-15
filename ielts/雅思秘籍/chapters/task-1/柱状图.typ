@@ -26,18 +26,29 @@ In 1918, about 76% of households rented their homes, which was 3 fold the number
 
 The situation continued to improve after 1971, until 2001 when as high as 69% of homes owned their accommodation, the highest rate achieved over all the period shown. The most recent figure of 2011 showed the first significant decrease in home ownership in almost a century, to about 64% (36% renting).]
 
-#appraise(ta:8.5, cc:8, lr:8, gra:7.5)[四段分工清楚：改写题目后用 It is clear from the chart 领出概述，点出自住房长期上升、2011 年约为租住两倍两条，主体按时间推进，1971 年五五开这个转折点也抓到了。数据都对得上图：1918 年租住约 76%、自有约 23%，1971 年各 50%，2001 年自有 69% 为峰值，2011 年回落到约 64%（租住约 36%）。概述那句 almost twice as many 前面已经写了 by 2011，时间点交代清楚，没有把某年的情况说成全程。
+#appraise(ta:8.5, cc:8, lr:8, gra:7.5)[在任务完成方面，概述以 It is clear from the chart that 领出，点出自住房长期上升、2011 年约为租住两倍两条主线，没有堆砌数字；主体按时间推进，1971 年五五开这一转折点亦被抓住。数据核对基本无误：1918 年租住约 76%、自有约 23%，1971 年各 50%，2001 年自有 69% 为全程峰值，2011 年回落至约 64%（租住约 36%）。almost twice as many 前已用 by 2011 限定，未把某年情形说成全程，分寸得当。须注意 had been increasing、had been decreasing 用于描述图上已结束的变化，改用一般过去时更能贴合静态图的时间边界；for most part of the period 中的 most part 前应补 the。
 
-时态可以再收一收：had been increasing、had been decreasing 描述图上已结束的变化，用一般过去时 increased、decreased 更干脆；for most part of the period 的 most part 前要加 the。
+在连贯与衔接方面，四段依开头改写、概述定调、主体按时间推进展开，顺次交代 1918、1971、2001、2011 四个节点，转折与回落各有落点，读来层次分明。
 
-几处措辞换成图表写作的常用说法会更准确：
+在词汇运用方面，stood at 50%、the highest rate achieved over all the period shown、the first significant decrease 等搭配贴合数据描述，可作范例。以下表达可进一步打磨：
 
-- the proportion of ... living in owned vs. rented homes → home ownership versus renting，省掉一串修饰；
-- 3 fold the number → three times the figure 或 three times the number，更规范；
-- broke even、50% level → stood at an even 50%、reached 50%，去掉口语味；
-- had been steadily increasing → increased steadily，时态与前文一致。
+- the proportion of ... living in owned vs. rented homes → home ownership versus renting（省去冗长修饰，话题词更集中）
 
-as high as 69% 与最高值搭配没问题，但全文别连着堆程度词。把时态捋顺、措辞改正式，这篇就完整。]
+- 3 fold the number → three times the figure / three times the number（倍数表达更规范）
+
+- broke even、50% level → stood at an even 50%、reached 50%（去掉口语色彩，贴合图表描述）
+
+- had been steadily increasing → increased steadily（时态与全文一致，程度副词保留）
+
+在语法多样性与准确性方面，which was 3 fold the number that lived under their own roof 以定语从句承接数据，so that in 1971 ... 以结果状语引出转折，句式之间衔接自然。以下句型可供仿写：
+
+- which 引导的非限制性定语从句补充数据：In 1918, about 76% of households rented their homes, which was three times the figure for owners. 例：In 2000, about 40% of residents used public transport, which was twice the share recorded in 1990.
+
+- so that 引导的结果状语连接变化与节点：This figure had been falling consistently, so that by 1971 the two shares were equal. 例：Car ownership rose steadily, so that by 2010 it accounted for over half of all households.
+
+- the first ... in almost a century 结构点出罕见变化：The most recent figure showed the first significant decrease in home ownership in almost a century. 例：The 2020 reading marked the first decline in the city's population in decades.
+
+全篇以客观描述为主，数据、时态与措辞理顺后即较完整。]
 
 ==== 电力生产与消费
 
@@ -59,19 +70,31 @@ In 2014, China lead the world in generating a whopping 5,398 billion kWh of elec
 
 In contrast, Russia, Japan, and India ranked in the second echelon, each producing (and consuming) in the 800 - 1000 billion kWh range. Canada (600), France (560), Brazil (530), Germany (530), and the Republic of Korea (480) were among the countries that produced the least of electricity in the top 10 list. Note that only in Germany, there was a 60 billion kWh gap in consumption that was uncovered by domestic power production.]
 
-#appraise(ta:8.5, cc:8, lr:7.5, gra:8)[四段齐整，开头改写题目，概述点出各国发电能力差距大、中美领跑两条，主体把中美和其余国家分成两层，还单独拎出德国这个产销缺口，选材有想法，没有把十国平铺直叙。数字核对无误：中国发电 5,398、消费 5,322，美国 4,099/3,866，都是断层前两名；德国消费 582.6 高于生产 526.6，是唯一产销倒挂的国家，结尾点的这个特征抓得准。概述说除德国外各国产量基本覆盖消费，也和图吻合。
+#appraise(ta:8.5, cc:8, lr:7.5, gra:8)[在任务完成方面，概述指出各国发电能力差距大、中美领跑两条，主体把中美与其余国家分为两层，又单独点出德国产销缺口，选材有层次，未把十国平铺直叙。数字核对无误：中国发电 5,398、消费 5,322，美国 4,099/3,866，断层前两名；德国消费高于生产约 60 billion kWh，是唯一产销倒挂的国家，结尾所点特征准确。概述称除德国外各国产量基本覆盖消费，也与图吻合。须注意 great disparity in the capacity of power generation 等绝对化措辞可收敛，文章对数据的取舍仍以图为据。
 
-语法上一处要改：China lead the world 动词用过去式 led。
+在连贯与衔接方面，四段齐整，开头改写题目，概述定调，主体两段一主一次，由中国、美国过渡到第二梯队再到末位国家，层级清楚；In contrast、Closely following 等衔接词把比较串成一线。
 
-用词上有几处可以收得更利落：
+在词汇运用方面，accounted for more power than the rest of the countries combined、ranked in the second echelon、the top ten countries 等搭配贴合电力生产这一话题。以下表达可进一步收束：
 
-- great disparity in the capacity of power generation → wide differences in output；
-- indisputable leaders → clear leaders，去掉绝对化的修饰；
-- a whopping 5,398 billion kWh → 删掉 whopping，直接给数，图表写作不带主观强调；
-- echelon → the next tier 或 the second group，前者偏大词；
-- the rest of the countries combined → all the other countries together。
+- great disparity in the capacity of power generation → wide differences in output（去掉大词，落在产量本身）
 
-Note that only in Germany, there was... 逗号多余，改成 Germany was the only country where consumption exceeded production, by about 60 billion kWh 更清楚。Canada (600)、France (560) 这种括号简写可以用，但前面写全了 billion kWh，后面数字最好带单位或统一说明，免得读者要回头对。分类思路是这篇的长处，句子捋顺就好。]
+- indisputable leaders → clear leaders（避免过度绝对的修饰）
+
+- a whopping 5,398 billion kWh → 5,398 billion kWh（图表写作直接给数，不带主观强调）
+
+- echelon → the next tier / the second group（前者偏大词，后者更贴图表分组）
+
+- the rest of the countries combined → all the other countries together（比较对象更清楚）
+
+在语法多样性与准确性方面，of which China and the US were the indisputable leaders、of which 3,866 billion kWh was consumed 以介词加关系代词嵌入补充信息，表达紧凑；Closely following was the US 以倒装引出次名，颇具变化。以下句型可供仿写：
+
+- of which 引导的非限制性定语从句补充构成：China generated 5,398 billion kWh, almost all of which was consumed domestically. 例：The city produced 2 million tonnes of waste, most of which was recycled.
+
+- 介词短语置于句首的倒装：Closely following was the US, with 4,099 billion kWh produced. 例：Ranked second was Germany, with just under half the figure of the leader.
+
+- 强调唯一性的 only 结构：Germany was the only country where consumption exceeded production, by about 60 billion kWh. 例：Adelaide was the only city where café-goers were fewer than instant-coffee buyers.
+
+需注意 China lead the world 的动词应改用过去式 led；Note that only in Germany, there was... 中逗号多余，按上列结构改写更清楚；Canada (600)、France (560) 等括号简写可用，但前文已写明 billion kWh，后文数字宜统一带单位或集中说明。分类思路是本文长处，句子理顺即可。]
 
 ==== 美国各年龄独居比例
 
@@ -94,20 +117,29 @@ The percentages of those living alone aged 37-46, 47-54, and 55-64 all followed 
 Additionally, Americans aged 27-36 did not start living alone until 1900, beginning at just over 2%, and rising to around 8% in 2000. Furthermore, Americans aged 17-26 also did not start to live by themselves until around 1950, beginning at around 2% and increasing to approximately 5% in 2000.
 ]
 
-#appraise(ta:8, cc:8, lr:8, gra:8)[四段结构规整，introduction 把五个年龄段和四个年份交代完整，overview 给了两条有效信息——55-64 岁各年最高、所有组都上升，是动态图该有的写法。主体把后三组归为一类写共同走势，再单独说前两组起步晚，分组有依据，没有逐条流水账。
+#appraise(ta:8, cc:8, lr:8, gra:8)[在任务完成方面，introduction 把五个年龄段与四个年份交代完整，overview 给出 55–64 岁各年最高、所有组均上升两条有效信息，符合动态图的写法；主体把后三组归为一类写共同走势，再单独说明前两组起步较晚，分组有依据。须校准一处细节：37–46 岁 2000 年的值写成 around 7% 略低，图上接近 8%；其余 47–54 岁约 13%、55–64 岁约 17%、27–36 岁约 8%、17–26 岁约 5% 均与图相符。概述已点出 55–64 岁各年最高，若再补一句 2000 年该组约 17%、明显高于其他各组，主要特征会更突出。
 
-细节上 37-46 岁 2000 年的值写成 around 7% 略低，图上接近 8%，改成 around 8% 更准；47-54 岁约 13%、55-64 岁约 17% 没错，27-36 岁约 8%、17-26 岁约 5% 也对得上。概述已经点了 55-64 岁各年最高，再补一句 2000 年该组约 17%、明显高于其他各组，特征会更突出。
+在连贯与衔接方面，四段结构规整，开头交代范围，概述给出总趋势，主体以 additionally、furthermore 引出并列信息，后三组与前两组之间层次分明；respectively 用于一一对应三段终值，比较关系清楚。
 
-语法上 The percentage ... who lived alone were highest 主谓不一致，percentage 是单数，改成 was；did not start to live alone 可简化成 did not live alone。
+在词汇运用方面，lived by themselves、the measured period、respectively 等表达可服务于年龄组数据的描述。以下表达可进一步打磨：
 
-用词上几处可换：
+- lived by themselves → lived alone（与题目措辞一致，简洁）
 
-- lived by themselves → lived alone，与题目一致；
-- higher 与 all measured years 搭配时写 highest；
-- figures for all age groups increased → rose across the board；
-- around 2% 前别再加 approximately，两个约数留一个就够。
+- highest in all measured years 中搭配 all measured years 时用最高级 highest（原文主谓不一致另见语法段）
 
-把峰值差距放进 overview、细节校准一两个数字就更准确。]
+- figures for all age groups increased → rose across the board（rise across the board 是描述全面上涨的常用搭配）
+
+- around 2% 前不再叠加 approximately，两个约数保留其一即可
+
+在语法多样性与准确性方面，There were significant increases in these figures beginning at around 2% ... and ending at around 7% ... respectively 以现在分词结构铺陈起止数值，信息密集而有序；did not start living alone until 1900 以时间状语点出起点。以下句型可供仿写：
+
+- There was a rise in ... from ... to ...：There were significant increases in these figures, from around 2% in 1850 to around 8% in 2000. 例：There was a steady rise in car ownership, from 20% in 1980 to 55% in 2010.
+
+- 现在分词作后置修饰起止值：Figures for the three older groups began at around 2% and ended at around 17% respectively. 例：The two cities started at roughly 50 homes and finished at over 300 respectively.
+
+- not ... until 结构点出滞后：Americans aged 27–36 did not live alone until 1900. 例：The younger group did not exceed 5% until 1950.
+
+须改正 The percentage ... who lived alone were highest 的主谓不一致，percentage 为单数，应作 was；峰值差距写入概述、个别数字校准后，全文更准确。]
 
 
 ==== 家庭周支出结构
@@ -130,19 +162,31 @@ Food used to be the indisputable number one cost for a family, accounting for 35
 
 Among the categories that had seen a significant rise between the two years as a proportion of weekly spending, leisure had made the largest growth from 9% to 22%. A close second was housing, jumping from 10% to 19%. Transport also grew considerably from 8% to 14%, while household goods remained the same at 8% of weekly spending for both years.]
 
-#appraise(ta:8, cc:8, lr:8, gra:7.5)[四段分工清楚：开头改写题目，overview 抓住食品大跌、休闲涨得最快两条最显眼的变化，主体再按下降类和上升类分组，没有把八项挨个念一遍。数据大多对得上图：食品 35% 到约 17%、衣物 10% 到 5%、燃料 6% 到 4%、住房 10% 到 19%、交通 8% 到 14%、休闲 9% 到 22%、家用物品两年都约 8%。
+#appraise(ta:8, cc:8, lr:8, gra:7.5)[在任务完成方面，概述抓住食品大跌、休闲涨得最快两条最显眼的变化，主体按下降类与上升类分组，未把八项逐条罗列。数据大多对得上图：食品 35% 到约 17%、衣物 10% 到 5%、燃料 6% 到 4%、住房 10% 到 19%、交通 8% 到 14%、休闲 9% 到 22%、家用物品两年均约 8%。须改写个人用品一句：原文把衣物与个人用品合并为 both had dropped to 5% and 4% respectively by 2018, half of their original percentages in 1968，读者需回看才能分清 5% 指衣物、4% 指个人用品，拆成两句更利于核对。
 
-要改的是个人用品那句：原文把衣物和个人用品合在一起说 both had dropped to 5% and 4% respectively by 2018, half of their original percentages in 1968，读者得回头对才知道 5% 指衣物、4% 指个人用品，拆成两句写清楚更准确。
+在连贯与衔接方面，四段分工清楚，开头改写题目，概述定调，主体两段一降一升，In contrast、A close second、while 等衔接把两组变化串成对照，八类支出虽多而不乱。
 
-用词上有几处可以更贴图表写作：
+在词汇运用方面，by far the dominant cost、the fastest growth in relative spending、accounting for 35% of its weekly income 等搭配贴切，可作数据描述范例。以下表达可进一步打磨：
 
-- the weekly relative expenditures → weekly spending；
-- dominant cost → largest expense；
-- the indisputable number one cost → 删掉 indisputable，直接写 the largest item；
-- jumping from 10% to 19% → rising from 10% to 19%，jumping 略带主观；
-- had seen a significant rise → grew noticeably。
+- the weekly relative expenditures → weekly spending（简洁，贴合图表话题）
 
-语法上 In contrast, leisure had seen the fastest growth 里的过去完成时在静态对比里没必要，用一般过去时 saw。整体数据感不错，把时态理顺、指代写明就好。]
+- dominant cost → largest expense（客观描述占比，去掉主观色彩）
+
+- the indisputable number one cost → the largest item（删去 indisputable，避免过度修饰）
+
+- jumping from 10% to 19% → rising from 10% to 19%（jumping 略带主观，rising 更中性）
+
+- had seen a significant rise → grew noticeably（简洁，避开冗余搭配）
+
+在语法多样性与准确性方面，The same was true for clothing ... 以省略结构承接前文判断，A close second was housing 以名词短语引出次高项，句式简练；while household goods remained the same ... 以对比收束全段。以下句型可供仿写：
+
+- The same was true for ... 承接同类变化：Food almost halved; the same was true for clothing and personal goods. 例：Leisure saw the fastest growth; the same was true for transport, though to a lesser extent.
+
+- A close second was ... 引出次高项：A close second was housing, rising from 10% to 19%. 例：A close second was transport, which grew from 8% to 14%.
+
+- while 引导的对比分句：Transport grew considerably, while household goods remained unchanged at 8%. 例：Fuel declined modestly, while spending on leisure more than doubled.
+
+需注意 In contrast, leisure had seen the fastest growth 中的过去完成时在静态对比里并无必要，改用一般过去时 saw；时态理顺、指代写明后，全文的数据感便可成立。]
 
 ==== 两城建房数量
 
@@ -163,20 +207,29 @@ Turning to the first main feature, there were just under 50 houses which were co
 Turning to another main feature, whereas in 2007 the figure for houses in Derby remained unchanged at above 100, the number of houses in Nottingham soared to almost 200, exceeding the number of houses in Derby. The last key feature to point out is that the number of houses in Derby jumped dramatically to nearly 350 by 2009 while the number of houses in Nottingham experienced the third drop to almost zero in 2008 before the number of houses in Nottingham increased dramatically to 250 in 2009.
 ]
 
-#appraise(ta:8, cc:8, lr:7.5, gra:8)[开头交代时间跨度和两城对比，overview 点出 Derby 总体更高、但 2000、2001、2007 三年例外这条主线——对照图，这三个例外年份 Nottingham 都高过同期 Derby，挑得准，说明作者真在比大小。细节也基本对得上：Derby 2000–2001 不到 50、2002 年约 75、2009 年约 345；Nottingham 2002 年跌到约 20、2006 年近零、2007 年反弹到约 195、2009 年约 250，转折点都抓到了。
+#appraise(ta:8, cc:8, lr:7.5, gra:8)[在任务完成方面，开头交代时间跨度与两城对比，overview 点出 Derby 总体更高、但 2000、2001、2007 三年例外这条主线；对照图，这三个例外年份 Nottingham 均高于同期 Derby，挑选准确，说明作者确在比较两城高低。细节基本吻合：Derby 2000–2001 不到 50、2002 年约 75、2009 年约 345；Nottingham 2002 年跌至约 20、2006 年近零、2007 年反弹至约 195、2009 年约 250，转折点均已抓住。两处须校准：2008 年 Nottingham 说 almost zero 偏夸张，图上约 25，与 2006 年真正的近零不属同一量级，宜作 a sharp fall to around 25；Derby plateaued at more than 100 until 2006 含糊，2003–2006 实际在约 130 上下小幅波动，说 remained around 130 更清楚。
 
-两处要校准：说 2008 年 Nottingham almost zero 偏夸张，图上约 25，跟 2006 年那个真正的近零不是一个量级，写成 a sharp fall to around 25 更准；Derby plateaued at more than 100 until 2006 说法含糊，2003–2006 其实在约 130 上下小幅波动，说 remained around 130 更清楚。
+在连贯与衔接方面，主体以 Turning to the first main feature、Turning to another main feature、The last key feature 分层推进，段内以 while、On the contrary、Nevertheless、whereas 连接两城走势，比较与转折关系明确。
 
-语法上 houses in Derby were built more than that in Nottingham 的 that 是单数而 houses 是复数，也别用被动，改成 Derby built more houses than Nottingham。
+在词汇运用方面，just under 50、a noticeable decline、rebounded、soared、plateaued、jumped dramatically 等趋势表达覆盖升降与平稳，贴合建数量变化的描述。以下表达可进一步打磨：
 
-用词上有几处可以换：
+- Information is presented by the bar chart which illustrates → The bar chart shows（去掉一层套话）
 
-- Information is presented by the bar chart which illustrates → The bar chart shows，去掉一层套话；
-- there was a clear trend that houses were built more → Derby consistently built more houses；
-- plateaued at more than 100 → levelled at around 130；
-- the third drop → a third sharp fall。
+- there was a clear trend that houses were built more → Derby consistently built more houses（主动语态更直接）
 
-分段清楚、连接词够用，把个别数字说准、修掉病句就扎实了。]
+- plateaued at more than 100 → levelled at around 130（与图上区间吻合）
+
+- the third drop → a third sharp fall（搭配更规范）
+
+在语法多样性与准确性方面，whereas in 2007 the figure for houses in Derby remained unchanged at above 100, the number of houses in Nottingham soared to almost 200 以 whereas 引出强对比，before 引导的时间状语交代再度上涨的先后，句式富有层次。以下句型可供仿写：
+
+- whereas 引导对比分句：Whereas Derby's figure stayed above 100, Nottingham's rose to almost 200. 例：Whereas one city saw a steady rise, the other fluctuated sharply.
+
+- 分词结构补充峰值：The number jumped to nearly 350 by 2009, exceeding the figure for the previous year. 例：Housing starts rose to 250 in 2009, overtaking the other city for the first time.
+
+- before 引导的时间状语：Nottingham fell to almost zero in 2008 before rising to 250 in 2009. 例：The figure dropped sharply in 2006 before recovering the following year.
+
+须改正 houses in Derby were built more than that in Nottingham 的病句：that 为单数而 houses 为复数，且此处不宜被动，应作 Derby built more houses than Nottingham。分段清楚、连接词充足，数字说准、病句修掉后即较扎实。]
 
 
 ==== 咖啡与茶饮习惯
@@ -199,16 +252,29 @@ In Sydney, 44% of residents bought fresh coffee for the last 4 weeks, while 46% 
 
 In Brisbane and Adelaide, the preference to cafe going is much less pronounced. Adelaide has the lowest proportion (49%) of cafe goers, even slightly less than those who bought instant coffee (50%). In Brisbane the figures are 55% for cafe going and 53% for instant coffee. Both cities have a relatively low percentage (34%) of residents who bought fresh coffee.]
 
-#appraise(ta:8, cc:8, lr:7.5, gra:7.5)[四段结构清晰：改写题目后 overview 直接给出五城速溶都多于现磨、四城中去咖啡馆的人最多两条，主体按悉尼/墨尔本/霍巴特和布里斯班/阿德莱德分两组，分组有依据，没有把五城机械罗列。数据基本对得上图：悉尼 44/46/61、墨尔本 42/约48/63、霍巴特 38/54/约63、阿德莱德 34/50/49、布里斯班 34/53/55。概述说去咖啡馆 in 4 out of 5 cities more people went to a cafe 是对的，阿德莱德是唯一例外（49% 反而低于速溶 50%），细节段也点明了，处理得不错。
+#appraise(ta:8, cc:8, lr:7.5, gra:7.5)[在任务完成方面，概述给出五城速溶咖啡均多于现磨、四城中去咖啡馆的人最多两条，主体按悉尼、墨尔本、霍巴特与布里斯班、阿德莱德分两组，分组有依据，未机械罗列五城。数据基本吻合：悉尼 44/46/61、墨尔本 42/约48/63、霍巴特 38/54/约63、阿德莱德 34/50/49、布里斯班 34/53/55。概述称去咖啡馆 in 4 out of 5 cities more people went to a cafe 属实，阿德莱德为唯一例外（49% 反低于速溶 50%），细节段已点明，处理得当。须把概述的例外写严谨：in 4 out of 5 cities 应明确为 more people went to a cafe than bought either type，避免与前文比较对象脱节。
 
-用词上几处不自然，可以顺手换掉：
+在连贯与衔接方面，四段结构清晰，开头改写题目，概述总领，主体先写三城共性再以 In contrast、Also 转出两城差异，同中有异；This pattern is also observed in ... 把相似城市连成一组，衔接自然。
 
-- habits regarding buying coffee → coffee-buying habits；
-- compared to buying either fresh or instant coffee → than buying coffee at home，省掉冗长的比较对象；
-- cafe goers → café-goers 或 people who visited cafés；
-- the preference to cafe going → the preference for going to cafés。
+在词汇运用方面，instant coffee、fresh coffee、cafe goers、the lowest proportion 等表达贴合咖啡与茶饮消费这一话题。以下表达可进一步打磨：
 
-This pattern is also observed in 后面跟一串数字，像在报数，换成 Melbourne and Hobart show a similar pattern 更顺。语法上比较 bought 和 went to a cafe 时要说清比较对象，写成 more people went to a cafe for coffee or tea than bought either type 更完整。把概述的例外写严谨、搭配捋顺就行。]
+- habits regarding buying coffee → coffee-buying habits（话题词更紧凑）
+
+- compared to buying either fresh or instant coffee → than buying coffee at home（比较对象更明确）
+
+- cafe goers → café-goers / people who visited cafés（复合词更规范）
+
+- the preference to cafe going → the preference for going to cafés（介词搭配正确）
+
+在语法多样性与准确性方面，consistently more people bought instant coffee than fresh coffee 以 more ... than 明确比较；with Melbourne leading the way in the percentage of cafe goers 以 with 复合结构补充说明之最，表达凝练。以下句型可供仿写：
+
+- more ... than 比较结构：More people bought instant coffee than fresh coffee in all five cities. 例：More residents visited cafés than bought coffee at home in four of the five cities.
+
+- with + 名词 + 现在分词作伴随说明：..., with Melbourne leading the way in the percentage of café-goers. 例：The pattern holds across the three cities, with Sydney recording the highest share.
+
+- 比较对象完整的 than 分句：In four out of five cities, more people went to a cafe for coffee or tea than bought either type. 例：In most cities, more people chose public transport than drove to work.
+
+This pattern is also observed in 后接一串数字，近似罗列数字，改作 Melbourne and Hobart show a similar pattern 更为连贯；比较 bought 与 went to a cafe 时须写清比较对象，按上列 than 分句改写即可。]
 
 ==== 各国奥运奖牌数量
 
@@ -231,15 +297,26 @@ The USA has won a total of around 2,300 Olympic medals, including approximately 
 Only four other countries - the UK, France, Germany and Italy - have won more than 500 Olympic medals, all with similar proportions of each medal colour. Apart from the USA and the Soviet Union, China is the only other country with a noticeably higher proportion of gold medals (about 200) compared to silver and bronze (about 100 each).
 ]
 
-#appraise(ta:7.5, cc:8, lr:7.5, gra:8)[文章分四段，开头改写题目，概述点出美国遥遥领先、各国金银铜牌数大体接近两条，主体按美国、苏联和其他国家分层展开，条理清楚，没有把十二国挨个念一遍。美国金约 900、银约 750、铜约 650、总数约 2,300，对得上图；英、法、德、意偏高的判断也大体没错。
+#appraise(ta:7.5, cc:8, lr:7.5, gra:8)[在任务完成方面，文章分四段，概述点出美国遥遥领先、各国金银铜牌数大体接近两条，主体按美国、苏联与其他国家分层展开，条理清楚。美国金约 900、银约 750、铜约 650、总数约 2,300 与图相符，英、法、德、意偏高的判断亦大体不错。但结尾中国一段存在明显失分点：图上中国总数仅约 150，金银铜三段都在几十枚量级，原文却称金牌约 200、银铜各约 100，凭空把总量翻了几倍，属未据图下结论，须按图重写或删除，否则 Task Achievement 受损。概述称各国金银铜 fairly similar 也须修正：多数国家三段接近，但美国三段差距不小，写作时应把美国作为例外点明，结论才严谨。
 
-明显出问题的是结尾的中国：图上中国总数只有约 150，金银铜三段都在几十枚的量级，原文却说金牌约 200、银铜各约 100，凭空把总量翻了几倍，属于没盯住图就下结论，这一句要按图重写或删掉，不然 Task Achievement 会吃亏。概述说各国金银铜 fairly similar 也可以，但美国三段差距不小，多数国家三段接近、美国是例外，写清楚更严谨。
+在连贯与衔接方面，It is clear that、It is also noticeable that 连续领出两条概述，主体以 In second place、Only four other countries、Apart from 逐层推进，国家按实力分层，比较线索明确；只是结尾对中国的判断脱离前文的分组逻辑，需回到图中数据后再落笔。
 
-用词上几处可以收得更紧凑：
+在词汇运用方面，by far the most successful、in second place on the all-time medals chart、similar proportions of each medal colour 等搭配贴合奖牌统计的描述。以下表达可进一步收束：
 
-- overall number of medals that they have won → total medals won；
-- by far the most successful Olympic medal winning nation → 加连字符写成 medal-winning nation，或干脆说 by far the leading medal power；
-- in second place on the all-time medals chart → second overall；
-- noticeably higher proportion → a much higher share。
+- overall number of medals that they have won → total medals won（简洁，贴合图表话题）
 
-查堆积柱时先看清总量、再看每段长短，别让结论跑到图的前面。]
+- by far the most successful Olympic medal winning nation → by far the leading medal power，或加连字符作 medal-winning nation
+
+- in second place on the all-time medals chart → second overall（去掉冗长修饰）
+
+- noticeably higher proportion → a much higher share（搭配更自然）
+
+在语法多样性与准确性方面，In second place on the all-time medals chart is the Soviet Union 以介词短语置于句首的倒装引出次名，China is the only other country with a noticeably higher proportion of gold medals ... compared to silver and bronze 以 with 短语承载比较信息，句式有变化。以下句型可供仿写：
+
+- 介词短语置于句首的倒装：In second place is the Soviet Union, with just over 1,000 medals. 例：Ranked third was Germany, with around 500 medals in total.
+
+- with + 名词短语承载数据：China is the only other country with a noticeably higher share of gold medals. 例：The USA is the only nation with more than 2,000 medals in total.
+
+- compared to 引出比较对象：The share of gold is higher compared to silver and bronze. 例：The figure for gold is far greater compared to the other two categories.
+
+查堆积柱时先看清总量、再看每段长短，勿让结论先于图；数据据实校准后，本篇的概述与分层才立得住。]

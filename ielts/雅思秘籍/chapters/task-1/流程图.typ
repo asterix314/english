@@ -24,17 +24,29 @@ Firstly, the concrete canvas is produced as a three-layers composite. It consist
 
 In the next stage, the concrete canvas is spread by means of a rope drawn by a vehicle. In order to fix the canvas on the ground, pegs are used and hammered every ten meters along each side of the canvas. After that, on one end of the spread canvas, a door is installed as the entrance of the storage. The covered space between the canvas and the underground is then pumped up and expanded with the aid of a blower machine. Following that, water is sprinkled over the surface of the swollen canvas and reacted with dry concrete with the aim of generating a hard shell for storage. Thus, the form of storage is constructed. After a set period of around 20 to 24 hours, the storage can be put into use.]
 
-#appraise(ta:9, cc:8.5, lr:8.5, gra:8)[这篇的语言密度明显高于另一篇范文，three-layer composite、by means of a rope drawn by a vehicle、culminating with storing of goods 都用得有分寸，被动语态和衔接词（Firstly / In the next stage / After that / Following that / Thus）把八步串得连贯，一口气读完不散。三层材料、十米一根桩、二十到二十四小时这些细节也都对上了图，读图很细。
+#appraise(ta:9, cc:8.5, lr:8.5, gra:8)[在任务完成方面，开头用 beginning with the manufacturing ... and culminating with storing of goods 点明全程起讫，主体把三层材料、十米一根桩、二十到二十四小时凝固这些细节逐一与图示核对，均无误，八步顺序完整，没有遗漏关键环节，也未加入无依据的推断。惟其把概述并入了 introduction，未单列 Overview，小作文较为稳妥的做法是独立起段，用一句讲清成品如何从帆布到储仓；这属于呈现方式上的可打磨处，而非内容缺漏。
 
-可打磨的地方不多，主要是几处搭配：
+在连贯与衔接方面，八步以 Firstly / In the next stage / After that / Following that / Thus 顺序推进，被动语态贯穿其中，层次分明而读之不散。段内按“制备与运输—铺设固定—充气浇水—凝固使用”分组，恰合流程本身的阶段划分，衔接词的使用准确而有分寸。
 
-- three-layers composite → three-layer composite，复合形容词里 layer 用单数；
-- the covered space between the canvas and the underground → the ground beneath it，underground 不搭；
-- water is sprinkled ... and reacted with dry concrete → and reacts with，前后语态混了；
-- with the aim of generating → to generate，更利落；
-- culminating with storing of goods → ending with storage。
+在词汇运用方面，three-layer composite、by means of a rope drawn by a vehicle、with the aid of a blower machine 皆贴切流程话题，前者点明材料结构，后两者交代工具与手段，换作同类图示亦可沿用。另可积累以下表达：
 
-另外开头把概述并进了 introduction（outlined in eight consecutive steps, beginning with... and culminating with...），信息是够的，但 Task 1 更合适的做法还是单独起一段 Overview，把成品怎么来的一句话讲清。内容和技术细节都没问题，改完这几处小瑕就更干净。]
+- "three-layers composite" → three-layer composite（复合形容词中 layer 用单数）
+
+- "the covered space between the canvas and the underground" → the ground beneath it（underground 不与 between 搭配，图示为地面）
+
+- "with the aim of generating a hard shell" → to generate a hard shell / so as to form a hard shell（目的状语更简洁）
+
+- "culminating with storing of goods" → ending with storage / culminating in storage（culminate 后接 in 更规范）
+
+在语法多样性与准确性方面，被动语态 is produced / is spread / are hammered / is pumped 全篇一贯，符合流程客观描述的要求；where the boxes are unwrapped 以关系从句嵌入地点信息，compressed 与 packed 等过去分词作定语亦得体。以下句型可供仿写：
+
+- be + 过去分词 + by means of ...：The canvas is spread by means of a rope drawn by a vehicle. 例：The pulp is pressed by means of a machine driven by steam.
+
+- 关系从句嵌入步骤：..., where the boxes are unwrapped and the canvas is taken out. 例：The bottles are sent to the centre, where they are sorted for further processing.
+
+- 现在分词作结果状语：Water is sprinkled over the surface, reacting with the dry concrete to form a hard shell. 例：The juice is heated in an evaporator, becoming thick syrup.
+
+原文 water is sprinkled ... and reacted with dry concrete 一处语态杂糅，改为 and reacts with 或 and reacting with 方与前文一致。]
 
 #resp(src: "某考生", ord: 2)[
 The given diagram illustrates how a storage area can be created using concrete canvas.
@@ -45,20 +57,29 @@ Firstly, the process of creating a storage area starts by manufacturing the conc
 
 Then, under the covered area, some air is pumped through an air pump facing the door. This step is followed by a watering action that reaches 8 metres in height. Finally, the area is left setting for about 20-24 hours until the storage area is created.]
 
-#appraise(ta:7.5, cc:7.5, lr:8, gra:8.5)[四段结构完整，开头交代是混凝土帆布搭储仓，主体按制造、运输、铺开、充气、浇水、凝固的顺序写，层次清楚。三层材料那句写得准确，纤维面层、干混凝土、防水层都对上了图；最后 20-24 小时凝固收尾也到位。
+#appraise(ta:7.5, cc:7.5, lr:8, gra:8.5)[在任务完成方面，四段结构完整，开头交代混凝土帆布搭储仓，主体依制造、运输、铺开、充气、浇水、凝固的顺序写来，三层材料（纤维面层、干混凝土、防水层）与二十到二十四小时凝固的收尾均与图示吻合。失分的关键在概述段：它把八步机械地列成 manufacturing, delivering, unwrapping...，实为 body 的提纲，而非概括主线；概述应挑两三个大阶段，如帆布运到现场铺开、充气成壳、浇水固化后使用。另有一处数据错误须纠正：正文称浇水那步 reaches 8 metres in height，而图上充气阶段标注约为 4m，并无 8 米，属看错刻度，应改为 about 4 metres。
 
-概述段有个明显问题：它把八步机械地列了一遍（manufacturing, delivering, unwrapping...），这更像 body 的提纲，不是 overview。概述应该概括主线——帆布运到现场铺开、充气成壳、浇水固化后使用——挑两三个大阶段说，不必把每一步都点名。
+在连贯与衔接方面，Firstly / Next / Then / This step is followed by / Finally 串起各步，顺序清楚；主体按准备、铺设、充气浇水、固化分段，分组合理。惟概述既以步骤罗列充数，便与主体内容重叠，未起到“定调”之效，这是 7.5 分档概述功能的典型欠缺。
 
-语法上 involves in 出现两次（概述和主体各一次），involves 是及物动词，后面直接跟宾语，去掉 in；The area is left setting 也不对，改成 is left to set for about 20 to 24 hours。还有一处数字要改：正文说浇水那步 reaches 8 metres in height，但图上充气阶段标的是约 4m，并没有 8 米，这是看错了刻度，按图改成 about 4 metres 更准确。
+在词汇运用方面，consists of three different layers、pumped through an air pump、is left setting 等搭配大体能传达工序，fibrous top surface 与 waterproof layer 两词亦准确对应图示。可进一步积累并修正以下表达：
 
-几处措辞可以顺手收紧：
+- "the use of an air pump followed by" → pumping air followed by（动名词短语更贴合工序叙述）
 
-- a watering action → watering；
-- the use of an air pump followed by → pumping air followed by；
-- is left setting → is left to set；
-- involves in → involves，去掉多余的 in。
+- "a watering action" → watering / water is sprinkled（去掉空泛的 action）
 
-整体思路顺、覆盖全，把概述改得像概述、语法收干净，行文就利落了。]
+- "reaches 8 metres in height" → reaches about 4 metres（依图纠正刻度）
+
+- "involves in eight different steps" → involves eight different steps（involve 为及物动词，去掉 in）
+
+在语法多样性与准确性方面，被动语态与顺序衔接词运用尚可，The area is left setting 却不合语法，应作 is left to set for about 20 to 24 hours；概述与主体两处 involves in 亦须删去多余的 in。以下句型可供仿写：
+
+- involve + 名词短语作宾语：The process involves eight different steps. 例：The cycle involves collection, shredding and pellet production.
+
+- leave + 宾语 + to do 表“任其……”：The area is left to set for about 20 to 24 hours. 例：The shaped canvas is left to dry before it is used.
+
+- be followed by 表工序承接：This step is followed by a watering action. 例：Crushing is followed by washing of the plastic pieces.
+
+把概述改得名副其实、语法与数字收干净，行文方能利落。]
 
 ==== 塑料瓶回收流程
 
@@ -80,18 +101,29 @@ The cycle begins with the used plastic bottles in the waste bin. These are picke
 
 In the next step, the blocks are fed through a crushing machine to make small pieces of plastic, which are immediately washed. After cleaning, the pieces are poured into a shredding machine which produces pellets out of these pieces of plastic. These pellets of plastic are subsequently heated to form the raw material which is ready for use by various manufacturers, finding their ways to new end products such as bottles, containers, and bags etc.]
 
-#appraise(ta:8.5, cc:8, lr:8, gra:8)[循环的起点（废瓶进回收箱）、压缩成块、压碎清洗、造粒加热、最后做成新产品，这条主线抓得准，overview 也点到了 collection、shredding 和 raw material production 三个环节，读得出全局。
+#appraise(ta:8.5, cc:8, lr:8, gra:8)[在任务完成方面，循环起点（废瓶进回收箱）、压缩成块、压碎清洗、造粒加热、终成新产品这条主线抓得准，overview 亦点到 collection、shredding 与 raw material production 三个环节，全局在握，数据及步骤无核对之误，亦无无据推断。可斟酌处是概述称 nine steps，数目虽与图合，正文却未逐一数清，写 steps 反令人以为须细数；改为概括两个阶段——collection and processing of used bottles, followed by the production of raw material for new products——更为自然。
 
-Overview 里说整个过程 nine steps，这个数对得上图，但正文并没有把九步逐一数清，写 steps 反而让人以为要细数。改为概括两个阶段更自然：collection and processing of used bottles, followed by the production of raw material for new products。
+在连贯与衔接方面，四段排布合规：开头改写题目，概述定调，主体按收集与处理、再造粒两段推进。These are picked up / After that / In the next step / subsequently 等顺序词把循环串成一条线，指代 These 回指 used plastic bottles，清楚无歧义；两段之间的工序承接亦顺。
 
-细节和语法上仍有改进空间：
+在词汇运用方面，shredding、pellets、raw material、finding their way to new end products 均贴合回收话题，compressed into large, tightly packed blocks 一句把压缩后的形态写得很具体。可积累以下升级表达：
 
-- make plastic new products → make new plastic products；
-- finding their ways → finding its way，主语是单数；
-- bags etc. → 前面已用 such as，删掉 etc.，留 bags 即可；
-- shredding machine 与 crushing machine → 换着说，避免 machines 一口气重复。
+- "make plastic new products" → make new plastic products（形容词顺序应为 new plastic products）
 
-These are picked up 里的 These 指代 used plastic bottles，没问题。结构完整，把概述写得更像概括、去掉两处小语法瑕疵，就达到 8 分水准了。]
+- "finding their ways" → finding its way（主语 pellets 为复数？此处指 raw material，用单数 its way）
+
+- "bags etc." → bags（前面已有 such as，删去 etc. 以免重复）
+
+- "shredding machine 与 crushing machine" → 交替使用 crushing machine / shredder（避免 machines 连续重复）
+
+在语法多样性与准确性方面，where they are sorted out 以关系从句嵌入地点，producing large, tightly packed blocks 以现在分词作结果状语，which are immediately washed 继以非限定从句，句式有层次。惟 finding their ways 主谓数不一致，当改 its way。以下句型可供仿写：
+
+- 现在分词作结果状语：..., producing large, tightly packed blocks. 例：The bottles are compressed, forming tightly packed blocks.
+
+- which 引导非限定从句：..., which are immediately washed. 例：The blocks are fed into a crusher, which produces small pieces.
+
+- where 引导地点从句：..., where they are sorted out for further processing. 例：The waste is taken to the centre, where it is sorted by type.
+
+把概述写得更像概括、去掉两处小语法瑕疵，即达八分水准。]
 
 ==== 方便面制作流程
 
@@ -113,18 +145,29 @@ The pipeline begins with truckfuls of flour stored in large silos. The flour is 
 
 In the next step, the fried and dried discs are placed into container cups together with vegetables and spices. These cups are then labeled and sealed up to become finished packs, completing the pipeline.]
 
-#appraise(ta:8, cc:8, lr:8, gra:8)[八步从头到尾数得清清楚楚，面粉进筒仓、加水加油和面、过辊压片、切条、折成面饼、炸干、装杯加菜料、贴标封装，顺序和图上的编号完全一致，overview 也点到了主要原料和总步数，读起来很利落。
+#appraise(ta:8, cc:8, lr:8, gra:8)[在任务完成方面，八步从头数到尾：面粉进筒仓、加水加油和面、过辊压片、切条、折成面饼、炸干、装杯加菜料、贴标封装，顺序与图示编号完全一致；overview 点出主要原料与总步数，主线清楚，无遗漏，亦无臆测。惟 flour is stored in large silos 之前尚有卡车运面粉入筒仓一步，宜补 delivered by truck to storage silos，过程方称完整。
 
-细节上，flour is stored in large silos 之前还有一步卡车运面粉进筒仓，可以补一句 delivered by truck to storage silos，过程就更完整。
+在连贯与衔接方面，开头改写题目，概述定调，主体依 pipeline 顺序分两段展开。then、subsequently、After that、In the next step 依次引出各工序，被动语态一气贯注，阶段划分与衔接词配合得当，无可挑剔。
 
-小问题主要在词汇搭配：
+在词汇运用方面，manufacturing process、raw flour、finished packs ready for sale 等搭配切合食品生产话题，flattened by rollers into sheets、folded to form noodle discs 把形变写得具体可感。可积累以下升级表达：
 
-- manufacturing pipeline for instant noodle production → the manufacturing process for instant noodles，前者绕口；
-- truckfuls of flour → flour delivered by truck，和补的那一步呼应；
-- at proper stages → at the appropriate stages；
-- dried up、sealed up → dried、sealed，up 都可省。
+- "manufacturing pipeline for instant noodle production" → the manufacturing process for instant noodles（去掉 production，避免同义重复）
 
-语法没什么硬伤，主谓一致、被动语态和连接词都运用得当，把几处搭配提升一下就更好了。]
+- "truckfuls of flour" → flour delivered by truck（与补入的运输步骤呼应，更准确）
+
+- "at proper stages" → at the appropriate stages（搭配更正式）
+
+- "dried up、sealed up" → dried、sealed（up 于此可省）
+
+在语法多样性与准确性方面，被动语态 is mixed / is flattened / are cut / are folded / are labeled and sealed 贯穿全篇，主谓一致稳妥；which are further cut up to become dough strips 以非限定从句承接形变，句式得体。以下句型可供仿写：
+
+- 被动语态串联工序：The dough is subsequently flattened by rollers into sheets. 例：The pulp is then pressed into thin sheets by machines.
+
+- which 引导非限定从句表结果：..., which are cut up to become dough strips. 例：The sheets are rolled, which are then cut into strips.
+
+- 现在分词作伴随状语：..., producing dough. 例：Water and oil are added, forming a soft dough.
+
+语法并无硬伤，把几处搭配提升、补上运输一步，行文更趋完善。]
 
 ==== 水电站发电流程
 
@@ -146,18 +189,29 @@ First, water is collected from rivers in the high-level reservoir which is surro
 
 During the night, the turbines of the generator operate in reverse, pumping water from the low-level reservoir upstream, back to the high-level reservoir behind the dam. In this way, the superfluous electricity during night hours is converted back to the potential energy stored in the upstream water.]
 
-#appraise(ta:8, cc:8, lr:8, gra:7.5)[这篇把水电站昼夜两套运转讲得很清楚：白天开闸放水、水流驱动涡轮机发电、电力送上国家电网，夜里反过来把水抽回高水位水库蓄能。overview 抓住了高低水位差这个能量来源，主线没问题。
+#appraise(ta:8, cc:8, lr:8, gra:7.5)[在任务完成方面，昼夜两套运转交代清楚：白天开闸放水、水流驱动涡轮机发电、电力送上国家电网，夜里反向抽水回高水位水库蓄能；overview 抓住高低水位差这一能量来源，主线准确，关键特征无遗漏。惟概述段末尾提前说了夜间抽水，与末段内容重复；概述只需保留高低水库的能量关系，把夜间细节留给主体段即可。
 
-语法上有一处明显错误：The turbines of the generator is propelled 主谓不一致，is 要改成 are；或者干脆说 the generator is propelled by the inflow of water。
+在连贯与衔接方面，开头点明为水电站剖面，概述定调，主体按白天发电、夜间抽水两段对照展开，First / During the night / In this way 把两个方向串得清楚。两段形成鲜明对照而无混乱，分组与衔接皆得体。
 
-这些措辞可以写得更地道：
+在词汇运用方面，level difference、intake of water、inflow of upstream water、surplus electricity 等词切合水电主题，is converted to electricity 与 transported by power lines 亦准确写出能量转换与输送。可积累以下升级表达：
 
-- level difference between two water reservoirs → the difference in height between the two reservoirs；
-- superfluous electricity during night hours → surplus electricity generated at night；
-- transported by power lines → carried via power lines；
-- is propelled → are propelled，顺手把主谓一致修掉。
+- "level difference between two water reservoirs" → the difference in height between the two reservoirs（表述更清晰）
 
-结构上，概述段末尾提前说了夜间抽水，和最后一段内容有重复，概述只保留高低水库的能量关系即可，把夜间细节留给主体段。读图准确、步骤完整，把主谓一致和概述的重复处理掉，行文就完整了。]
+- "superfluous electricity during night hours" → surplus electricity generated at night（surplus 为电力语境常用词）
+
+- "transported by power lines" → carried via power lines（via 更贴合传输渠道）
+
+- "is propelled" → are propelled（主语 turbines 为复数，顺带修正主谓一致）
+
+在语法多样性与准确性方面，The turbines of the generator is propelled 一处主谓不一致，is 当改 are，或径说 the generator is propelled by the inflow of water；此外现在分词 thus generating electricity 作结果状语、which is transported by power lines 以从句承接，句式颇有层次。惟 gra 偏低，正因此类主谓一致错误所致，须留意。以下句型可供仿写：
+
+- thus + 现在分词作结果状语：The turbines are propelled by the inflow, thus generating electricity. 例：Water flows downhill, thus driving the turbines.
+
+- which 引导非限定从句：..., thus generating electricity which is transported by power lines. 例：The station produces power, which is carried to the national grid.
+
+- be converted to / into 表转换：The energy is converted to electricity by the generator. 例：Surplus power is converted back to potential energy.
+
+读图准确、步骤完整，把主谓一致与概述重复处理掉，行文方能完整。]
 
 ==== 甘蔗制糖流程
 
@@ -177,19 +231,29 @@ The process starts with growing sugar canes which will be ready for extraction i
 
 The next step involves a limestone filter through which flows the raw juice extracted by the crushing machine. The purified sugary liquid is then heated inside a large evaporator to remove much of the water, and the juice is condensed to become syrup. To get rid of the remaining water from the syrup, it is processed by a centrifuge which separates the sugar crystals from the syrup. As a final step, these crystals are dried and cooled in a large container.]
 
-#appraise(ta:8, cc:8, lr:8, gra:7.5)[生产链的还原很到位：种植 12 到 18 个月、人工或机械收割、压榨、石灰过滤、蒸发成糖浆、离心分离、最后干燥冷却，七步和图一一对得上，结尾也没漏掉成品是糖晶体。
+#appraise(ta:8, cc:8, lr:8, gra:7.5)[在任务完成方面，生产链还原到位：种植十二到十八个月、人工或机械收割、压榨、石灰过滤、蒸发成糖浆、离心分离、最后干燥冷却，七步与图一一对应，结尾亦未漏掉成品为糖晶体，无数据错误与无据推断。惟概述被并入开头 There are seven steps involved...，未独立成段；小作文 overview 宜单起一段，用一两句讲清全程自田间甘蔗至糖晶体、大致分几段，使考官一眼可见。
 
-结构上有个毛病：概述被并进了开头那句 There are seven steps involved...，没有独立成段。Task 1 的 overview 最好单起一段，用一两句讲清全程从田间甘蔗到糖晶体、大致分几段，这样考官一眼能看到。
+在连贯与衔接方面，主体以 They are then / After that / The next step involves / is then heated / As a final step 顺序推进，工序承接清楚；石灰过滤、蒸发、离心三段各安其位，分组合理。唯概述未独立，抹去了开头与概述之间的层次，这是本篇 cc 未达满分的缘由。
 
-语法和搭配上几处瑕疵：
+在词汇运用方面，sugar-rich canes 用得精炼，yielding only the sugar-rich canes 把去叶去根后的结果写得很准；limestone filter、evaporator、centrifuge、condensed to become syrup 等词亦贴合制糖工序。可积累以下升级表达：
 
-- either manually or using machines → either manually or mechanically 或 by hand or by machine，前后才对称；
-- After that, these sugar canes are then fed... → After that 和 then 重复，留一个；
-- through which flows the raw juice → through which the raw juice flows，倒装读着别扭；
-- in this step 反复出现 → 可省；
-- end product → final product。
+- "either manually or using machines" → either manually or mechanically / by hand or by machine（前后结构须对称）
 
-sugar-rich canes 用得好，可以保留。把概述独立出来、句子理顺，这篇就没什么硬伤了。]
+- "end product" → final product（成品的规范说法）
+
+- "through which flows the raw juice" → through which the raw juice flows（倒装于此不必，顺装更自然）
+
+- "in this step 反复出现" → 酌情删去（避免冗余）
+
+在语法多样性与准确性方面，通过 which flows the raw juice 的倒装与 After that, these sugar canes are then fed 中 After that 与 then 重复，是本篇 gra 扣分的具体所在；前者宜改顺装，后者留其一。其余被动语态与主谓一致尚稳妥。以下句型可供仿写：
+
+- through which 引导的定语从句：a limestone filter through which the raw juice flows. 例：a pipe through which the water is pumped uphill.
+
+- either ... or ... 并列：They are harvested either by hand or by machine. 例：The bottles are sorted either manually or automatically.
+
+- as a final step 作收束状语：As a final step, the crystals are dried and cooled. 例：As a final step, the packs are labelled and sealed.
+
+把概述独立出来、句子理顺，这篇便无硬伤。]
 
 ==== 竹子制布流程
 
@@ -211,17 +275,26 @@ So far, the process is not too different from that of making paper. But what com
 
 Isn't it amazing that a seemingly useless bamboo plant, after going through this complex yet orderly pipeline, is transformed into the clothes we wear every day!]
 
-#appraise(ta:7.5, cc:7.5, lr:8, gra:7.5)[讲竹子到成衣这一段很有画面感，纸浆、长纤维、纺纱、织布每一步都交代到了，Spring 种、Autumn 收这两个时间点也和图上一致。中间拿造纸和缫丝作类比，帮读者把流程分成两段理解，是个不错的写法。
+#appraise(ta:7.5, cc:7.5, lr:8, gra:7.5)[在任务完成方面，自竹子到成衣一段交代完整：纸浆、长纤维、纺纱、织布各步俱到，Spring 种、Autumn 收两个时间点与图示相合，中间借造纸与缫丝作类比，助读者将流程分为两段理解，写法可取。失分之要在于缺概述：开头径入 First，通篇无一句站高之处点明全程自种竹至成衣，此为小作文硬性要求；宜补一段，哪怕只说 the process involves nine stages, from planting to the final garment 亦可。结尾反问加感叹（Isn't it amazing...!）带主观抒情，与 Task 1 客观汇报之体不合，当删去或易为平实收束。
 
-最大的问题是缺一个概述。现在开头直接进 First，读到最后也没有一句站高一点的话说清全程从种竹子到成衣，这是 Task 1 的硬要求。补一段概述，哪怕只说 the process involves nine stages, from planting to the final garment，也能把分补回来。结尾用了反问和感叹号（Isn't it amazing...!），Task 1 是客观汇报，不要带这种主观抒情，删掉或换成一句平实收束即可。
+在连贯与衔接方面，First / Next / subsequently 及 That impression 的承接使工序有序，两段类比亦起到分组作用。惟无概述段统领，段落虽有先后而缺“总—分”之骨架，加之结尾议论偏离客观，故 cc 仅得 7.5。
 
-语法和措辞上几处要改：
+在词汇运用方面，long fibres、spindles of yarn、bolts of fabric 等词准确写出纤维到布匹的形态，end-to-end process 亦试图点明全程。可积累以下升级表达：
 
-- end-to-end process of how ... is made → process of making ...，前者啰嗦；
-- get cut into strips → are cut into strips；
-- extracts ... and spin them → spins，主谓一致；
-- which are subsequently get woven → are subsequently woven，are 和 get 留一个；
-- from these fabric → from this fabric 或 these fabrics；
-- end product → end products。
+- "end-to-end process of how ... is made" → process of making ...（前者啰嗦）
 
-把概述补上、收尾改客观、动词一致理顺，分数能上一个台阶。]
+- "get cut into strips" → are cut into strips（被动语态须用 be 动词）
+
+- "from these fabric" → from this fabric / from these fabrics（限定词与名词数须一致）
+
+- "end product" → end products（与 all kinds of 呼应，用复数）
+
+在语法多样性与准确性方面，多处动词形式失检：extracts ... and spin 当作 spins；which are subsequently get woven 中 are 与 get 重复，留 are 即可；get cut 应作 are cut；from these fabric 数不一致。此类错误密度是 gra 扣分的主因。以下句型可供仿写：
+
+- 被动语态：The stems are cut into strips and crushed into a liquid pulp. 例：The canes are harvested and fed into a crushing machine.
+
+- which 引导非限定从句：..., which are subsequently woven into bolts of fabric. 例：The yarn is spun into threads, which are then woven into cloth.
+
+- from ... to ... 表全程：from planting bamboo to the final garment. 例：from raw flour to packaged noodles.
+
+把概述补上、收尾改客观、动词一致理顺，分数方能上一个台阶。]

@@ -52,25 +52,27 @@ For many people, the disappearance of certain plants and animal species constitu
 
   To conclude, while endangered wildlife is a real issue world-wide, it should not be the most important environmental factor in the solution space. A comprehensive study is needed.]
 
-#appraise(ta:7.5, cc:8, lr:7.5, gra:7)[两种看法均有呈现：一端以渡渡鸟、西非黑犀牛为例，指出生物多样性崩溃之虞；另一端则举森林砍伐与气候变化等更主要的推手。开篇即表明站在“尚有更紧要问题”一边，至结尾未变，讨论类常见的只写一方与不表态两个问题均已规避。四段先让步后转折，结构稳妥。思路无碍，失分主要来自拼写与主谓一致。
+#appraise(ta:7.5, cc:8, lr:7.5, gra:7)[在任务回应方面，两种看法均有呈现：一端以渡渡鸟、西非黑犀牛为例，指出生物多样性崩溃之虞；另一端则举森林砍伐与气候变化等更主要的推手。开篇即表明站在“尚有更紧要问题”一边，至结尾未变，讨论类常见的只写一方与不表态两个问题均已规避。第二段以物种消失之重引出保护之必要，第三段转而在更大的社会经济力量中寻找根源，让步与转折服务于结论，立场连贯。惟结尾 A comprehensive study is needed 偏空，未能把“系统性治理优先于单一物种保护”的主张落到实处，宜直接重申立场，如 systemic causes, not individual species, should be the priority。
 
-  需先修正以下问题：
+在连贯与衔接方面，四段依次为引言、让步、转折与结论，As pressing as the issue of endangered species is、Therefore、For example、To conclude 等标记清楚，由现象及原因、由局部及整体的推进有序，结构均衡，读者易于把握论证脉络。
 
-  - wholistic 应作 holistic，social-economic forces 应作 socioeconomic forces，这两处词形先改掉。
+在词汇运用方面，the dodo in the 18th century to the West African black rhino 以两个具体物种引出话题，a heavy blow to biodiversity、an organic network、a more wholistic approach 等表达亦切合文意。需先行订正的是词形：wholistic 应作 holistic，social-economic forces 应作 socioeconomic forces。以下替换可使表意更精确：
 
-  - some species goes extinct every hour 主谓不一致，改为 species go extinct；in fifty years time 应为 in fifty years' time。
+- "loss of particular species" → biodiversity loss / the disappearance of individual species；"extinct or facing extinction" → on the brink of extinction / endangered。
 
-  - narrow our view only on the loss of... 搭配不对，应是 narrow our view to the loss of...；结尾 A comprehensive study is needed 偏空，不如直接重申立场：systemic causes, not individual species, should be the priority。
+- "a heavy blow to biodiversity" → a serious threat to biodiversity；"global ecosystem is an organic network" → an interconnected ecosystem / a delicate ecological balance。
 
-  以下说法可使表达更准确：
+- "a wholistic approach" → a systemic / integrated approach；"as a side effect" → as an unintended benefit / a welcome by-product。
 
-  - loss of particular species → biodiversity loss / the disappearance of individual species；extinct or facing extinction → on the brink of extinction / endangered。
+在语法多样性与准确性方面，how can we cope with a devastated biosphere in fifty years time, in one hundred? 以反问推进论证，It seems to follow that... 所体现的审慎推断亦属得体复杂句。但本文失分主要在此：全文有数处明显的语法与拼写错误，密度虽不高，却集中在显眼位置。some species goes extinct every hour 主谓不一致，应改为 species go extinct；in fifty years time 应为 in fifty years' time；narrow our view only on the loss of... 搭配有误，应为 narrow our view to the loss of...。以下句型可供仿写：
 
-  - a heavy blow to biodiversity → a serious threat to biodiversity；global ecosystem is an organic network → an interconnected ecosystem / a delicate ecological balance。
+- How can we + 动词原形 + 宾语, in + 时间一, in + 时间二? 例：How can we safeguard food security in a decade, in a generation?
 
-  - a wholistic approach → a systemic / integrated approach；as a side effect → as an unintended benefit / a welcome by-product。
+- It seems to follow that + 句子，表达有保留的推断。例：It seems to follow that investment in public transit will curb congestion in the long run.
 
-  拼写与主谓一致既已指出，逐项订正后本文即可成立。]
+- As + 形容词 + as + 名词 + is，... 引导让步。例：As valuable as economic growth is, it should not come at the cost of public health.
+
+逐项订正上述词形与主谓问题后，本文的论证与语言即可相互匹配。]
 
 ===== 经济与环保能兼得吗
 
@@ -93,27 +95,27 @@ On the other hand, I still hold a strong belief that the combination of economic
 
 In short, even though achieving economic goals is of utmost importance, each nation should incorporate environmental issues in the policy making process. Only then can human race exist in perfect harmony with nature.]
 
-#appraise(ta:7, cc:7, lr:6.5, gra:6.5)[质疑方认为增长必然伴随污染、就业优先，乐观方主张以绿色技术与政策兼顾两者；两段将双方都摆出，开篇亦明确赞成后者，任务回应基本到位。语言准确度则明显不足，仅第一个主体段便有多处语法错误，影响理解，失分集中于此。
+#appraise(ta:7, cc:7, lr:6.5, gra:6.5)[在任务回应方面，质疑方认为增长必然伴随污染、就业优先，乐观方主张以绿色技术与政策兼顾两者；两段将双方都摆出，开篇亦明确赞成后者，任务回应基本到位。但两段内部均欠充实：质疑方主要列举污染现象，未展开“就业优先”这一层；乐观方虽提出可再生能源与国际合作，对“绿色技术如何兼顾增长”仍停留于罗列。结尾 incorporate environmental issues in the policy making process 只是一项宽泛倡议，宜补一句说明如何兼顾，如 green investment can create jobs while cutting emissions，使立场更有着落。
 
-  最突出的问题如下：
+在连贯与衔接方面，First、On the other hand、In short 等标记把质疑与乐观两方清楚分开，先破后立的顺序可读。问题是第一段内 China 的用法前后打架：一处被当作高增长带来污染的例证，另一层又隐含其经济成功的身份，同一国家两种用法相互抵消，宜换一个例子以求清晰。段落推进总体有序，惟段内句序略密，影响理解。
 
-  - For instant 应为 For example；not only natural habitats that are home to wildlife is endangered 主谓错，habitats 是复数，应为 habitats ... are endangered。
+在词汇运用方面，balancing economic growth and environment protection、renewable energy from wind, sunlight or ocean waves、cut down industrial pollution、in perfect harmony with nature 等表达均贴合环保话题。语言准确度不足是本文最突出的问题：仅第一个主体段便有多处词形与搭配错误，直接拉低得分。For instant 应为 For example；economic and environment sustainability 应为 economic and environmental sustainability；human race 前缺定冠词，应为 the human race。以下替换可提升表达：
 
-  - economic and environment sustainability 应为 economic and environmental sustainability；human race 前缺 the，应为 the human race。
+- "pollutant emission growth" → rising carbon emissions / increased discharge of pollutants；"depletable resource consumption" → the depletion of natural resources。
 
-  - as well as heavier materials that remain on the surface 想说什么不清楚，悬浮颗粒和"留在地表的重金属"是两回事，不如直接写 fine particles and toxic residues。
+- "exhaust emissions from manufacturing factories" → industrial emissions / fumes from factories；"contaminating the environment at an alarming rate" → causing severe environmental degradation。
 
-  - 结构上还有个小毛病：一边说中国是高增长带来污染的例证，一边又把中国当经济成功的样板，同一国家用法打架，换一个例子更干净。
+- "within our reach" → attainable / realistic；"pooling their resources" → pooling resources / joining forces（后接 to do 或 in doing）。
 
-  环保话题的高频词可整理如下：
+在语法多样性与准确性方面，not only natural habitats that are home to wildlife is endangered but also arable land is shrinking 运用了 not only... but also... 的并列结构，Only then can human race exist in perfect harmony with nature 则以倒装收束，句型意识可辨。但全文语法错误密度明显偏高：not only natural habitats ... is endangered 中 habitats 为复数，应为 habitats ... are endangered；as well as heavier materials that remain on the surface 语义含混，悬浮颗粒与留在地表的物质是两回事，不如直接写 fine particles and toxic residues。以下句型可供仿写：
 
-  - pollutant emission growth → rising carbon emissions / increased discharge of pollutants；depletable resource consumption → the depletion of natural resources。
+- Not only + 复数名词 + are + 表语, but also + 名词 + is + 表语。例：Not only natural habitats are at risk, but also farmland is shrinking.
 
-  - exhaust emissions from manufacturing factories → industrial emissions / fumes from factories；contaminating the environment at an alarming rate → causing severe environmental degradation。
+- Only then can + 主语 + 动词原形。例：Only then can economic growth be sustained over the long term.
 
-  - within our reach → attainable / realistic；pooling their resources → pooling resources / joining forces（后接 to do 或 in doing）。
+- While + 从句, 主句。例：While reaching economic goals is vital, each country should incorporate environmental costs into policy.
 
-  语法错误须先清除，这是提升分数最直接的一步。]
+语法错误须先清除，这是提升分数最直接的一步。]
 
 
 ==== #awesome[科技]
@@ -137,25 +139,27 @@ On the one hand, there are clear ethical arguments against animal experimentatio
 
 On the other hand, reliable alternatives to animal experimentation may not always be available. Supporters of the use of animals in medical research believe that a certain amount of suffering on the part of mice or rats can be justified if human lives are saved. They argue that opponents of such research might feel differently if a member of their own families needed a medical treatment that had been developed through the use of animal experimentation. Personally, I agree with the banning of animal testing for non-medical products, and I feel that it may be a necessary evil where new drugs and medical procedures are concerned. In conclusion, it seems to me that it would be wrong to ban testing on animals for vital medical research until equally effective alternatives have been developed.]
 
-#appraise(ta:8, cc:8, lr:8, gra:7.5)[两边论述均衡：反对方言及老鼠被人为致病、人类无权制造此种痛苦，支持方则以救命药物依赖动物实验回应，并反问若家人等待新疗法态度是否会变。立场明确，反对非医疗用途的测试、仅在新药研发上留有空间，结尾 necessary evil 精准。四段规整，论证较为老练；“若换成自己家人”的反问值得借鉴。
+#appraise(ta:8, cc:8, lr:8, gra:7.5)[在任务回应方面，两边论述均衡：反对方言及老鼠被人为致病、人类无权制造此种痛苦，支持方则以救命药物依赖动物实验回应，并反问若家人等待新疗法态度是否会变。立场明确，反对非医疗用途的测试、仅在新药研发上留有空间，结尾 necessary evil 精准。四段规整，论证较为老练；以“若换成自己家人”的反问调动同理心，与本段论点相合，是讨论中颇为有效的手法。
 
-  仍可改进之处：
+在连贯与衔接方面，On the one hand 与 On the other hand 领起两段对立意见，段末 Personally, I agree with... 顺势亮明个人立场，In conclusion 收束全文，由双方陈述到个人判断的推进清楚，篇幅分配均衡，读者易于跟随。
 
-  - To use a common example of this practice 略啰嗦，直接说 Take laboratory mice, for example 更干净。
+在词汇运用方面，subject animals to this kind of trauma、a necessary evil、be cleared for human use 等表达准确而贴题，opponents of such research 与 supporters of the use of animals in medical research 的对举亦使双方身份一目了然。以下替换可进一步打磨语体：
 
-  - a certain amount of suffering on the part of mice or rats can be justified 偏绕，写成 a degree of suffering in animals can be justified 更利落。
+- "morally wrong" → unethical / morally indefensible；"subject animals to this kind of trauma" → inflict suffering on animals / cause animals to endure pain。
 
-  - a member of their own families 应为 a member of their own family；personally 和 I feel 连着用，一处表态足矣，可删掉 feel 前的 Personally。
+- "alternatives to animal experimentation" → alternatives to animal testing / non-animal research methods（commonly 后接 available 或 in place）。
 
-  伦理话题可作如下表达：
+- "a necessary evil" → an unavoidable compromise / a regrettable necessity；"be cleared for human use" → be approved for human use / reach the market。
 
-  - morally wrong → unethical / morally indefensible；subject animals to this kind of trauma → inflict suffering on animals / cause animals to endure pain。
+在语法多样性与准确性方面， humans have no right to subject animals to this kind of trauma 与 that the lives of all creatures should be respected 以 that 从句并列，表达反对方的理据；they believe that the benefits to humans do not justify the suffering caused 则以宾语从句承接，结构完整而表意清楚。惟若干细节仍欠精确：To use a common example of this practice 略啰嗦，宜作 Take laboratory mice, for example；a certain amount of suffering on the part of mice or rats can be justified 偏绕，可写成 a degree of suffering in animals can be justified；a member of their own families 应为 a member of their own family；personally 与 I feel 连用重复，一处表态足矣。以下句型可供仿写：
 
-  - alternatives to animal experimentation → alternatives to animal testing / non-animal research methods（commonly 后接 available 或 in place）。
+- Take + 名词, for example。例：Take laboratory mice, for example, which are often used to test new drugs.
 
-  - a necessary evil → an unavoidable compromise / a regrettable necessity；be cleared for human use → be approved for human use / reach the market。
+- humans have no right to + 动词原形。例：Humans have no right to inflict pain on animals for trivial purposes.
 
-  论证已较老练，语言再作打磨即可达到相应档次。]
+- I agree with + 名词短语, and I feel that + 从句。例：I agree with the ban on non-medical testing, and I feel that limited medical use may be justified.
+
+论证已较老练，语言再作打磨即可达到相应档次。]
 
 
 ==== #awesome[社会生活]
@@ -185,25 +189,27 @@ When faced with an undesirable situation, such as poverty or a lousy job, people
 
   In conclusion, while recognizing the practicality and wisdom of keeping a low profile sometimes in a bad situation, I also advocate action when there are no apparent reasons to continue in such circumstances.]
 
-#appraise(ta:8, cc:7.5, lr:8, gra:7)[观点鲜明——是否改变取决于自身判断，可脱身则行动，不可则暂待，但绝不认命。双向兼顾：先言接受现状未必怯懦，再批评出于惰性的认命，并以自己辞职后遭遇经济下行的经历为例。以亲身经历作论据并不稀奇，难在紧扣论点而不离题，这一点值得借鉴。美中不足是首段数处错误较为显眼。
+#appraise(ta:8, cc:7.5, lr:8, gra:7)[在任务回应方面，观点鲜明——是否改变取决于自身判断，可脱身则行动，不可则暂待，但绝不认命。双向兼顾：先言接受现状未必怯懦，再批评出于惰性的认命，并以自己辞职后遭遇经济下行的经历为例。以亲身经历作论据并不稀奇，难在紧扣论点而不离题，这一点值得借鉴。首段数处错误较为显眼，使开篇的表态打了折扣，需注意。
 
-  美中不足的是第一段那几个明显错误，很显眼：
+在连贯与衔接方面，First 引出对接受现状的体谅，That said 转而批评惰性的认命，Therefore 归结为 judgement，In conclusion 再作收束，让步—转折—结论的层次分明，段落间的张力有助于突出立场。段内若干衔接略生硬，如 for sometimes "fixing it" may lead to 中 for 与 sometimes 直接连用不自然，宜加逗号，或改写为 because fixing it may lead to an even worse outcome。
 
-  - I myself is a good example 主谓错，应为 I myself am a good example；along with many others that were unsatisfied... just quit 的 that 指代不清，改成 like many others who quit unsatisfying jobs 更顺。
+在词汇运用方面，live in peace with a bad circumstance、a clever ploy to simply wait out the bad times、extricate myself from this quagmire、wallow in it 等表达形象而切题，quagmire 与 wallow 的选用尤见措辞之功。以下替换可使表达更严谨：
 
-  - for sometimes "fixing it" may lead to 里 for 和 sometimes 直接连用不自然，改为 for sometimes 后接逗号，或干脆写成 because fixing it may lead to an even worse outcome。
+- "accept a bad situation" → resign oneself to an unsatisfactory situation / come to terms with adversity；"try to improve" → take steps to turn things around / seek to rectify the situation。
 
-  - it comes all down to judgement 词序不自然，应为 it all comes down to judgement；in the busy life 这类表达略生硬。
+- "a clever ploy to wait out the bad times" → a calculated strategy to ride out the downturn；"become lazy or sheepish" → grow complacent / become resigned to one's fate。
 
-  以下表达值得积累：
+- "extricate myself from this quagmire" → extricate myself from this predicament / extricate myself from a difficult situation（extricate 后接 from）；"wallow in it" → sink into self-pity / dwell on it。
 
-  - accept a bad situation → resign oneself to an unsatisfactory situation / come to terms with adversity；try to improve → take steps to turn things around / seek to rectify the situation。
+在语法多样性与准确性方面，As the folk saying goes, "if it ain't broke, don't fix it" 借谚语引出让步，For only by seeking treatment and putting up a good fight with the disease can a person recover from illness 以 only 置于句首构成倒装，均为有意识使用的复杂结构。但首段与第三段的语法失误较为集中，是本文主要失分点：I myself is a good example 主谓错，应为 I myself am a good example；along with many others that were unsatisfied... just quit 中 that 指代不清，宜改为 like many others who quit unsatisfying jobs；it comes all down to judgement 词序不自然，应为 it all comes down to judgement。以下句型可供仿写：
 
-  - a clever ploy to wait out the bad times → a calculated strategy to ride out the downturn；become lazy or sheepish → grow complacent / become resigned to one's fate。
+- As + 引语/谚语 + goes, 主句。例：As the saying goes, a stitch in time saves nine.
 
-  - extricate myself from this quagmire → extricate myself from this predicament / extricate myself from a difficult situation（extricate 后接 from）；wallow in it → sink into self-pity / dwell on it。
+- Only by + 动名词 + can + 主语 + 动词原形。例：Only by facing the problem squarely can one hope to solve it.
 
-  亲身经历是好的基础，理顺主谓与词序后即可。]
+- There can be + 抽象名词 + in + 动名词。例：There can be wisdom in accepting a situation that cannot yet be changed.
+
+亲身经历是好的基础，理顺主谓与词序后即可。]
 
 ===== 失业救济之辩
 
@@ -224,25 +230,27 @@ Those in favour of this financial support argue that in some cases, it is not th
 
 Considering both points of view, it seems that a compromise may be the best solution. Payment of the unemployment benefit should be limited to a short period of time, after which the amount received should be progressively reduced. This would encourage those receiving the benefit to be more proactive when looking for work.]
 
-#appraise(ta:7.5, cc:8, lr:7.5, gra:7)[两种意见交代清楚：一方认为失业未必是个人的过错，不予救济将导致饥馑甚至偷窃；另一方认为救济助长依赖，低收入者还须为不工作者纳税。结尾未作调和，提出“短期发放、逐月递减”的折中方案，立场落实。讨论类能给出具体折中，较之空泛地称双方皆有道理更为可取，值得借鉴。支持与反对同置一段略显拥挤，但尚不构成明显缺陷。
+#appraise(ta:7.5, cc:8, lr:7.5, gra:7)[在任务回应方面，两种意见交代清楚：一方认为失业未必是个人的过错，不予救济将导致饥馑甚至偷窃；另一方认为救济助长依赖，低收入者还须为不工作者纳税。结尾未作调和，提出“短期发放、逐月递减”的折中方案，立场落实。讨论类能给出具体折中，较之空泛地称双方皆有道理更为可取。惟立场到末段才点明，开篇仅以 This essay will now examine both sides of the argument and present a final conclusion 敷衍，属典型套话，宜删去并在引言即亮明倾向；支持与反对同置一段亦显拥挤，使两方理由未能充分展开。
 
-  以下细节需收紧：
+在连贯与衔接方面，Those in favour of this financial support argue... 与 On the other hand, there are those that argue... 清楚标出两方，Considering both points of view 转入折中，段内 To illustrate 引出惯窃的例子，In conclusion 之外另有收束，整体推进有序。但一段之内先支持后反对，转折处仅凭 On the other hand 一词承接，读者仍需自行分辨立场边界；把反对意见另起一段，更贴合讨论类题型的阅卷习惯。
 
-  - This essay will now examine both sides of the argument and present a final conclusion 是典型套话，直接删掉，开头一句亮明立场即可。
+在词汇运用方面，resort to theft to prevent their children from going hungry、low paid job、free handouts、progressively reduced 等表达切题，其中 to illustrate 所引的单亲家庭例子具体而有说服力。以下替换可使表达更地道：
 
-  - there are those that argue 指人时应用 who，改为 there are those who argue；could not find work and had no other help, they would have little option but to resort to theft 的 would 前后时态可统一为现在假设。
+- "receive a sum of money each week in the form of a benefit" → claim / receive unemployment benefits（benefit 表救济金时常用复数）。
 
-  - 一段里塞完正反两方，长段落吃力，把反对意见另起一段更清楚，也更贴合讨论类的阅卷习惯。
+- "have little option but to resort to theft" → be left with no choice but to turn to theft / be driven to steal；"free handouts" → welfare payments / handouts。
 
-  福利话题可使用以下地道表达：
+- "be more proactive when looking for work" → actively seek employment / take a more active approach to job hunting。
 
-  - receive a sum of money each week in the form of a benefit → claim / receive unemployment benefits（benefit 表救济金常用复数）。
+在语法多样性与准确性方面，Without this, there is the potential concern that crime would increase due to a lack of alternatives 以 that 从句承接假设，Payment of the unemployment benefit should be limited to a short period of time, after which the amount received should be progressively reduced 以 after which 引导非限定性定语从句，结构完整而表意清楚。但本文语法得分偏低，问题集中在若干细节：there are those that argue 指人时应用 who，改为 there are those who argue；could not find work and had no other help, they would have little option but to resort to theft 中 would 前后时态宜统一为现在假设。以下句型可供仿写：
 
-  - have little option but to resort to theft → be left with no choice but to turn to theft / be driven to steal；free handouts → welfare payments / handouts。
+- There are those who + 动词，表达一方意见。例：There are those who argue that benefits discourage people from seeking work.
 
-  - be more proactive when looking for work → actively seek employment / take a more active approach to job hunting。
+- There is the potential concern that + 句子。例：There is the potential concern that cutting benefits may push families into poverty.
 
-  折中方案具体可行，段落重排、套话删去后即可。]
+- 主句, after which + 句子。例：Support should be limited to six months, after which it should be gradually reduced.
+
+折中方案具体可行，段落重排、套话删去后即可。]
 
 
 ==== #awesome[城市化与全球化]
@@ -272,27 +280,27 @@ It is true that people hold different views on whether professionals should be r
 
   In conclusion, I contend that the overall benefits to humanity is greatest when highly skilled people are allowed to choose the country in which to work.]
 
-#appraise(ta:8, cc:8, lr:8, gra:7)[开篇即表明立场——专业人才应可自由出国工作，继而双方兼顾：限制方论及本国出资培养、理应回报，并以中国较贫困省份的人才外流为例；开放方举爱因斯坦赴美、欧洲医生来华，将“对全人类贡献最大”一层立住。两段势均力敌且服务于结论，论证扎实。名人事例与论点相合，并非堆砌，值得借鉴。
+#appraise(ta:8, cc:8, lr:8, gra:7)[在任务回应方面，开篇即表明立场——专业人才应可自由出国工作，继而双方兼顾：限制方论及本国出资培养、理应回报，并以中国较贫困省份的人才外流为例；开放方举爱因斯坦赴美、欧洲医生来华，将“对全人类贡献最大”一层立住。两段势均力敌且服务于结论，论证扎实。名人事例与论点相合，并非堆砌，值得借鉴。
 
-  扣分主要来自以下语言细节：
+在连贯与衔接方面，Some people argue, with good reason 与 However, the free flow of labour is an imperative of market economies 形成清晰的对立推进，Therefore、Contrarily、A case in point is、Indeed、In conclusion 等标记把理由与例证串成有序链条，两段分述双方、末段收束立场的结构均衡，读者易于把握论证脉络。
 
-  - the overall benefits to humanity is greatest 主谓不一致，benefits 是复数，应为 the overall benefits ... are greatest。
+在词汇运用方面，incur a huge cost to the home country、taxpayer money shouldered by the whole nation、brain drain、a more optimal use of talents 等表达准确而贴题，把培养成本与人才流动的经济逻辑写得清楚。以下替换可提升书面语体：
 
-  - Contrarily, some of the poorest provinces in China remain relatively poor 语义绕口，Contrarily 用得也重，改为 Moreover, some of China's poorest provinces remain so partly because of brain drain 更清楚。
+- "incur a huge cost to the home country" → place a heavy burden on the home country / be funded at public expense；"brain drain" → the exodus of skilled workers / talent outflow。
 
-  - the talents will flourish career-wise in a country that is more conducive to their work 里的 the talents 泛指时不用定冠词，改为 talented professionals flourish where conditions suit them。
+- "be met with hostility" → be greeted with resentment / face hostility；"take jobs away from local professionals" → displace local workers / compete with local professionals。
 
-  - I've heard it in the news 这种插入语太随意，学术写作里删掉，直接讲例子即可。
+- "an imperative of market economies" → an inherent requirement of market economies；"a more optimal use of talents" → a more efficient allocation of talent。
 
-  人才流动话题的表达：
+在语法多样性与准确性方面，it is only fair that the beneficiaries of these government-sponsored programs should contribute back 以 it is only fair that... 表达价值判断，A case in point is the famous Albert Einstein, a German physicist by training but who had made most of his scientific contributions in the US 运用同位语与转折，结构完整。但本文失分集中在若干语法与语体细节：结尾 the overall benefits to humanity is greatest 主谓不一致，benefits 为复数，应为 the overall benefits ... are greatest；the talents will flourish career-wise 中 the talents 泛指时不用定冠词，宜改为 talented professionals flourish where conditions suit them；I've heard it in the news 这种插入语过于随意，学术写作中应删去。此外 Contrarily, some of the poorest provinces in China remain relatively poor 语义绕口，可改为 Moreover, some of China's poorest provinces remain so partly because of brain drain。以下句型可供仿写：
 
-  - incur a huge cost to the home country → place a heavy burden on the home country / be funded at public expense；brain drain → the exodus of skilled workers / talent outflow。
+- It is only fair that + 主语 + should + 动词原形。例：It is only fair that those trained at public expense should give something back.
 
-  - be met with hostility → be greeted with resentment / face hostility；take jobs away from local professionals → displace local workers / compete with local professionals。
+- A case in point is + 名词，同位语 + but + 从句。例：A case in point is a researcher trained at home but who publishes abroad.
 
-  - an imperative of market economies → an inherent requirement of market economies；a more optimal use of talents → a more efficient allocation of talent。
+- The overall benefits to + 名词 + are greatest when + 从句。例：The overall benefits to society are greatest when skilled people may choose where to work.
 
-  例子选得贴题，主谓与冠词调整后即可。]
+例子选得贴题，主谓与冠词调整后即可。]
 
 ===== 全球化功与过
 
@@ -317,27 +325,27 @@ Admittedly, profit-driven globalization severely affected the young people. Toda
 
 In summary, I would concede that globalization do come with some adverse effects. Despite that the benefits created by it far outweigh the disadvantages. Overall, I convinced that we should further promote globalization and meanwhile the local government should take some measures to combat culture assimilation and sweatshops.]
 
-#appraise(ta:7, cc:7, lr:6, gra:5.5)[好处写了技术转移、就业与廉价商品，坏处写了青少年受耐克、苹果、肯德基影响以及血汗工厂中每日十四小时、每小时五美分的童工，两方面都涉及；结尾明确表态利大于弊，并主张应对文化同化与血汗工厂采取措施，讨论类的两项基本要求均已满足。血汗工厂的细节颇具冲击力，是文中少有的亮点。但语言错误密度为十篇之最，多处语义不畅，分数因而受到明显影响。
+#appraise(ta:7, cc:7, lr:6, gra:5.5)[在任务回应方面，好处写了技术转移、就业与廉价商品，坏处写了青少年受耐克、苹果、肯德基影响以及血汗工厂中每日十四小时、每小时五美分的童工，两方面都涉及；结尾明确表态利大于弊，并主张应对文化同化与血汗工厂采取措施，讨论类的两项基本要求均已满足。血汗工厂的细节颇具冲击力，是文中少有的亮点。但文章对“正负面孰轻孰重”的衡量主要靠断言，未把 benefit 与 cost 放在同一尺度上比较，结尾 Despite that the benefits created by it far outweigh the disadvantages 只是一句结论，宜补一两句理由说明为何利大于弊。
 
-  挑最突出的问题如下：
+在连贯与衔接方面，To start with、Specifically、Moreover、Admittedly、For instance、In summary 等标记齐全，正面与负面依次展开，先扬后抑再作总结的路径清楚。但段落推进略失衡：正面一段多为概括性论断，负面一段却集中于品牌与血汗工厂的具体描写，两边的详略差距较大；且部分句子衔接生硬，影响理解。
 
-  - globalization do come 应为 globalization does come；I convinced that 应为 I am convinced that；Despite that the benefits ... outweigh 是残句，改成 The benefits it creates, however, far outweigh the disadvantages。
+在词汇运用方面，a blessing or a curse、plays a pivotal role in the development of technology and economy、sweatshops 等表达切题，toxic gases、fifty cents per hour 等具体细节也有说服力。本文词汇得分偏低，除搭配不当外，尚有拼写与残留词问题：Hi-pop、I pod 应作 hip-hop、iPod；the issue that concerned by WHOM 中的 WHOM 是明显残留，应删去。以下替换可提升表达：
 
-  - playing Hi-pop music with Apple I pod 里的 Hi-pop、I pod 写法不对，应是 hip-hop、iPod；The culture that took thousand years to form is just seems similar 应为 cultures that took thousands of years to form now seem similar。
+- "a blessing or a curse" → a mixed blessing / bring both benefits and drawbacks；"detrimental effect" → harmful impact / adverse effects。
 
-  - it is looks like you can only distinguish them by their language 应为 it looks as if / it seems you can distinguish them only by their language；the issue that concerned by WHOM 里的 WHOM 是明显残留，应删去。
+- "becomes an international group" → becomes a multinational corporation / expands into a global enterprise；"making contribution to local technology and employment" → boosting local technology and employment。
 
-  - the globalization has fundamentally beneficial influence / it is the globalization that impelled 里 globalization 泛指时不加 the；some reports show that some teenagers ... always stay in the factories 的 stay 应作 work。
+- "combat culture assimilation" → counter cultural homogenization / resist cultural assimilation；"sweatshops" → exploited factories / substandard working conditions。
 
-  话题词汇可调整如下：
+在语法多样性与准确性方面，not only plays a pivotal role... but also promotes the exchange of cultures 运用了 not only... but also... 的并列，句式意识可辨。但本文语法错误密度为十篇之最，多处残句与词形错误直接妨碍理解：globalization do come 应为 globalization does come；I convinced that 应为 I am convinced that；Despite that the benefits ... outweigh 是残句，宜改为 The benefits it creates, however, far outweigh the disadvantages；the globalization has fundamentally beneficial influence 与 it is the globalization that impelled 中 globalization 泛指时不加 the；The culture that took thousand years to form is just seems similar 应为 Cultures that took thousands of years to form now seem similar；it is looks like you can only distinguish them by their language 应为 it looks as if you can distinguish them only by their language；some reports show that some teenagers ... always stay in the factories 中 stay 应作 work。以下句型可供仿写：
 
-  - a blessing or a curse → a mixed blessing / bring both benefits and drawbacks；detrimental effect → harmful impact / adverse effects。
+- not only + 动词 + 宾语, but also + 动词 + 宾语。例：Globalization not only creates jobs but also spreads technology.
 
-  - becomes an international group → becomes a multinational corporation / expands into a global enterprise；making contribution to local technology and employment → boosting local technology and employment。
+- It looks as if + 句子。例：It looks as if young people in different cities now share the same tastes.
 
-  - combat culture assimilation → counter cultural homogenization / resist cultural assimilation；sweatshops → exploited factories / substandard working conditions。
+- The benefits + 定语从句 + far outweigh the disadvantages。例：The benefits it brings far outweigh the drawbacks it creates.
 
-  观点未偏，关键在于逐句改通并清除残句与残留词。]
+观点未偏，关键在于逐句改通并清除残句与残留词。]
 
 
 ==== #awesome[教育]
@@ -367,25 +375,27 @@ University students hold different views on how to choose their courses: while s
 
   In conclusion, I believe it is far more productive to study for a qualification than to work on interesting but unrelated subjects, however tempting they may appear.]
 
-#appraise(ta:8, cc:8, lr:8, gra:7.5)[开篇亮明主张——重心应放在与学位相关的课程，随后双方均给足篇幅：先体谅选修希腊哲学、艺术史的兴趣，再以新生选课、期末为经济学论文所困的亲身经历，说明时间紧张、绩点压力与专业领域更看重深度，最终归于通才时代的终结。以校园经历作论据具体可信，这种“经历＋结论”的写法值得借鉴。
+#appraise(ta:8, cc:8, lr:8, gra:7.5)[在任务回应方面，开篇亮明主张——重心应放在与学位相关的课程，随后双方均给足篇幅：先体谅选修希腊哲学、艺术史的兴趣，再以新生选课、期末为经济学论文所困的亲身经历，说明时间紧张、绩点压力与专业领域更看重深度，最终归于通才时代的终结。以校园经历作论据具体可信，这种“经历＋结论”的写法值得借鉴。
 
-  仍可微调之处：
+在连贯与衔接方面，The tendency to choose interesting subjects outside one's main field of study is fully understandable 先作让步，But looking back, I believe it is wiser to... 转而立论，Firstly、What's more、In conclusion 依次推进，让步—转折—结论的层次分明，篇幅分配均衡，读者易于跟随作者由理解到判断的过程。
 
-  - pertinent for a qualification 搭配应为 pertinent to a qualification。
+在词汇运用方面，venture on a diverse range of subjects、a well-rounded repertoire of knowledge、time and energy are at a premium、have your hands full with courses in economics、the era of the so called "renaissance man" is over 等表达贴题而生动，把选课之惑与学期之忙写得具体可感。以下替换可使表达更准确：
 
-  - venture on a diverse range of subjects 应作 venture into a diverse range of subjects；many students learned quite a few subjects 用现在时更贴合泛指，改为 many students learn。
+- "main subjects prescribed by their major" → core / compulsory courses required by one's major；"a well-rounded repertoire of knowledge" → a broad, well-rounded knowledge base。
 
-  - in today's professional world, it's the depth of your knowledge that counts 与 the era of the so called "renaissance man" is over 之间可以更自然地接一句，避免观点跳得太快。
+- "time and energy are at a premium" → time and energy are in short supply / precious commodities；"have your hands full with" → be swamped with / be fully occupied with。
 
-  词汇层面有几点值得注意：
+- "at a premium" 多用于褒义的“抢手”，此处言时间紧张，宜换为 in short supply；"counts" 可升级为 matters most / carries the most weight。
 
-  - main subjects prescribed by their major → core / compulsory courses required by one's major；a well-rounded repertoire of knowledge → a broad, well-rounded knowledge base。
+在语法多样性与准确性方面，I can still remember the amazing choices offered by the university course website when I was a freshman 以宾语从句与分词结构铺陈经历，It's difficult to allocate extra time for a thesis on classical music at the end of term when you've already got your hands full with courses in economics 以时间状语从句承接，结构自然。仍需订正的是若干搭配与动词形式：pertinent for a qualification 应为 pertinent to a qualification；venture on a diverse range of subjects 应作 venture into a diverse range of subjects；many students learned quite a few subjects 用现在时更贴合泛指，改为 many students learn。此外 in today's professional world, it's the depth of your knowledge that counts 与 the era of the so called "renaissance man" is over 之间宜补一句过渡，避免观点跳得太快。以下句型可供仿写：
 
-  - time and energy are at a premium → time and energy are in short supply / precious commodities；have your hands full with → be swamped with / be fully occupied with。
+- I can still remember + 名词短语 + when + 从句。例：I can still remember the range of courses available when I first entered university.
 
-  - at a premium 多用于褒义的"抢手"，这里说时间紧张，换成 in short supply 更贴切；counts 可升级为 matters most / carries the most weight。
+- It is + 形容词 + to + 动词, when + 从句。例：It is hard to find time for electives when you are already swamped with core courses.
 
-  经历与结论配合得当，补足搭配与过渡即可。]
+- it is + 名词 + that + 动词，强调结构。例：It is depth of knowledge that matters most in a professional career.
+
+经历与结论配合得当，补足搭配与过渡即可。]
 
 ===== 论竞争与合作
 
@@ -413,25 +423,27 @@ While there is no denying that competition is regarded by many as a panacea to b
 
   However, both competition and cooperation can be counter productive if carried to the extreme. Excess competition may lead to high pressure and ill-will among individuals, sometimes to a point where cooperation is impossible, ultimately hurting production. By the same token, too much cooperation may give rise to a tolerance of impotence or even nepotism. Therefore, I believe it is important to strike a right balance between the two, so that the value of both would be maximized.]
 
-#appraise(ta:8, cc:8.5, lr:8, gra:7.5)[两方面都写得颇具画面：竞争一端有职场中的 pull one's weight、学生比拼学习时长与分数，合作一端从猛犸狩猎、地震救援写到中央厨房中的协同，读来层次分明。第五段又指出两者过度皆有害——过度竞争伤及和气，过度合作纵容无能与裙带，顺势落到取平衡的立场，讨论、表态与辩证兼备。这一论证结构可作为范本参考。
+#appraise(ta:8, cc:8.5, lr:8, gra:7.5)[在任务回应方面，两方面都写得颇具画面：竞争一端有职场中的 pull one's weight、学生比拼学习时长与分数，合作一端从猛犸狩猎、地震救援写到中央厨房中的协同，读来层次分明。第五段又指出两者过度皆有害——过度竞争伤及和气，过度合作纵容无能与裙带，顺势落到取平衡的立场，讨论、表态与辩证兼备。这一论证结构可作为范本参考。
 
-  语言仍有打磨空间：
+在连贯与衔接方面，On the other hand 与 However 构成由分述到反思的转折，be it in the basketball court, during a rescue scenario... or more mundanely in a central kitchen 以排比铺陈，By the same token 把过度合作的危害与过度竞争并列，Therefore 收束立场。段落推进有序，结构均衡，读者易于把握从两方面分述到辩证综合的脉络。
 
-  - counter productive 应写作 counterproductive（合写）；a right balance 应作 the right balance；so that the value of both would be maximized 里 would 改成 will 更贴合一般现在的表态。
+在词汇运用方面，a panacea to boost efficiency、a healthy rivalry、pull one's weight、a catalyst in our daily life、work in tandem with the team、in our DNA 等表达生动而贴题，猛犸狩猎与中央厨房的选词也颇具画面感。以下替换可使表意更准确：
 
-  - ill-will 多写作 ill will 或 hostility；strike a right balance 搭配是 strike the right balance between A and B。
+- "boost efficiency" → enhance / improve efficiency；"bring forth the best potential out of every individual" → bring out the best in everyone。
 
-  - be it in the basketball court 应为 on the basketball court；in the aftermath of an earthquake 无误，保留即可。
+- "a catalyst in our daily life" → a driving force / an impetus for progress；"work in tandem with the team" → collaborate with / coordinate with the team。
 
-  以下表达更为准确：
+- "give rise to nepotism" → lead to favoritism / breed cronyism；"strike the right balance" → achieve a healthy balance / strike a judicious balance（judicious 较 right 更书面）。
 
-  - boost efficiency → enhance / improve efficiency；bring forth the best potential out of every individual → bring out the best in everyone。
+在语法多样性与准确性方面，While there is no denying that... there are also those who... 以双重结构开篇，be it... or... 的让步式排比与 so that the value of both would be maximized 的目的从句均属有意识的复杂表达。但若干词形与搭配失误仍妨碍观感：counter productive 应合写为 counterproductive；a right balance 应为 the right balance；strike a right balance 的搭配应为 strike the right balance between A and B；ill-will 多写作 ill will 或 hostility；be it in the basketball court 应为 on the basketball court；so that the value of both would be maximized 中 would 宜改为 will，以贴合一般现在的表态。以下句型可供仿写：
 
-  - a catalyst in our daily life → a driving force / an impetus for progress；work in tandem with the team → collaborate with / coordinate with the team。
+- While there is no denying that + 句子, there are also those who + 动词。例：While there is no denying that competition spurs effort, there are also those who value cooperation more.
 
-  - give rise to nepotism → lead to favoritism / breed cronyism；strike the right balance → achieve a healthy balance / strike a judicious balance（judicious 比 right 更书面）。
+- Be it + 名词一, + 名词二, or + 名词三，主句。例：Be it in the workplace, at school, or at home, cooperation has its place.
 
-  辩证层次到位，拼写与冠词理顺后可进入更高档次。]
+- It is important to strike the right balance between A and B。例：It is important to strike the right balance between competition and cooperation.
+
+辩证层次到位，拼写与冠词理顺后可进入更高档次。]
 
 
 ==== #awesome[媒体]
@@ -461,22 +473,24 @@ In today's world where advertising is ubiquitous, opinions differ on the effecti
 
   In conclusion, although some bad advertisement fail to grab the viewer's attention due to their tiresome repetitiveness, the bulk of advertising remains quite successful by harnessing technology and embedding itself into the new media.]
 
-#appraise(ta:7.5, cc:8, lr:7, gra:6.5)[观点为广告依然有效，因其不断演变——从公告栏、登门演示到报刊电视，再到弹窗、算法推荐、直播带货与社交媒体；又以“随口提及耳机后手机不断推送”的亲身经历作证，颇具说服力。反方亦有着落：劣质广告以机械重复令人生厌，终被市场淘汰。双方均经讨论，立场明确，任务回应无碍，失分集中在单复数与搭配。耳机一例以小细节支撑论点，值得借鉴。
+#appraise(ta:7.5, cc:8, lr:7, gra:6.5)[在任务回应方面，观点为广告依然有效，因其不断演变——从公告栏、登门演示到报刊电视，再到弹窗、算法推荐、直播带货与社交媒体；又以“随口提及耳机后手机不断推送”的亲身经历作证，颇具说服力。反方亦有着落：劣质广告以机械重复令人生厌，终被市场淘汰。双方均经讨论，立场明确，任务回应无碍。惟结尾 the bulk of advertising remains quite successful 只是一句断言，宜补明广告借新媒介精准触达这一层理由，使“为何有效”更为落实。耳机一例以小细节支撑论点，值得借鉴。
 
-  精确性问题：
+在连贯与衔接方面，The forms of advertising have been constantly changing 领起演变脉络，Of course, this is not to say that... 顺势引入反方，In conclusion 收束立场，由历史演进到反方补足再到结论的推进清楚，篇幅分配均衡。段内个别长句堆叠过多信息，削弱了可读性。
 
-  - all advertisement are / some bad advertisement fail 里 advertisement 表泛指时应作 advertisements 或 advertising；some bad advertisement 应为 some bad advertisements。
+在词汇运用方面，ubiquitous、leverage on big data、flooding the television、tire the viewer to tears、harnessing technology 等表达切题，metronomic repetitions、passionately demonstrating the product 亦写出了广告的机械重复与直播推销之态。本文词汇得分偏低，主因是单复数与搭配失当：advertisement 表泛指时应作 advertisements 或 advertising，all advertisement are、some bad advertisement fail 均需改正。以下替换可使表达更严谨：
 
-  - by flooding the television and tire the viewer to tears 结构不对，and 前后要平行，改为 by flooding the television and tiring viewers to tears。
+- "ubiquitous" → everywhere / commonplace / pervasive；"persuasive power to boost sales" → the power to drive sales / influence purchasing decisions。
 
-  - it has found its way to the internet, in the form of pop-up ads, directed by complex AI algorithms that leverage on big data 中 leverage 是及物动词，去掉 on，写 leverage big data；customers'  preferences 多了空格。
+- "leverage on big data" → leverage / exploit big data；"found its way to the internet" → moved online / migrated to digital platforms。
 
-  营销话题的表达：
+- "tire the viewer to tears" → bore viewers to tears / wear out the audience；"kicked out of the market" → driven out of the market / forced off the market。
 
-  - ubiquitous → everywhere / commonplace / pervasive；persuasive power to boost sales → the power to drive sales / influence purchasing decisions。
+在语法多样性与准确性方面，it is no wonder that advertising has remained quite successful at persuading people to purchase things 以 it is no wonder that... 收束例证，because it has adapted to people's preferences 以因果从句立论，结构尚完整。但全文失分集中在语法准确度：by flooding the television and tire the viewer to tears 中 and 前后不平行，应改为 by flooding the television and tiring viewers to tears；it has found its way to the internet, in the form of pop-up ads, directed by complex AI algorithms that leverage on big data 中 leverage 为及物动词，须去掉 on，写 leverage big data；customers'  preferences 多出一个空格。以下句型可供仿写：
 
-  - leverage on big data → leverage / exploit big data；found its way to the internet → moved online / migrated to digital platforms。
+- It is no wonder that + 句子。例：It is no wonder that targeted ads often lead to impulse purchases.
 
-  - tire the viewer to tears → bore viewers to tears / wear out the audience；kicked out of the market → driven out of the market / forced off the market。
+- by + 动名词一 + and + 动名词二，保持平行。例：Bad ads annoy viewers by flooding screens and repeating the same slogan.
 
-  以小细节支撑论点的手法值得学习，单复数与搭配厘清后即可达到相应水平。]
+- leverage + 宾语（不加介词）。例：Platforms leverage big data to recommend products precisely.
+
+以小细节支撑论点的手法值得学习，单复数与搭配厘清后即可达到相应水平。]

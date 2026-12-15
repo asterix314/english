@@ -48,25 +48,27 @@ To reduce carbon emission, some environmentally concerned people have decided to
 
   In summary, the environmental benefits of limited flights are dubious at best, but their practical impact on business and individuals are detrimental.]
 
-#appraise(ta:8, cc:8, lr:8, gra:7)[立场首尾一致——环保收益其实有限，代价却落在企业和个人身上。论证先拆解“少飞即更环保”的前提（替代出行未必更低碳、航班照飞不误），再核算成本（长途商务与度假均离不开飞行），两处指向同一结论。outweigh 类题目最忌骑墙，本文判断明确而无反复。先拆前提再算账的顺序值得借鉴。
+#appraise(ta:8, cc:8, lr:8, gra:7)[在任务回应方面，文章首尾立场一致：环保收益其实有限，代价却落在企业和个人身上。论证先拆解“少飞即更环保”的前提，指出以驾车替代飞行未必更低碳，且航班不因少数人取消而停飞；继而核算成本，说明长途商务与度假均离不开飞行。两处论证共同支撑篇首判断，回应了题目中 environmental benefits 与 disadvantages for individuals and businesses 两个方面。对 outweigh 类题目不作骑墙之论，判断自始至终明确。先拆前提再核算代价的推进次序尤为得宜，读者得以随作者步步逼出结论。
 
-  几处语法和搭配要收一收：
+在连贯与衔接方面，全文依“质疑前提—核算代价—收束结论”展开。Firstly 引出对替代出行排放的质疑，Indeed 强化“仅少数人退出”的事实，It's only when... 转入代价讨论，For starters、Even at the individual level、In other words 逐层压进，In summary 收束。衔接标记虽密，却与各层意思相合，段落推进紧凑有序，未见堆砌。
 
-  - flight reductions reaches a critical mass 主谓不一致，reductions 是复数，改 reach；同段的 long distance travels 表抽象概念，作 long-distance travel 更稳。
+在词汇运用方面，laudable、expediency、a tiny fraction of people、a critical mass、dubious at best、detrimental 等词使用得当；“its timeliness is essential for global business travels”一句以 timeliness 概括航空不可替代之处，表达凝练。可进一步积累以下替换表达：
 
-  - 结尾 their practical impact on business and individuals are detrimental 里 impact 是单数，改 is detrimental to individuals and businesses。
+- "limit their flights / give up flying" → cut back on air travel / fly less frequently / forgo air travel（forgo 后直接接名词）。
 
-  - While this is laudable to put the environment before one's own expediency 结构悬空，改 While it is laudable to put...；petrol saved in the plane's oil tank 用词不准，飞机烧的是 jet fuel，说 fuel saved 就够了。
+- "carbon emission" → carbon footprint / greenhouse gas emissions；"emit less carbon" → have a smaller carbon footprint。
 
-  环保话题可积累以下表达：
+- "dubious at best" → questionable at best / far from conclusive；"detrimental" → harmful / injurious，注意 be detrimental to 的搭配。
 
-  - limit their flights / give up flying → cut back on air travel / fly less frequently / forgo air travel（forgo 后直接接名词）。
+在语法多样性与准确性方面，While this is laudable to put... 的让步状语、it's not immediately clear that... 的主语从句，以及 only when... can we... 的倒装句，均展示了较好的句型储备。语法准确性尚有欠账：flight reductions reaches 主语为复数，应作 reach；their practical impact ... are detrimental 中 impact 为单数，应作 is detrimental to individuals and businesses；While this is laudable to put... 结构悬空，宜作 While it is laudable to put...；飞机燃用 jet fuel，petrol saved in the plane's oil tank 宜简作 fuel saved。以下句型可供仿写：
 
-  - carbon emission → carbon footprint / greenhouse gas emissions；emit less carbon 可换成 have a smaller carbon footprint。
+- It is not immediately clear that + 句子。例：It is not immediately clear that remote work reduces a company's carbon footprint.
 
-  - dubious at best → questionable at best / far from conclusive；detrimental → harmful / injurious，注意 be detrimental to 的搭配。
+- It is only when + 从句 + can we + 动词。例：It is only when a critical mass of people changes behaviour can we speak of a real environmental gain.
 
-  先拆前提再算账的层次清楚，主谓与用词调整后即可。]
+- While it is laudable to + 动词, + 主句。例：While it is laudable to cut back on flights, the environmental gain remains limited.
+
+层次既明，主谓与用词既正，本文即可与其论证相称。]
 
 
 ==== #awesome[科技]
@@ -96,25 +98,27 @@ With the advent of recent technologies such as 5G and AI, it seems almost inevit
 
   In conclusion, despite of the short term drawbacks, driverless vehicles offer long term, scalable benefits for the whole world. They will emerge from science fictions and become the prevailing technology of tomorrow.]
 
-#appraise(ta:7.5, cc:8, lr:7.5, gra:7)[立场鲜明：无人驾驶利大于弊，短期摩擦难挡长期收益。好处写了事故减少、拥堵缓解、人力升级，弊端写了算法安全、司机失业与成都出租车抗议，均落到具体场景。结尾以汽车取代马车作类比，outweigh 题应有的判断明确。以历史类比预测未来，手法值得借鉴。
+#appraise(ta:7.5, cc:8, lr:7.5, gra:7)[在任务回应方面，文章立场鲜明：无人驾驶利大于弊，短期摩擦难挡长期收益。好处写事故因消除人为错误而减少、拥堵因算法优化路线而缓解、驾驶人力转向更高端岗位；弊端写算法尚未成熟带来的安全隐患、司机失业及成都出租车司机的抗议。两方面均落实到具体场景，结尾以汽车取代马车作类比预测未来，outweigh 题所需的权衡判断明确。以历史类比收束全文的手法值得借鉴。须指出，论证基调略偏乐观：“which seems almost certain in a few years”对算法完善的预判过于笃定，而文中既承认事故仍见诸新闻，二者之间略有张力，宜以 more likely 或 may 一类留有余地的表述收束，方与所承认的现实相洽。
 
-  问题主要在语言精度，论证亦略偏乐观：
+在连贯与衔接方面，文章以 In my view 立论，主体先以 The advantages... are manifold 领起，依次用 Most importantly、Another benefit、Moreover 推进三项利好；继而 Nevertheless 转折，以 First and foremost、Even more controversial、However 引出弊端并回扣立场；In conclusion 总收。正反两段界限分明，段内列举有序，读者易于把握论证脉络。
 
-  - despite of the short term drawbacks 是错的，despite 后面不接 of，改 Despite the short-term drawbacks；short term / long term 作定语时要加连字符 short-term / long-term。
+在词汇运用方面，manifold、optimal routes、points of congestion、a large chunk of the human resource、scalable benefits、prevailing technology 等表达颇具书面色彩；“Just as the automobile replaced the horse coach”以具体意象承载观点，效果直观。但用词精度尚有不足，LR 未能更高：以下表达宜调整。可积累的替换与订正如下：
 
-  - 结尾 science fictions 指"科幻小说"这类作品时不可数，这里要表达"科幻场景"，说 science fiction 或 the realm of science fiction 更自然。
+- "driverless / self-driving" → autonomous vehicles / driverless transport（autonomous 更书面）。
 
-  - traffic jam will be greatly reduced 里 jam 可数且泛指，改 traffic jams 或 congestion；Auto driving induced accidents 作定语要连字符 auto-driving-induced accidents。
+- "human errors" → human error（泛指时不可数）/ mistakes behind the wheel；"be eliminated" → be eradicated / virtually eliminated。
 
-  科技话题的高频表达：
+- [订正] "traffic jam will be greatly reduced" 中 jam 可数且泛指，作 traffic jams 或 congestion；"despite of the short term drawbacks" 中 despite 不接 of，作 Despite the short-term drawbacks，short term / long term 作定语须加连字符；结尾 science fictions 表“科幻场景”宜作 science fiction 或 the realm of science fiction；"auto driving induced accidents" 作定语须作 auto-driving-induced accidents。
 
-  - driverless / self-driving → autonomous vehicles / driverless transport（autonomous 是更书面的说法）。
+在语法多样性与准确性方面，which seems almost certain in a few years given the current pace of development 所体现的定语补充，以及 Just as the automobile replaced the horse coach, the existing issues will be resolved in time 所构成的历史类比句，结构完整而表意自然。以下句型可供仿写：
 
-  - human errors → human error（泛指时不可数）/ mistakes behind the wheel；be eliminated → be eradicated / virtually eliminated。
+- The advantages of + 名词 are manifold. 例：The advantages of remote work are manifold, from saved commuting time to wider talent pools.
 
-  - a large chunk of the human resource → a substantial share of the workforce；scalable benefits → far-reaching / economy-wide gains。
+- Even more controversial is + 名词短语。例：Even more controversial is the displacement of experienced drivers by automated systems.
 
-  类比运用得当，清除语法错误并收敛乐观语气即可。]
+- Just as + 句子, + 句子。例：Just as the telephone replaced the telegram, self-driving cars may come to define the next era of transport.
+
+类比既运用得当，语法与用词既经订正，乐观语气亦稍作收敛，本文即可更上层楼。]
 
 ===== 线上会议利弊
 
@@ -137,25 +141,27 @@ On the other hand, there is another aspect which merits further consideration. U
 
 To recapitulate, as we weigh up the pros and cons of this recent innovation, I strongly believe that the prominent advantages outweigh the few disadvantages that I mentioned above. Still, precautions should be taken to identify the possible drawbacks in order to offset their converse effects on many workplaces.]
 
-#appraise(ta:7, cc:7.5, lr:5.5, gra:6)[结论明确——线上会议利大于弊，并补充“做好预案”的条件，问答扣合。主体一段写省钱省时、可请全球专家，一段写网络故障与同事关系疏远，COVID 一例也贴题。四段布局标准，结构站得住。最大问题在于拼写，错误成串会明显影响观感，须先整理字面。
+#appraise(ta:7, cc:7.5, lr:5.5, gra:6)[在任务回应方面，结论明确：线上会议利大于弊，并补充“做好预案”的条件，问答扣合。主体一段写省钱省时、可请全球专家，一段写网络故障与同事关系疏远，COVID-19 一例亦贴题。四段布局标准，利弊两侧均有落实，篇末明确表态，回应了 outweigh 之问。须指出，TR 得分偏低并非因缺项，而在若干例证与表述未臻严谨：“present companies and foundations”“famous and influencial persons”所指含混，COVID-19 一段推演“若无从沟通，企业所受冲击将更严重”属未加论证的假设，宜补一句具体依据或以事实相替，使论证更可凭据。
 
-  拼写错误较多，以下最为突出：
+在连贯与衔接方面，四段依“引入—利—弊—结论”推进，结构完整，CC 亦在合格之列。篇首 In this essay, I will count... and finally conclude 属考试作文的常见写法，虽无语法之失，却略嫌机械，若径入正题可以更简净。段内 However、Furthermore、On the other hand、Moreover、Still 等衔接词齐备，唯使用较密且多为并列叠加，层次区分不甚鲜明；在“利”“弊”两段内部，尚可借因果关系或让步关系替代单纯的递进，使推进更见起伏。此即 CC 未达更高档之由。
 
-  - wether → whether；conferrences → conferences；influencial → influential；techincal → technical；co-opeartion → cooperation。这类拼写错一处两处无妨，成串出现就读着费劲了。
+在词汇运用方面，cost-effective、detrimental social impact、cohesion 等词选用得当，能示书面语体。但本文词汇得分明显偏低，症结首先在一连串拼写错误：wether、conferrences、influencial、techincal、specifcally、co-opeartion、seemd、had not have 等错字连篇，字面已妨碍阅读；其次为搭配与语域，“converse effects”意指“负面影响”，应作 negative effects，present companies and foundations 欲言“如今的公司”，宜作 present-day companies 或 companies today，famous and influencial persons 中 persons 偏法律腔，用 people 或 figures 更自然。以下替换可资积累：
 
-  - this technology has seemd to be critical、If humans had not have this means 时态和虚拟语气都错了，改 has seemed / had not had；specifcally → specifically，结尾的 converse effects 是想说"负面影响"，用 negative effects 更准。
+- "meet face to face" → meet in person / in-person meetings；"online communication" → virtual meetings / remote collaboration。
 
-  - present companies and foundations 表意不明，想说"如今的公司"，用 present-day companies 或 companies today；famous and influencial persons 里 persons 偏法律腔，用 people 或 figures 更自然。
+- "cost enormous funds" → incur substantial costs；"less expense" → at a fraction of the cost。
 
-  办公话题的表达：
+- "detrimental social impact" → adverse effect on workplace relationships；"cohesion" → team cohesion / a sense of camaraderie。
 
-  - meet face to face → meet in person / in-person meetings；online communication → virtual meetings / remote collaboration。
+在语法多样性与准确性方面，篇末 If humans had not had this means of communication, there would have been... 意欲构成虚拟条件句，显示了复杂句意识；There is another aspect which merits further consideration 一句以定语从句引出补充论点，亦属稳妥。语法失准集中在一组错误：had not have 应作 had not had，has seemd 应作 has seemed，specifcally 应作 specifically，converse effects 应作 negative effects。以下句型可供仿写：
 
-  - cost enormous funds → incur substantial costs；less expense → at a fraction of the cost。
+- If + 主语 had not done..., there would have been... 例：If firms had not adopted remote tools, many would have struggled to continue operating.
 
-  - detrimental social impact → adverse effect on workplace relationships；cohesion → team cohesion / a sense of camaraderie。
+- There is another aspect which merits further consideration. 例：There is another cost which merits further consideration: the erosion of informal mentoring.
 
-  框架完整，拼写与虚拟语气补上后分数方可提升。]
+- There is no doubt that + 句子, provided that + 从句。例：There is no doubt that virtual meetings save time, provided that technical failures are anticipated.
+
+框架既完整，拼写与虚拟语气既补，本文分数方有提升之望。]
 
 
 ==== #awesome[社会生活]
@@ -185,25 +191,27 @@ These days, alternative medicine and treatments have become increasingly popular
 
   In conclusion, the popularity of alternative medicine as a complementary to mainstream treatments is a boon to people who need them, provided the associated risks be carefully examined.]
 
-#appraise(ta:8, cc:8, lr:8, gra:7.5)[题目问 positive or negative，本文答得有分寸：总体肯定，同时摆出风险，结论落在“作为主流治疗的补充、前提是审清风险”。正面写拔罐与舒缓疗法，反面写牛尿与乔布斯拒医，均落实到具体人事，颇具说服力。结尾不作绝对判断，态度稳健——这种先肯定再留但书的收法，适合 positive/negative 题借鉴。
+#appraise(ta:8, cc:8, lr:8, gra:7.5)[在任务回应方面，题目问 positive or negative，本文答得有分寸：总体肯定，同时摆出风险，结论落在“作为主流治疗的补充，前提是审清风险”。正面写拔罐改善循环、舒缓疗法尊重患者意愿，反面写牛尿疗效可疑与乔布斯拒医的个案，均落实到具体人事，颇具说服力。结尾不作绝对判断，态度稳健。先肯定再留但书的收法，适合 positive/negative 题借鉴。
 
-  精确性问题主要在冠词和搭配：
+在连贯与衔接方面，文章依“引入—正面—反面—结论”展开。段首 Alternative medicine... often provide 与 On another note 并列两项利好；Of course 转入风险，A case in point 与 A much more unfortunate example 分别引出牛尿与乔布斯，例证层次分明；In conclusion 以 provided 条件句收束。过渡自然，正反两段比重相当，结构均衡。
 
-  - 结尾 as a complementary to mainstream treatments 词性错了，complementary 是形容词，改 as a complement to mainstream treatments。
+在词汇运用方面，inexpensive and accessible、palliative care、prognosis、efficacy is quite dubious、a boon 等词使用得体，句中“shed a different light on how to approach certain health issues”以表达方式点出疗法观念之变，语言颇具表现力。可积累以下替换表达：
 
-  - Cupping effectively enhances the blood circulation and relaxes fascias：泛指时 blood circulation 不加 the；fascias 作不可数的"筋膜"讲，用 fascia 更自然。
+- "alternative medicine / treatments" → complementary medicine / holistic approaches（强调“补充”而非“替代”时用前者）。
 
-  - provided the associated risks be carefully examined 里 provided 引导条件从句，用陈述语气 provided the associated risks are carefully examined 即可，be 显得生硬。
+- "inexpensive and accessible" → affordable and readily available；"shed a different light on" → offer a fresh perspective on。
 
-  医疗话题的说法：
+- "dubious efficacy" → unproven effectiveness / little scientific backing；snake oil 属口语，正式文章可说 unproven remedies / quack treatments。
 
-  - alternative medicine / treatments → complementary medicine / holistic approaches（强调"补充"而非"替代"时用前者）。
+在语法多样性与准确性方面，That's why it's adopted worldwide 以因果句承接收束，provided the associated risks be carefully examined 则尝试条件句，句子结构尚属完整。语法症结在冠词、词性与语气：as a complementary to 中 complementary 为形容词，此处须作 as a complement to；blood circulation 泛指时不加 the；fascias 表“筋膜”这一不可数概念时作 fascia；provided 引导的条件从句宜用陈述语气 provided the associated risks are carefully examined。以下句型可供仿写：
 
-  - inexpensive and accessible → affordable and readily available；shed a different light on → offer a fresh perspective on。
+- That's why + 句子。例：That's why such therapies are widely practised outside formal medical settings.
 
-  - dubious efficacy → unproven effectiveness / little scientific backing；snake oil 是口语，正式文章可说 unproven remedies / quack treatments。
+- Provided + 从句, + 主句。例：Provided the risks are carefully assessed, these treatments can complement conventional care.
 
-  分寸把握得当，冠词与词性补齐后即可巩固现有评分。]
+- While + 从句, + 主句 + as a complement to + 名词。例：While conventional medicine remains essential, herbal remedies can serve as a complement to it.
+
+分寸既把握得当，冠词与词性既补齐，本文即可巩固现有评分区间。]
 
 ===== 老龄化社会的利弊
 
@@ -230,25 +238,27 @@ These days, alternative medicine and treatments have become increasingly popular
 
   To conclude, while an aging population may bring about some specific benefits, the overall impact on society is manifestly negative.]
 
-#appraise(ta:8, cc:8, lr:7.5, gra:7)[题目要求判断利弊孰大，本文立场清楚：老龄化总体弊大于利。让步段承认低犯罪率与“银发经济”（医疗、保险、旅游），反驳段以养老金负担、消费低迷、创新乏力回应，并以独生子女政策下的养老问题作例。利弊两边均有实质展开，outweigh 所需的权衡到位。让步段先予肯定再作反驳，节奏值得借鉴。
+#appraise(ta:8, cc:8, lr:7.5, gra:7)[在任务回应方面，题目要求判断利弊孰大，本文立场清楚：老龄化总体弊大于利。让步段承认低犯罪率与“银发经济”（医疗、保险、旅游），反驳段以养老金负担、消费低迷与创新乏力回应，并以独生子女政策下的养老问题作例。利弊两边均有实质展开，outweigh 所需的权衡到位。让步段先予肯定再作反驳，节奏值得借鉴。
 
-  精确性和搭配上有几处：
+在连贯与衔接方面，文章依“让步—反驳—结论”布局。首段 Although there are certain advantages... I contend that... 已定下先抑后扬的走向；第二段 For example、Moreover、Not only... but... 铺陈利好；第三段 However 陡转，Firstly、Worse、Last but not least 逐条累加弊端；To conclude 总结。正反两段界线分明，段内多用列举与递进，衔接清楚，读者能顺次跟随作者的权衡过程。
 
-  - the pension for the old are in effect paid by the young：主语 pension 是单数，改 is in effect paid by the young。
+在词汇运用方面，life expectancy、social security、the silver hair economy、a case in point、a heavy burden on the working generation、stagnant economy、industrial strength 等表达贴合话题，选词较为稳健。LR 得分略低，主要囿于若干搭配失当，以下替换可作积累：
 
-  - an aging citizenship 里的 citizenship 是"公民身份"，这里要的是"老年群体/人口"，用 an aging population 或 the elderly。
+- "ageing / aging population" → an elderly population / a graying population（英式拼写用 ageing）。
 
-  - not enough young talents to make the initiative：talent 表"人才"泛指时不可数，用 young talent；make the initiative 搭配生硬，改 drive innovation 或 take the lead。
+- "life expectancy" → longevity；"reach new highs" → hit record levels / climb steadily。
 
-  社会话题可使用以下地道表达：
+- "pension burden" → strain on public finances / pressure on the working-age population；"stagnant economy" → sluggish growth / economic stagnation。
 
-  - ageing / aging population → an elderly population / a graying population（英式拼写用 ageing）。
+在语法多样性与准确性方面，Not only will sectors like healthcare... flourish, but... 的倒装句，以及 To conclude, while an aging population may bring about... 的让步收束句，均属结构完整、表意自然的复杂表达。数处语法与搭配须订正：the pension for the old are in effect paid by the young 中主语 pension 为单数，应作 is in effect paid by the young；an aging citizenship 中 citizenship 指“公民身份”，此处应为 an aging population 或 the elderly；not enough young talents to make the initiative 中 talent 表“人才”泛指时不可数，作 young talent，make the initiative 搭配生硬，改 drive innovation 或 take the lead。以下句型可供仿写：
 
-  - life expectancy → longevity；reach new highs → hit record levels / climb steadily。
+- Not only + 助动词 + 主语 + 动词, but + 主语 + 动词... 例：Not only will an ageing population strain pensions, but it will also reshape the labour market.
 
-  - pension burden → strain on public finances / pressure on the working-age population；stagnant economy → sluggish growth / economic stagnation。
+- To conclude, while + 从句, + 主句。例：To conclude, while longer lives bring certain benefits, their overall impact on public finances is concerning.
 
-  权衡到位，主谓与搭配调整后即可。]
+- 主语 + be + in effect + 过去分词 + by + 名词。例：The cost of pensions is in effect borne by the working population.
+
+倒装与让步既运用得当，主谓与搭配既经订正，语言即可与论证相称。]
 
 
 ===== 对待风险的态度
@@ -277,27 +287,27 @@ However, taking the necessary risks does not mean outright gambling. Some people
 
 In conclusion, although risk aversion is understandable, people should really embrace risk when necessary to take advantage of one's circumstances, while carefully keeping the negative sides under control.]
 
-#appraise(ta:8, cc:8, lr:8.5, gra:7)[outweigh 类题目最忌骑墙，本文立场干脆：谨慎固然明智，但利远大于弊，且全文未变。论证层次尤其出色——先以"过马路也可能被车撞"说明风险无处不在，再用自己辞去产品经理转做 AI 工程的亲身经历坐实"冒险带来回报"，随后以疫情期间疫苗犹豫反证回避风险同样有代价，最后用"冒险不等于赌博"补上限制条件，既守立场又显分寸。这种"立论—例证—让步—收束"的推进，值得整段借鉴。
+#appraise(ta:8, cc:8, lr:8.5, gra:7)[在任务回应方面，立场干脆：谨慎固然明智，但利远大于弊，且全文未变。论证层次尤其出色：先以“过马路也可能被车撞”说明风险无处不在，再以辞去产品经理、转做 AI 工程的亲身经历坐实冒险带来回报，继以疫情期间对 mRNA 疫苗的犹豫反证回避风险同样有代价，最后以“冒险不等于赌博”补上限制条件，既守立场又显分寸。“立论—例证—让步—收束”的推进，值得整段借鉴。
 
-  精确性与搭配上有几处可订正：
+在连贯与衔接方面，文章依上述四层依次展开，段内 Just as... so, too... 将类比与自身经历相接，I still remember... 与 As another example 引出两个例证，However 转入限制条件，In conclusion 总收。各层次之间多用举例与转折标示，读者可顺次跟随论证由普遍道理落到个人经历、再回到原则界定，脉络清晰而均衡。
 
-  - "a non-zero probability of being run over by the proverbial street bus" 表述偏绕，可简化为 a small but real chance of being knocked down every time we cross a road。
+在词汇运用方面，ambivalent、inherent、a non-zero probability、harrowing apprehension、switching gears、outright gambling、a recipe for ruin、risk aversion 等词语丰富而贴切，risk 一词的语义场铺展得法。可积累以下替换表达：
 
-  - "the sense of harrowing apprehension" 语义重复，harrowing 已含强烈恐惧，改 a sense of apprehension 或 intense anxiety 即可。
+- "take risks" → take calculated risks / venture into the unknown；"risk aversion" → a cautious outlook / reluctance to take chances。
 
-  - "embrace risk when necessary to take advantage of one's circumstances" 中 take advantage of 常含贬义（利用他人），改 make the most of opportunities；"COVID19" 规范写法为 COVID-19。
+- "weigh risks against rewards" → assess the potential gains and losses；"keep the downside in check" → limit the potential damage。
 
-  风险话题的表达可积累如下：
+- "reckless trading" → speculative betting / imprudent investment；"a recipe for ruin" → a path to financial disaster。
 
-  - take risks → take calculated risks / venture into the unknown；risk aversion → a cautious outlook / reluctance to take chances。
+在语法多样性与准确性方面，Just as there is a non-zero probability of being run over..., so, too, will risk accompany... 一句以倒装与类比相合，结构颇有张力；Perhaps many more lives could have been saved if... 则为虚拟条件句，句型储备可观。几处表达失当须订正：“a non-zero probability of being run over by the proverbial street bus”语义虽明而表述偏绕，可简化为 a small but real chance of being knocked down every time we cross a road；“the sense of harrowing apprehension”语义重复，harrowing 已含强烈恐惧，作 a sense of apprehension 或 intense anxiety 即可；“take advantage of one's circumstances”中 take advantage of 常含贬义，宜作 make the most of opportunities；COVID19 规范写法为 COVID-19。以下句型可供仿写：
 
-  - weigh risks against rewards → assess the potential gains and losses；keep the downside in check → limit the potential damage。
+- Just as + 句子, so, too, will + 主语 + 动词。例：Just as any investment carries uncertainty, so, too, will a career change involve risk.
 
-  - reckless trading → speculative betting / imprudent investment；a recipe for ruin → a path to financial disaster。
+- Perhaps + 主语 + could have been + 过去分词 + if + 主语 had done... 例：Perhaps more employees could have been retained if the firm had embraced remote work earlier.
 
-  论证已相当老练，词汇亦有亮点，把上述搭配订正后即可稳居高分档。
+- There is a small but real chance of + 动名词，表风险。例：There is a small but real chance of disruption even in well-planned projects.
 
-]
+类比与虚拟语气既是长处，表达既经收敛，本文即可与其立论相称。]
 
 ==== #awesome[城市化与全球化]
 
@@ -326,25 +336,27 @@ In conclusion, although risk aversion is understandable, people should really em
 
   To conclude, there are many opportunities to exploit from a global food supply chain. But care must be taken to mitigate the impact of global integration on the domestic economy.]
 
-#appraise(ta:8, cc:8, lr:8, gra:7)[问 positive or negative，本文未简单站队，而是得出“欢迎选择、同时防范风险”的辩证结论。好处写消费者选择增多、价格下降与出口国的比较优势，坏处写本土产业受冲击、失业与粮食安全。泰国榴莲、智利车厘子、法国奶酪、巴西牛肉的铺陈具体，供应链安全又呼应现实关切，论证有层次。将商品逐一列出，比笼统地说外国产品更为生动，这一手法值得借鉴。
+#appraise(ta:8, cc:8, lr:8, gra:7)[在任务回应方面，问 positive or negative，本文未简单站队，而是得出“欢迎选择，同时防范风险”的辩证结论。好处写消费者选择增多、价格下降与出口国的比较优势，坏处写本土产业受冲击、失业及粮食安全。泰国榴莲、智利车厘子、法国奶酪、巴西牛肉的铺陈具体，供应链安全又呼应现实关切，论证有层次。将商品逐一列出，比笼统地说外国产品更为生动，这一手法值得借鉴。
 
-  精确性和结构上的问题：
+在连贯与衔接方面，文章以 While I welcome... there are also some reasons for concern 立起辩证基调，主体先以 From the perspective of the consumers 领起利好，Moreover 补出出口国视角；继而 However 转入反面，From their standpoint、If unchecked、Another concern 逐层推进；To conclude、But 收束并留防范之意。正反两段边界清楚，段内由消费者而出口国、由产业冲击而供应链安全，视角转换有序。
 
-  - globalization in food product brings many benefits：product 可数且这里泛指，改 food products 或 the global food trade。
+在词汇运用方面，bedazzled、an array of choices、leveraging on their competitive advantage、a rosy picture of plentiful prosperity、come at the expense of、to say nothing of、mitigate the impact 等表达颇具笔力，商品铺陈与抽象论述相映成趣。可积累以下替换表达：
 
-  - leveraging on their competitive advantage：leverage 作"利用"是及物动词，不加 on，改 leveraging their competitive advantage。
+- "a variety of foreign food products" → an array of imported foods / a wide selection of overseas produce。
 
-  - whole domestic sectors could be wiped out 与后文 staple food cannot depend too much on foreign import 之间缺个过渡，后者前加 in particular 或 more importantly，层次更清楚。
+- "comparative / competitive advantage" → a natural advantage / specialization；"benefit by leveraging" → capitalize on / make the most of。
 
-  经济话题可作如下表达：
+- "supply chain security" → food security / resilience of the food supply；"wiped out" → driven out of business / displaced。
 
-  - a variety of foreign food products → an array of imported foods / a wide selection of overseas produce。
+在语法多样性与准确性方面，from Thailand durians to Chilean cherries... from French cheese to Brazilian beef... not to mention... 的排比铺陈，以及 an issue made all the more pressing by current dynamics... 的过去分词后置定语，均属结构完整而富有表现力的写法。数处语法与搭配须订正：globalization in food product 中 product 可数且泛指，应作 food products 或 the global food trade；leveraging on 中 leverage 作“利用”为及物动词，不加 on；whole domestic sectors could be wiped out 与 staple food cannot depend too much on foreign import 之间宜补 in particular 以明层次。以下句型可供仿写：
 
-  - comparative / competitive advantage → a natural advantage / specialization；benefit by leveraging → capitalize on / make the most of。
+- From X to Y, from A to B, not to mention... 例：From tropical fruit to temperate wine, from dairy to grain, not to mention the countless specialties one cannot name.
 
-  - supply chain security → food security / resilience of the food supply；wiped out → driven out of business / displaced。
+- 过去分词短语作后置定语：an issue made all the more pressing by... 例：An issue made all the more pressing by supply-chain disruptions is food security.
 
-  具体例子是文章的支撑，冠词、搭配与过渡补足后即可。]
+- While there are clear benefits, + 名词 + cannot depend too much on + 名词。例：While imported goods widen choice, a country cannot depend too much on foreign suppliers for staple food.
+
+具体例子既是文章支撑，冠词、搭配与过渡补足后即可。]
 
 ===== 城市化的利弊
 
@@ -371,25 +383,27 @@ This is not to say, however, that urbanization is perfect. Perhaps most noticeab
 
 In conclusion, while some problems remain, I believe urbanization is a net positive for many countries with a large rural population.]
 
-#appraise(ta:8, cc:8, lr:8, gra:7.5)[问 positive or negative，本文立场明确——总体利大于弊，同时不回避代价，结论落在"净收益"。好处从城市设施、教育与医疗、制造业劳动力、服务业基础四个层面铺开，最后一句把生活水平与经济基础一并收拢，层次清楚；坏处一段兼顾城市病与乡村凋敝，"ghost villages with only old people and a few toddlers"这一笔具体可感，比空谈乡村衰败有力得多。收尾以"规划与有序迁移"给出出路，未流于绝对。
+#appraise(ta:8, cc:8, lr:8, gra:7.5)[在任务回应方面，问 positive or negative，本文立场明确：总体利大于弊，同时不回避代价，结论落在“净收益”。好处从城市设施、教育与医疗、制造业劳动力、服务业基础四个层面铺开，末句把生活水平与经济基础一并收拢；坏处一段兼顾城市病与乡村凋敝，“ghost villages with only old people and a few toddlers”一笔具体可感，比空谈乡村衰败有力得多。收尾以“规划与有序迁移”给出出路，未流于绝对。
 
-  精确性上有几处需订正：
+在连贯与衔接方面，文章以 In my view 亮明立场，主体先以 Moving to the cities has a lot of benefits 领起，For example、There are also、On the other hand、Last but not least、In short 逐层铺陈；继而 This is not to say, however... 转折，Perhaps most noticeable、As for the rural villages、Nevertheless 依次推进；In conclusion 总收。正反两段对称而不僵直，段内列举与收束兼备，脉络分明。
 
-  - "a largely positive development, though not without some drawbacks also" 句末 also 多余，改 though not without some drawbacks 即可；"corner stone"应合写为 cornerstone。
+在词汇运用方面，museums, art galleries, tennis courts, and beauty salons 的具体铺陈、a corner stone for economic growth、a key enabler、symptons of jammed traffic、lifeless ghost villages、a net positive 等词语选貼切话题，画面感与概括力兼具。可积累以下替换表达：
 
-  - "with symptons of jammed traffic, high real estate prices, and air polution" 两处拼写有误，应为 symptoms、pollution。
+- "rural-to-urban migration" → the drift to the cities / urban influx；"the countryside is depopulating" → rural areas are being drained of young people。
 
-  - "the influx of working age labor" 作定语需连字符，改 working-age labour；"a boosting economy"搭配不自然，改 a booming economy 或 economic growth。
+- "urban amenities" → public amenities / civic facilities；"a higher standard of living" → a better quality of life。
 
-  城市话题的表达可积累如下：
+- "over-population" → overcrowding / population pressure；"ghost villages" → depopulated villages / shrinking rural communities。
 
-  - rural-to-urban migration → the drift to the cities / urban influx；the countryside is depopulating → rural areas are being drained of young people。
+在语法多样性与准确性方面，while at the same time creating the demographic base for a boosting economy 的状语结构，以及 what is left are lifeless ghost villages 的主语从句，均展示了较好的句型意识。数处拼写与搭配须订正：句末 though not without some drawbacks also 中 also 多余；corner stone 应合写为 cornerstone；symptons、polution 应作 symptoms、pollution；working age labor 作定语须加连字符并统一拼法，作 working-age labour；a boosting economy 搭配不自然，宜作 a booming economy。以下句型可供仿写：
 
-  - urban amenities → public amenities / civic facilities；a higher standard of living → a better quality of life。
+- What is left + be + 名词短语。例：What is left in many villages are elderly residents and a handful of children.
 
-  - over-population → overcrowding / population pressure；ghost villages → depopulated villages / shrinking rural communities。
+- While + 从句, 主句 + at the same time + 现在分词。例：While migration fills urban jobs, it drains rural areas, at the same time creating an ageing population in the countryside.
 
-  立论与结构都已到位，把拼写与几处搭配订正后，语言即可与内容相称。]
+- 主语 + be not without + 名词短语，表让步。例：The trend is not without its drawbacks, yet its overall contribution to growth is clear.
+
+立论与结构既已到位，拼写与搭配既经订正，语言即可与内容相称。]
 
 ==== #awesome[教育]
 
@@ -418,25 +432,27 @@ Too often, children are told that if they work hard enough, they can achieve any
 
   In conclusion, the advantages of the "work hard and win" conviction are in reality often shadowed by the unintended negative effects on children's psyche, and perhaps a healthier attitude towards this message, or any message indeed, would be to take it with a grain of salt.]
 
-#appraise(ta:8, cc:8, lr:8.5, gra:7.5)[纯利弊题，本文把“努力就能成功”的利弊写透：好处是激励孩子自立、敢于尝试，坏处是把这句话当真后，一旦失败便自我怀疑乃至抑郁。Jack Ma 的例子与 The world is your oyster 等俗语贴切，语言在全书里较为出色。结尾提出 take it with a grain of salt，态度有分寸——励志话题最忌写成空洞的鼓动，本文的分寸感值得借鉴。
+#appraise(ta:8, cc:8, lr:8.5, gra:7.5)[在任务回应方面，纯利弊题，本文把“努力就能成功”的利弊写透：好处是激励孩子自立、敢于尝试，坏处是把这句话当真后，一旦失败便自我怀疑乃至抑郁。Jack Ma 的例子与 The world is your oyster 等俗语贴切，语言在全书里较为出色。结尾提出 take it with a grain of salt，态度有分寸。励志话题最忌写成空洞的鼓动，本文的分寸感值得借鉴。
 
-  精确性问题不多，以下三处需留意：
+在连贯与衔接方面，文章以 While this belief motivates... it sometimes also sheds... 立起两面；主体先以 There is no denying that 领起利好，引俗语、举 Jack Ma；继而 On the other hand 转入弊端，以 Indeed、not knowing that 深化因果；In conclusion 总收并落到建议。正反两段意脉连贯，例证与道理交替推进，层次清楚。
 
-  - the ethics of hard working 应是 the work ethic / the ethics of hard work；hard working 作定语要加连字符 hard-working，但这里名词搭配更自然的是 work ethic。
+在词汇运用方面，mind liberating、galvanizing generations of children to action、adages、instilling the ethics of hard working、susceptible、lapse into self-doubt、a recipe for ruin 一类词语豊富而有表现力，俗语与例证相生，语言水准较高。可积累以下替换表达：
 
-  - many of them lapse into self-doubt, even depression：depression 前无冠词但和 self-doubt 并列，读着略突兀，改 even into depression 更顺。
+- "achieve anything if they try hard" → succeed through sheer effort / reach any goal with enough determination。
 
-  - only to sulk over not having achieved it 里 it 指代前文的 goals（复数），应改 them。
+- "mind liberating" → liberating / empowering；"galvanizing ... to action" → spurring ... into action / motivating。
 
-  语言较为出色，词汇可相应提升：
+- "self-doubt" → a sense of inadequacy / low self-esteem；"take it with a grain of salt" → treat it with a pinch of salt（英式说法）。
 
-  - achieve anything if they try hard → succeed through sheer effort / reach any goal with enough determination。
+在语法多样性与准确性方面，Have I not worked hard enough, they ask themselves remorsefully 以反问插入叙述，句式别致；only to sulk over not having achieved it 的不定式结果状语亦见句型意识。三处语法须订正：the ethics of hard working 宜作 the work ethic 或 the ethics of hard work；lapse into self-doubt, even depression 中改作 even into depression 更顺；achieved it 中 it 指代前文 goals，应作 them。以下句型可供仿写：
 
-  - mind liberating → liberating / empowering；galvanizing ... to action → spurring ... into action / motivating。
+- Only to + 动词，表示出乎意料的结果。例：Many set unrealistic targets in youth, only to feel disappointed in later life.
 
-  - self-doubt → a sense of inadequacy / low self-esteem；take it with a grain of salt → treat it with a pinch of salt（英式说法）。
+- 反问插入叙述：Have I not done enough, they ask themselves. 例：Have I not tried hard enough, students often wonder when results disappoint.
 
-  分寸与语言兼具，三处小语法补上后即可达到相应档次。]
+- The ethics of + 名词短语，引出观念辨析。例：The ethics of hard work alone cannot explain why some people succeed and others do not.
+
+分寸与语言兼具，三处小语法补上后即可达到相应档次。]
 
 ===== 电脑辅助学习
 
@@ -459,25 +475,27 @@ On the downside, there are occasions where information stored digitally can be d
 
 In conclusion, although there are potential disadvantages, they are outweighed by the positives.]
 
-#appraise(ta:7, cc:7.5, lr:7.5, gra:7)[题目只问 advantages and disadvantages，本文两方面均覆盖：好处是作业易于保存携带、在线资料照顾不同学习风格，坏处是数据易丢失、易抄袭，并以查重软件回应抄袭问题。段落工整，例子具体。但结尾出现 outweighed，题目并未要求权衡；作为纯利弊题此句不算错误，只是并无必要，整体语言亦偏平稳而少亮点。动笔前先确认题目是否要求 outweigh，是本文给考生的提醒。
+#appraise(ta:7, cc:7.5, lr:7.5, gra:7)[在任务回应方面，题目只问 advantages and disadvantages，本文两方面均覆盖：好处是作业易于保存携带、在线资料照顾不同学习风格，坏处是数据易丢失、易抄袭，并以查重软件回应抄袭问题。段落工整，例子具体。须指出，TR 偏低并非因漏答，而在结尾出现 outweighed，题目并未要求权衡；作为纯利弊题此句不算错误，只是并无必要，整体语言亦偏平稳而少亮点。动笔前先确认题目是否要求 outweigh，是本文给考生的提醒。
 
-  精确性与结构问题如下：
+在连贯与衔接方面，四段依“引入—利—弊—结论”推进。篇首 Advancements in technology... 引出话题，Beginning with the positive points 领起利好段，段内 Before the arrival of computers... now... 以今昔对照展开，In addition、For example 续进；On the other hand 转入弊端，There is also、However 再推进；In conclusion 收尾。层次分明，衔接词使用得当，CC 在合格之列。惜乎篇首 this is mostly beneficial, there are also some negative aspects that will also be considered 中两个 also 并用，略显重复，若作 there are also some drawbacks to consider 更简净。
 
-  - 结尾 outweighed by the positives 是权衡判断，题目只要求列举利弊，改成 both sides should be weighed 或干脆收在客观总结上更贴题。
+在词汇运用方面，coursework、a multimedia educational environment、cater for a wider range of learning styles、deleted, overwritten or corrupted、garnered from the Internet、pinpoint the source 等词贴合科技与学习话题。LR 偏低，主要症结在重复与用词失当：前句已言 engage a wider range of students，后句 cater for a wider range of learning styles 复用 a wider range，后者宜作 a broader group of students；garner 偏“收集、贮藏”，用于抄袭语境不自然，改 copied from online sources 或 lifted from the web。以下替换可资积累：
 
-  - cater for a wider range of learning styles 前一句已出现 engage a wider range of students，a wider range 重复，后者换成 a broader group of students。
+- "study aids" → learning tools / digital study resources。
 
-  - garnered from the Internet 里 garner 偏"收集、贮藏"，用在抄袭语境不自然，改 copied from online sources 或 lifted from the web。
+- "stored on a flash drive" → saved on a USB stick / in the cloud；"deleted, overwritten or corrupted" → lost, corrupted or compromised。
 
-  科技与学习话题的表达：
+- "passed off as the students own work" → presented as one's own work / plagiarized；"pinpoint the source" → trace the origin / detect the source。
 
-  - study aids → learning tools / digital study resources。
+在语法多样性与准确性方面，allowing for a multimedia educational environment 与 making plagiarism a potential issue 两处分词结构表意自然，显示了句型运用能力。但 GRA 偏低：结尾 outweighed by the positives 属权衡判断，题目只要求列举利弊，宜改 both sides should be weighed 或收在客观总结上；文中 the students own work 亦缺所有格撇号，应作 the student's own work。以下句型可供仿写：
 
-  - stored on a flash drive → saved on a USB stick / in the cloud；deleted, overwritten or corrupted → lost, corrupted or compromised。
+- Before the arrival of X, Y used to..., whereas now Z can... 例：Before the arrival of smartphones, students relied on printed notes; now materials can be stored in the cloud.
 
-  - passed off as the students own work → presented as one's own work / plagiarized；pinpoint the source → trace the origin / detect the source。
+- 现在分词短语作结果状语：..., allowing for / making... 例：Digital tools give access to vast resources, allowing for a more flexible learning environment.
 
-  审题的提醒值得留意，结尾判断与用词调整后即可。]
+- 主语 + should be weighed against + 名词，表客观权衡。例：The convenience of online materials should be weighed against the risk of distraction.
+
+题目既只问利弊，收尾与所有格既经订正，表达即可与题意相合。]
 
 
 ==== #awesome[媒体]
@@ -503,22 +521,24 @@ However, it is suggested that the physical risk of allowing primary offspring to
 
 In conclusion, despite the potential drawbacks of learning about animals and floras, the benefits of involving young toddlers in discovering about the environment still outweigh the downside.]
 
-#appraise(ta:7, cc:7.5, lr:6, gra:6.5)[题目要求判断利弊孰大，本文立场明确：在监管到位的前提下利大于弊。好处写亲近自然、培养珍惜食物的意识，坏处写动物携带病毒及攻击风险，并以“中国每年 300 起动物伤人”的数据和墨尔本学校的课程为例。两方面均有落实，以数据支撑观点值得借鉴。但语言问题较集中，用词与句法拖累了分数。
+#appraise(ta:7, cc:7.5, lr:6, gra:6.5)[在任务回应方面，题目要求判断利弊孰大，本文立场明确：在监管到位的前提下利大于弊。好处写亲近自然、培养珍惜食物的意识，坏处写动物携带病毒及攻击风险，并以“中国每年 300 起动物伤人”的数据和墨尔本学校的课程为例。两方面均有落实，以数据支撑观点值得借鉴。但 TR 得分偏低，症结在对象偏移：开头 Toddlers 指“学步幼儿”，题目说的是 primary children，全文 toddlers、primary offspring、young kids 混用，所论对象与题目未合，宜统一为 primary school children / pupils，立论方为贴切。
 
-  精确性和结构上的问题：
+在连贯与衔接方面，四段依“引入—利—弊—结论”推进。Although there are downsides... 先立权衡之意；主体以 The main advantage...、In addition、For instance、Hence 铺陈利好，However、One of the root disadvantages、To elaborate、According to... 引出弊端；In conclusion 总收。段内例证与因果标示齐备，只是 CC 仍未达更高档，原因在于若干句式冗赘打断了推进：due to the fragility of children's immune systems, they are too vulnerable 以逗号粘连两句，not to even mention 亦不合习惯，读来阻滞，宜改分号或拆句，并作 not to mention。
 
-  - 开头 It is advised that toddlers should learn... 里的 toddlers 是"学步幼儿"，题目说的是 primary children，用词不当，全文的 toddlers、primary offspring、young kids 应统一成 primary school children / pupils。
+在词汇运用方面，enhance their understanding of the environment、nurture food、potentially harmful effects、the fragility of children's immune systems 等词尚能表意。但 LR 得分明显偏低，问题集中在用词不当与搭配生硬：toddlers 不合题意；learning about animals and floras 中 flora 为集合名词、不可数，且与 animals 并列时说 animals and plants 更自然；discovering about the environment 中 discover 为及物动词，改 exploring the environment；a targeted curriculum to supporting 中 to 作不定式，应接动词原形 support。以下话题词汇可资调整：
 
-  - learning about animals and floras 里 flora 是集合名词、不可数，且和 animals 搭配时说 animals and plants 更自然；discovering about the environment 的 discover 是及物动词，改 exploring the environment。
+- "grow vegetables and keep animals" → cultivate vegetables and raise livestock / keep small farm animals。
 
-  - due to the fragility of children's immune systems, they are too vulnerable 是逗号粘连两个句子，改成分号或拆句；not to even mention 应是 not to mention。
+- "enhance their understanding of the environment" → foster environmental awareness / develop a connection with nature。
 
-  话题词汇可调整如下：
+- "physical risk" → safety hazards / the risk of injury；"hidden virus" → pathogens / zoonotic diseases（人畜共患病更准确）。
 
-  - grow vegetables and keep animals → cultivate vegetables and raise livestock / keep small farm animals。
+在语法多样性与准确性方面，Only when children realize... can they stop wasting food 的倒装句，以及 although 引导的让步状语，均见复杂句意识。语法失分除逗号粘连外，还有 to supporting 的不定式形式之误及 not to even mention 的搭配之误：due to the fragility of children's immune systems, they are too vulnerable 应拆句或用分号；not to even mention 应作 not to mention；to supporting 应作 to support；animals and floras 应作 animals and plants；discovering about the environment 应作 exploring the environment。以下句型可供仿写：
 
-  - enhance their understanding of the environment → foster environmental awareness / develop a connection with nature。
+- Only when + 从句 + can + 主语 + 动词。例：Only when children see where food comes from can they value it.
 
-  - physical risk → safety hazards / the risk of injury；hidden virus → pathogens / zoonotic diseases（人畜共患病更准确）。
+- not to mention + 名词短语，作递进补充。例：Farm visits teach children about crops, not to mention the value of physical work.
 
-  以数据支撑观点可资借鉴，用词与句法补上后分数当可提升。]
+- although + 从句, + 主句，表让步。例：Although farm work can be physically demanding, it gives children a lasting respect for food.
+
+以数据支撑观点可资借鉴，用词与句法既补，分数当可提升。]

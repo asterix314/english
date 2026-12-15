@@ -2,9 +2,11 @@
 #import "../utils.typ": *
 #import "../charts.typ": *
 
+
 #show: chapter.with(
   title: [小作文真题库],
-  abstract: [真实的考场到底爱考哪些图？这一附录从近年的真题池里选出50道学术类小作文，按考试日期倒序排好，题目和图表一并给出。开头先用数据说清七类图形的分布——哪些是常客，哪些只是偶尔露面——再往下就是你用来练手、计时、对照的真题。没有玄机，练就是了。],
+  abstract: [
+    真实的考场到底爱考哪些图？这一附录从近年的真题池里选出50道学术类小作文，按考试日期倒序排好，题目和图表一并给出。开头先用数据说清七类图形的分布——哪些是常客，哪些只是偶尔露面——再往下就是你用来练手、计时、对照的真题。没有玄机，练就是了。],
 )
 
 #set figure(placement: auto)
@@ -51,7 +53,7 @@
 )<小作文年度题型>
 
 
-== 真题列表
+== 真题50
 
 下面这50道题，是从上述148道近年真题抽取出来的。我们没有人为均衡各类题型，而是*按真题池自身的分布配额抽样*。其中柱状图15道、表格10道、曲线图9道，恰好也是前三名；地图与流程图各3～5道，与它们在真实考场里的稀有度一致。题目按考试日期倒序排列。其中2026年32道、2025年14道、更早4道。
 
@@ -63,7 +65,7 @@
 ]
 
   #figure(
-    image("../images/新西兰各年龄段休闲活动时间.png", width: 82%),
+    image("../images/新西兰各年龄段休闲活动时间.png", width: 70%),
     caption: [新西兰各年龄段休闲活动时间],
   )<新西兰各年龄段休闲活动时间>
 
@@ -83,7 +85,7 @@
 ]
 
   #figure(
-    image("../images/四国预期寿命.png", width: 80%),
+    image("../images/四国预期寿命.png", width: 86%),
     caption: [四国预期寿命],
   )<四国预期寿命>
 
@@ -137,7 +139,7 @@
 ]
 
   #figure(
-    image("../images/工程公司毕业生学历.png", width: 70%),
+    image("../images/工程公司毕业生学历.png", width: 86%),
     caption: [工程公司毕业生学历],
   )<工程公司毕业生学历>
 
@@ -182,7 +184,7 @@
 ]
 
   #figure(
-    image("../images/海平面上升损失与人口.png"),
+    image("../images/海平面上升损失与人口.png", width: 90%),
     caption: [海平面上升损失与人口],
   )<海平面上升损失与人口>
 
@@ -218,7 +220,7 @@
 ]
 
   #figure(
-    image("../images/四国外来务工人数.png", width: 76%),
+    image("../images/四国外来务工人数.png", width: 70%),
     caption: [四国外来务工人数],
   )<四国外来务工人数>
 
@@ -281,7 +283,7 @@
 ]
 
   #figure(
-    image("../images/美国网络搜索量.png", width: 78%),
+    image("../images/美国网络搜索量.png"),
     caption: [美国网络搜索量],
   )<美国网络搜索量>
 
@@ -308,7 +310,7 @@
 ]
 
   #figure(
-    image("../images/三航司非洲航线票价.png", width: 70%),
+    image("../images/三航司非洲航线票价.png"),
     caption: [三航司非洲航线票价],
   )<三航司非洲航线票价>
 
@@ -353,7 +355,7 @@
 ]
 
   #figure(
-    image("../images/英国四机场乘客出行目的.png", width: 82%),
+    image("../images/英国四机场乘客出行目的.png", width: 86%),
     caption: [英国四机场乘客出行目的],
   )<英国四机场乘客出行目的>
 
@@ -380,7 +382,7 @@
 ]
 
   #figure(
-    image("../images/两间厨房布局.png", width: 85%),
+    image("../images/两间厨房布局.svg", width: 80%),
     caption: [两间厨房布局],
   )<两间厨房布局>
 
@@ -398,7 +400,7 @@
 ]
 
   #figure(
-    image("../images/公私交通使用占比.png", width: 100%),
+    image("../images/公私交通使用占比.png"),
     caption: [公私交通使用占比],
   )<公私交通使用占比>
 
@@ -425,7 +427,7 @@
 ]
 
   #figure(
-    image("../images/澳洲四行业就业占比.png", width: 82%),
+    image("../images/澳洲四行业就业占比.png", width: 76%),
     caption: [澳洲四行业就业占比],
   )<澳洲四行业就业占比>
 
@@ -434,7 +436,7 @@
 ]
 
   #figure(
-    image("../images/生活垃圾发电.png", width: 100%),
+    image("../images/生活垃圾发电.svg"),
     caption: [生活垃圾发电],
   )<生活垃圾发电>
 
@@ -461,7 +463,7 @@
 ]
 
   #figure(
-    image("../images/四组人群家务时间.png", width: 85%),
+    image("../images/四组人群家务时间.png"),
     caption: [四组人群家务时间],
   )<四组人群家务时间>
 
@@ -470,7 +472,7 @@
 ]
 
   #figure(
-    image("../images/各地区两性工作时间.png", width: 82%),
+    image("../images/各地区两性工作时间.png", width: 80%),
     caption: [各地区两性工作时间],
   )<各地区两性工作时间>
 
@@ -488,7 +490,7 @@
 ]
 
   #figure(
-    image("../images/四国医疗支出.png", width: 82%),
+    image("../images/四国医疗支出.svg"),
     caption: [四国医疗支出],
   )<四国医疗支出>
 
@@ -506,7 +508,7 @@
 ]
 
   #figure(
-    image("../images/英国三地区汽车数量.png", width: 82%),
+    image("../images/英国三地区汽车数量.svg"),
     caption: [英国三地区汽车数量],
   )<英国三地区汽车数量>
 
