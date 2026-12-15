@@ -4,13 +4,12 @@
 
 #show: chapter.with(
   title: [小作文（Task 1）],
-  abstract: [小作文（Task 1）只做一件事：把图说清楚。这一章先讲清整体打法——评分逻辑、七类图形、二十分钟流程、四段结构、概述段与数据取舍、词汇与语法、自查清单；然后是范文集合，按表格、柱状图、曲线图、饼状图、混合图、地图、流程图逐一拆解。],
+  abstract: [小作文考的是读图与取舍：一张图摆在面前，谁的概况抓得准、谁的主次分得清、谁能把数字说成句子。四项标准里，Task Achievement 最容易失分，也最容易补——判断题型、写好概述、挑出值得写的特征，剩下的就是把趋势、比较和数字组织成一段流畅的英文。本章先分清七类图表各自的写法，再讲时间、结构、词汇与句式，最后给出五十篇分图型的范文与逐篇评注。],
 )
 
 #show heading.where(level: 4): set heading(numbering: none, outlined: false)
 #show heading.where(level: 4): set align(center)
 
-// #show heading.where(level: 2):  set awesome // it => awesome(it.body)
 
 
 雅思学术类小作文（Task 1）要求考生根据一张或一组图表，用至少 150 词客观汇报主要信息。它考的是*读图、取舍与转述*的能力，不是议论，也不是英语知识的展示。题目千篇一律地写着"Summarise the information by selecting and reporting the main features, and make comparisons where relevant"，这句话就是全部任务说明：*选主要特征、报告出来、作相关比较*。许多考生失分并非语言不够好，而是从第一步就跑偏——没有判断图形类型、没有 overview、把数字抄成流水账，或者忍不住发表看法。

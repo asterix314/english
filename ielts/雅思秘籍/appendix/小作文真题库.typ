@@ -65,7 +65,7 @@
 ]
 
   #figure(
-    image("../images/新西兰各年龄段休闲活动时间.png", width: 70%),
+    image("../images/新西兰各年龄段休闲活动时间.svg", width: 80%),
     caption: [新西兰各年龄段休闲活动时间],
   )<新西兰各年龄段休闲活动时间>
 
@@ -85,7 +85,7 @@
 ]
 
   #figure(
-    image("../images/四国预期寿命.png", width: 86%),
+    image("../images/四国预期寿命.svg", width: 90%),
     caption: [四国预期寿命],
   )<四国预期寿命>
 
@@ -121,7 +121,7 @@
 ]
 
   #figure(
-    image("../images/煤矿场地改建前后.png", width: 110%),
+    image("../images/煤矿场地改建前后.svg"),
     caption: [煤矿场地改建前后],
   )<煤矿场地改建前后>
 
@@ -211,7 +211,7 @@
 ]
 
   #figure(
-    image("../images/四国电力来源.png", width: 80%),
+    image("../images/四国电力来源.svg", width: 80%),
     caption: [四国电力来源],
   )<四国电力来源>
 
@@ -238,7 +238,7 @@
 ]
 
   #figure(
-    image("../images/现场体育赛事观众占比.png", width: 82%),
+    image("../images/现场体育赛事观众占比.svg", width: 90%),
     caption: [现场体育赛事观众占比],
   )<现场体育赛事观众占比>
 
@@ -274,7 +274,7 @@
 ]
 
   #figure(
-    image("../images/澳洲各年龄段自有住房占比.png", width: 82%),
+    image("../images/澳洲各年龄段自有住房占比.svg", width: 90%),
     caption: [澳洲各年龄段自有住房占比],
   )<澳洲各年龄段自有住房占比>
 
@@ -283,7 +283,7 @@
 ]
 
   #figure(
-    image("../images/美国网络搜索量.png"),
+    image("../images/美国网络搜索量.svg"),
     caption: [美国网络搜索量],
   )<美国网络搜索量>
 
@@ -355,7 +355,7 @@
 ]
 
   #figure(
-    image("../images/英国四机场乘客出行目的.png", width: 86%),
+    image("../images/英国四机场乘客出行目的.svg", width: 90%),
     caption: [英国四机场乘客出行目的],
   )<英国四机场乘客出行目的>
 
@@ -373,7 +373,7 @@
 ]
 
   #figure(
-    image("../images/三国房价走势.png", width: 80%),
+    image("../images/三国房价走势.svg", width: 90%),
     caption: [三国房价走势],
   )<三国房价走势>
 
@@ -400,7 +400,7 @@
 ]
 
   #figure(
-    image("../images/公私交通使用占比.png"),
+    image("../images/公私交通使用占比.svg"),
     caption: [公私交通使用占比],
   )<公私交通使用占比>
 
@@ -418,7 +418,7 @@
 ]
 
   #figure(
-    image("../images/五国病床数与手术等候.png", width: 100%),
+    image("../images/五国病床数与手术等候.svg"),
     caption: [五国病床数与手术等候],
   )<五国病床数与手术等候>
 
@@ -427,7 +427,7 @@
 ]
 
   #figure(
-    image("../images/澳洲四行业就业占比.png", width: 76%),
+    image("../images/澳洲四行业就业占比.svg"),
     caption: [澳洲四行业就业占比],
   )<澳洲四行业就业占比>
 
@@ -463,7 +463,7 @@
 ]
 
   #figure(
-    image("../images/四组人群家务时间.png"),
+    image("../images/四组人群家务时间.svg"),
     caption: [四组人群家务时间],
   )<四组人群家务时间>
 
