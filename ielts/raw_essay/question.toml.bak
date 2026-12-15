@@ -1,0 +1,1878 @@
+# IELTS Academic Writing prompts, Cambridge IELTS 11-21
+# Scraped from the writing practice section of liuxue.koolearn.com
+
+[dataset]
+source = "https://liuxue.koolearn.com/ielts/write/"
+note = "Question stems as shown on the practice site; Task 1 diagrams in res/"
+topic = "Task 2 subject area, from the badge on each question page"
+retrieved = "2026-11-04"
+book_range = [11, 21]
+question_count = 88
+image_dir = "res"
+
+[[prompt]]
+id = "C11-1-1"
+book = 11
+test = 1
+task = 1
+task_type = "Task 1"
+category = "饼状图"
+min_words = 150
+attempted = false
+images = ["res/C11-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3407.html"
+text = '''
+The charts below show the percentage of water used for different purposes in six areas of the world.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C11-1-2"
+title_zh = "投资铁路还是公路？"
+book = 11
+test = 1
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "政府"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3408.html"
+text = '''
+Governments should spend money on railways rather than roads.
+
+To what extent do you agree or disagree with this statement?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C11-2-1"
+book = 11
+test = 2
+task = 1
+task_type = "Task 1"
+category = "饼状图"
+min_words = 150
+attempted = false
+images = ["res/C11-2-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3409.html"
+text = '''
+The charts below show the proportions of British students at one university in England who were able to speak other languages in addition to English, in 2000 and 2010.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C11-2-2"
+title_zh = "家庭垃圾回收需要立法吗？"
+book = 11
+test = 2
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "环境"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3410.html"
+text = '''
+Some people claim that not enough of the waste from homes is recycled. They say that the only way to increase recycling is for governments to make it a legal requirement.
+
+To what extent do you think laws are needed to make people recycle more of their waste?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C11-3-1"
+book = 11
+test = 3
+task = 1
+task_type = "Task 1"
+category = "曲线图"
+min_words = 150
+attempted = false
+images = ["res/C11-3-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3411.html"
+text = '''
+The graph below shows average carbon dioxide (CO2) emissions per person in the United Kingdom, Sweden, Italy and Portugal between 1967 and 2007.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C11-3-2"
+title_zh = "学外语的目的"
+book = 11
+test = 3
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "教育"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3412.html"
+text = '''
+Some people say that the only reason for learning a foreign language is in order to travel to or work in a foreign country. Others say that these are not the only reasons why someone should learn a foreign language.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C11-4-1"
+book = 11
+test = 4
+task = 1
+task_type = "Task 1"
+category = "混合图"
+min_words = 150
+attempted = false
+images = ["res/C11-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3413.html"
+text = '''
+The table below shows the numbers of visitors to Ashdown Museum during the year before and the year after it was refurbished. The charts show the result of surveys asking visitors how satisfied they were with their visit, during the same two periods.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C11-4-2"
+title_zh = "经济与其他发展目标的选择"
+book = 11
+test = 4
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "政府"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3414.html"
+text = '''
+Many governments think that economic progress is their most important goal. Some people, however, think that other types of progress are equally important for a country.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C12-1-1"
+book = 12
+test = 1
+task = 1
+task_type = "Task 1"
+category = "柱状图"
+min_words = 150
+attempted = false
+images = ["res/C12-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3381.html"
+text = '''
+The bar chart below shows the percentage of Australian men and women in different age groups who did regular physical activity in 2010.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C12-1-2"
+title_zh = "信息共享与保密"
+book = 12
+test = 1
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "科技"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3382.html"
+text = '''
+Some people believe that it is good to share as much information as possible in scientific research, business and the academic world. Others believe that some information is too important or too valuable to be shared freely.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C12-2-1"
+book = 12
+test = 2
+task = 1
+task_type = "Task 1"
+category = "地图"
+min_words = 150
+attempted = false
+images = ["res/C12-2-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3383.html"
+text = '''
+The maps below show the centre of a small town called Islip as it is now, and plans for its development.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C12-2-2"
+title_zh = "青年人口的优势"
+book = 12
+test = 2
+task = 2
+task_type = "Task 2"
+category = "利弊比较"
+topic = "城市化与全球化"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3384.html"
+text = '''
+At the present time, the population of some countries includes a relatively large number of young adults, compared with the number of older people.
+
+Do the advantages of this situation outweigh the disadvantages?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C12-3-1"
+book = 12
+test = 3
+task = 1
+task_type = "Task 1"
+category = "柱状图"
+min_words = 150
+attempted = false
+images = ["res/C12-3-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3385.html"
+text = '''
+The chart below shows how frequently people in the USA ate in fast food restaurants between 2003 and 2013.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C12-3-2"
+title_zh = "高铁建设与公共交通"
+book = 12
+test = 3
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "教育"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3386.html"
+text = '''
+In a number of countries, some people think it is necessary to spend large sums of money on constructing new railway lines for very fast trains between cities. Others believe the money should be spent on improving existing public transport.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C12-4-1"
+book = 12
+test = 4
+task = 1
+task_type = "Task 1"
+category = "流程图"
+min_words = 150
+attempted = false
+images = ["res/C12-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3387.html"
+text = '''
+The diagram below shows how geothermal energy is used to produce electricity.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C12-4-2"
+title_zh = "儿童的自主选择"
+book = 12
+test = 4
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "教育"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3388.html"
+text = '''
+Some people believe that allowing children to make their own choices on everyday matters (such as food, clothes and entertainment) is likely to result in a society of individuals who only think about their own wishes. Other people believe that it is important for children to make decisions about matters that affect them.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C13-1-1"
+book = 13
+test = 1
+task = 1
+task_type = "Task 1"
+category = "地图"
+min_words = 150
+attempted = true
+images = ["res/C13-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3540.html"
+text = '''
+The two maps below show road access to a city hospital in 2007 and in 2010.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C13-1-2"
+title_zh = "外语环境下的生活"
+book = 13
+test = 1
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "城市化与全球化"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3367.html"
+text = '''
+Living in a country where you have to speak a foreign language can cause serious social problems, as well as practical problems.
+
+To what extent do you agree or disagree with this statement?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C13-2-1"
+book = 13
+test = 2
+task = 1
+task_type = "Task 1"
+category = "柱状图"
+min_words = 150
+attempted = true
+images = ["res/C13-2-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3368.html"
+text = '''
+The chart below shows the percentage of households in owned and rented accommodation in England and Wales between 1918 and 2011.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C13-2-2"
+title_zh = "选择过多的利弊"
+book = 13
+test = 2
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "抽象"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3369.html"
+text = '''
+Some people believe that nowadays we have too many choices.
+
+To what extent do you agree or disagree with this statement?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C13-3-1"
+book = 13
+test = 3
+task = 1
+task_type = "Task 1"
+category = "柱状图"
+min_words = 150
+attempted = true
+images = ["res/C13-3-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3370.html"
+text = '''
+The bar chart below shows the top ten countries for the production and consumption of electricity in 2014.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C13-3-2"
+title_zh = "历史与科技教育"
+book = 13
+test = 3
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "教育"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3371.html"
+text = '''
+Some people say History is one of the most important school subjects. Other people think that, in today’s world, subjects like Science and Technology are more important than History.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C13-4-1"
+book = 13
+test = 4
+task = 1
+task_type = "Task 1"
+category = "地图"
+min_words = 150
+attempted = false
+images = ["res/C13-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3372.html"
+text = '''
+The plans below show the layout of a university’s sports centre now, and how it will look after redevelopment.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C13-4-2"
+title_zh = "全球饥饿问题"
+book = 13
+test = 4
+task = 2
+task_type = "Task 2"
+category = "报告"
+topic = "城市化与全球化"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3373.html"
+text = '''
+In spite of the advances made in agriculture, many people around the world still go hungry.
+
+Why is this the case?
+
+What can be done about this problem?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C14-1-1"
+book = 14
+test = 1
+task = 1
+task_type = "Task 1"
+category = "饼状图"
+min_words = 150
+attempted = true
+images = ["res/C14-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3349.html"
+text = '''
+The charts below show what percentage of their daily intake of various nutrients the average person in the USA consumes in each meal and in snacks. These nutrients may be unhealthy if eaten too much.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C14-1-2"
+title_zh = "接受现状还是努力改善"
+book = 14
+test = 1
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "社会生活"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3350.html"
+text = '''
+Some people believe that it is best to accept a bad situation, such as an unsatisfactory job or shortage of money. Others argue that it is better to try and improve such situations.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C14-2-1"
+book = 14
+test = 2
+task = 1
+task_type = "Task 1"
+category = "混合图"
+min_words = 150
+attempted = true
+images = ["res/C14-2-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3351.html"
+text = '''
+The chart below shows the value of one country’s exports in various categories during 2015 and 2016. The table shows the percentage change in each category of exports in 2016 compared with 2015.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C14-2-2"
+title_zh = "环境问题孰轻孰重"
+book = 14
+test = 2
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "环境"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3352.html"
+text = '''
+Some people say that the main environmental problem of our time is the loss of particular species of plants and animals. Others say that there are more important environmental problems.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C14-3-1"
+book = 14
+test = 3
+task = 1
+task_type = "Task 1"
+category = "流程图"
+min_words = 150
+attempted = true
+images = ["res/C14-3-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3353.html"
+text = '''
+The diagram below shows how electricity is generated in a hydroelectric power station.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C14-3-2"
+title_zh = "音乐促进跨代交流"
+book = 14
+test = 3
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "社会生活"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3354.html"
+text = '''
+Some people say that music is a good way of bringing people of different cultures and ages together.
+
+To what extent do you agree or disagree with this opinion?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C14-4-1"
+book = 14
+test = 4
+task = 1
+task_type = "Task 1"
+category = "地图"
+min_words = 150
+attempted = true
+images = ["res/C14-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3355.html"
+text = '''
+The plans below show a public park when it first opened in 1920 and the same park today.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C14-4-2"
+title_zh = "自雇还是受雇"
+book = 14
+test = 4
+task = 2
+task_type = "Task 2"
+category = "报告"
+topic = "社会生活"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3356.html"
+text = '''
+Nowadays many people choose to be self-employed, rather than to work for a company or organisation.
+
+Why might this be the case?
+
+What could be the disadvantages of being self-employed?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C15-1-1"
+book = 15
+test = 1
+task = 1
+task_type = "Task 1"
+category = "柱状图"
+min_words = 150
+attempted = true
+images = ["res/C15-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3281.html"
+text = '''
+The chart below shows the results of a survey about people’s coffee and tea buying and drinking habits in five Australian cities.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C15-1-2"
+title_zh = "买房还是租房"
+book = 15
+test = 1
+task = 2
+task_type = "Task 2"
+category = "报告"
+topic = "社会生活"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3282.html"
+text = '''
+In some countries, owning a home rather than renting one is very important for people.
+
+Why might this be the case?
+
+Do you think this is a positive or negative situation?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C15-2-1"
+book = 15
+test = 2
+task = 1
+task_type = "Task 1"
+category = "曲线图"
+min_words = 150
+attempted = true
+images = ["res/C15-2-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3288.html"
+text = '''
+The graph below shows the number of tourists visiting a particular Caribbean island between 2010 and 2017.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C15-2-2"
+title_zh = "纸质书报与网络阅读"
+book = 15
+test = 2
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "科技"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3290.html"
+text = '''
+In the future, nobody will buy printed newspapers or books because they will be able to read everything they want online without paying.
+
+To what extent do you agree or disagree with this statement?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C15-3-1"
+book = 15
+test = 3
+task = 1
+task_type = "Task 1"
+category = "流程图"
+min_words = 150
+attempted = true
+images = ["res/C15-3-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3321.html"
+text = '''
+The diagram below shows how instant noodles are manufactured.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C15-3-2"
+title_zh = "广告的影响力"
+book = 15
+test = 3
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "媒体"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3322.html"
+text = '''
+Some people say that advertising is extremely successful at persuading us to buy things. Other people think that advertising is so common that we no longer pay attention to it.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C15-4-1"
+book = 15
+test = 4
+task = 1
+task_type = "Task 1"
+category = "混合图"
+min_words = 150
+attempted = true
+images = ["res/C15-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/3326.html"
+text = '''
+The chart below shows what Anthropology graduates from one university did after finishing their undergraduate degree course. The table shows the salaries of the anthropologists in work after five years.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C15-4-2"
+title_zh = "努力与成功"
+book = 15
+test = 4
+task = 2
+task_type = "Task 2"
+category = "利弊比较"
+topic = "教育"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/3348.html"
+text = '''
+In some cultures, children are often told that they can achieve anything if they try hard enough.
+
+What are the advantages and disadvantages of giving children this message?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C16-1-1"
+book = 16
+test = 1
+task = 1
+task_type = "Task 1"
+category = "曲线图"
+min_words = 150
+attempted = true
+images = ["res/C16-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/4191.html"
+text = '''
+The charts below show the changes in ownership of electrical appliances and amount of time spent doing housework in households in one country between 1920 and 2019.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C16-1-2"
+title_zh = "探寻居所历史"
+book = 16
+test = 1
+task = 2
+task_type = "Task 2"
+category = "报告"
+topic = "社会生活"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/4192.html"
+text = '''
+In some countries, more and more people are becoming interested in finding out about the history of the house or building they live in.
+
+What are the reasons for this?
+
+How can people research this?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C16-2-1"
+book = 16
+test = 2
+task = 1
+task_type = "Task 1"
+category = "流程图"
+min_words = 150
+attempted = true
+images = ["res/C16-2-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/4193.html"
+text = '''
+The diagram below shows the manufacturing process for making sugar from sugar cane.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C16-2-2"
+title_zh = "产品宣传与创新"
+book = 16
+test = 2
+task = 2
+task_type = "Task 2"
+category = "报告"
+topic = "社会生活"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/4194.html"
+text = '''
+In their advertising, businesses nowadays usually emphasise that their products are new in some way.
+
+Why is this?
+
+Do you think it is a positive or negative development?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C16-3-1"
+book = 16
+test = 3
+task = 1
+task_type = "Task 1"
+category = "地图"
+min_words = 150
+attempted = true
+images = ["res/C16-3-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/4195.html"
+text = '''
+The plans below show the site of an airport now and how it will look after redevelopment next year.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C16-3-2"
+title_zh = "糖类食品与健康"
+book = 16
+test = 3
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "社会生活"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/4196.html"
+text = '''
+Many manufactured food and drink products contain high levels of sugar, which causes many health problems. Sugary products should be made more expensive to encourage people to consume less sugar.
+
+Do you agree or disagree?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C16-4-1"
+book = 16
+test = 4
+task = 1
+task_type = "Task 1"
+category = "流程图"
+min_words = 150
+attempted = true
+images = ["res/C16-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/4197.html"
+text = '''
+The diagram below shows the process for recycling plastic bottles.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C16-4-2"
+title_zh = "无人驾驶汽车"
+book = 16
+test = 4
+task = 2
+task_type = "Task 2"
+category = "利弊比较"
+topic = "教育与科技"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/4199.html"
+text = '''
+In the future all cars, buses and trucks will be driverless. The only people travelling inside these vehicles will be passengers.
+
+Do you think the advantages of driverless vehicles outweigh the disadvantages?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C17-1-1"
+book = 17
+test = 1
+task = 1
+task_type = "Task 1"
+category = "地图"
+min_words = 150
+attempted = false
+images = ["res/C17-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/4807.html"
+text = '''
+The maps below show an industrial area in the town of Norbiton, and planned future development of the site.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C17-1-2"
+title_zh = "生活与工作中的冒险"
+book = 17
+test = 1
+task = 2
+task_type = "Task 2"
+category = "利弊比较"
+topic = "抽象"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/4800.html"
+text = '''
+It is important for people to take risks, both in their professional lives and their personal lives.
+
+Do you think the advantages of taking risks outweigh the disadvantages?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C17-2-1"
+book = 17
+test = 2
+task = 1
+task_type = "Task 1"
+category = "混合图"
+min_words = 150
+attempted = false
+images = ["res/C17-2-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/4801.html"
+text = '''
+The table and charts below give information on the police budget for 2017 and 2018 in one area of Britain. The table shows where the money came from and the charts show how it was distributed.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C17-2-2"
+title_zh = "儿童使用智能手机"
+book = 17
+test = 2
+task = 2
+task_type = "Task 2"
+category = "报告"
+topic = "社会生活"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/4802.html"
+text = '''
+Some children spend hours every day on their smartphones.
+
+Why is this the case?
+
+Do you think this is a positive or a negative development?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C17-3-1"
+book = 17
+test = 3
+task = 1
+task_type = "Task 1"
+category = "柱状图"
+min_words = 150
+attempted = false
+images = ["res/C17-3-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/4803.html"
+text = '''
+The chart below gives information about how families in one country spent their weekly income in 1968 and in 2018.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C17-3-2"
+title_zh = "专业人才跨国就业"
+book = 17
+test = 3
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "社会生活"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/4804.html"
+text = '''
+Some people believe that professionals, such as doctors and engineers, should be required to work in the country where they did their training. Others believe they should be free to work in another country if they wish.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C17-4-1"
+book = 17
+test = 4
+task = 1
+task_type = "Task 1"
+category = "曲线图"
+min_words = 150
+attempted = false
+images = ["res/C17-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/4805.html"
+text = '''
+The graph below shows the number of shops that closed and the number of new shops that opened in one country between 2011 and 2018.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C17-4-2"
+title_zh = "替代疗法与就医选择"
+book = 17
+test = 4
+task = 2
+task_type = "Task 2"
+category = "利弊比较"
+topic = "社会生活"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/4806.html"
+text = '''
+Nowadays, a growing number of people with health problems are trying alternative medicines and treatments instead of visiting their usual doctor.
+
+Do you think this is a positive or a negative development?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C18-1-1"
+book = 18
+test = 1
+task = 1
+task_type = "Task 1"
+category = "曲线图"
+min_words = 150
+attempted = false
+images = ["res/C18-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/5315.html"
+text = '''
+The graph below gives information about the percentage of the population in four Asian countries living in cities from 1970 to 2020, with predictions for 2030 and 2040.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C18-1-2"
+title_zh = "科学改善生活"
+book = 18
+test = 1
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "科技"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/5316.html"
+text = '''
+The most important aim of science should be to improve people's lives.
+
+To what extent do you agree or disagree with this statement?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C18-2-1"
+book = 18
+test = 2
+task = 1
+task_type = "Task 1"
+category = "柱状图"
+min_words = 150
+attempted = false
+images = ["res/C18-2-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/5317.html"
+text = '''
+The chart below shows the number of households in the US by their annual income in 2007, 2011 and 2015.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C18-2-2"
+title_zh = "专业学习与拓展课程"
+book = 18
+test = 2
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "教育"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/5318.html"
+text = '''
+Some university students want to learn about other subjects in addition to their main subjects. Others believe it is more important to give all their time and attention to studying for a qualification.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C18-3-1"
+book = 18
+test = 3
+task = 1
+task_type = "Task 1"
+category = "地图"
+min_words = 150
+attempted = false
+images = ["res/C18-3-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/5319.html"
+text = '''
+The diagram below shows the floor plan of a public library 20 years ago and how it looks now.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C18-3-2"
+title_zh = "农村人口向城市迁移"
+book = 18
+test = 3
+task = 2
+task_type = "Task 2"
+category = "利弊比较"
+topic = "城市化与全球化"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/5320.html"
+text = '''
+In many countries around the world, rural people are moving to cities, so the population in the countryside is decreasing.
+
+Do you think this is a positive or a negative development?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C18-4-1"
+book = 18
+test = 4
+task = 1
+task_type = "Task 1"
+category = "曲线图"
+min_words = 150
+attempted = false
+images = ["res/C18-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/5321.html"
+text = '''
+The graph below shows the average monthly change in the prices of three metals during 2014.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C18-4-2"
+title_zh = "老龄化社会的利弊"
+book = 18
+test = 4
+task = 2
+task_type = "Task 2"
+category = "利弊比较"
+topic = "社会生活"
+min_words = 250
+attempted = true
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/5322.html"
+text = '''
+In many countries, people are now living longer than ever before. Some people say an ageing population creates problems for governments. Other people think there are benefits if society has more elderly people.
+
+To what extent do the advantages of having an ageing population outweigh the disadvantages?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C19-1-1"
+book = 19
+test = 1
+task = 1
+task_type = "Task 1"
+category = "曲线图"
+min_words = 150
+attempted = false
+images = ["res/C19-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/8624.html"
+text = '''
+The graph below gives information on the numbers of participants for different activities at one social centre in Melbourne, Australia for the period 2000 to 2020.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C19-1-2"
+title_zh = "论竞争与合作"
+book = 19
+test = 1
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "社会生活"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/8625.html"
+text = '''
+Some people think that competition at work, at school and in daily life is a good thing. Others believe that we should try to cooperate more, rather than competing against each other.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C19-2-1"
+book = 19
+test = 2
+task = 1
+task_type = "Task 1"
+category = "地图"
+min_words = 150
+attempted = false
+images = ["res/C19-2-1.jpg"]
+source_url = "https://liuxue.koolearn.com/ielts/write/8626.html"
+text = '''
+The plans below show a harbour in 2000 and how it looks today.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C19-2-2"
+title_zh = "每周工作时间该缩短吗"
+book = 19
+test = 2
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "社会生活"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/8627.html"
+text = '''
+The working week should be shorter and workers should have a longer weekend.
+
+Do you agree or disagree?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C19-3-1"
+book = 19
+test = 3
+task = 1
+task_type = "Task 1"
+category = "流程图"
+min_words = 150
+attempted = false
+images = ["res/C19-3-1.jpg"]
+source_url = "https://liuxue.koolearn.com/ielts/write/8628.html"
+text = '''
+The diagram below shows how a biofuel called ethanol is produced.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C19-3-2"
+title_zh = "年轻人应否储蓄"
+book = 19
+test = 3
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "社会生活"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/8629.html"
+text = '''
+It is important for everyone, including young people, to save money for their future.
+
+To what extent do you agree or disagree with this statement?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C19-4-1"
+book = 19
+test = 4
+task = 1
+task_type = "Task 1"
+category = "混合图"
+min_words = 150
+attempted = false
+images = ["res/C19-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/8630.html"
+text = '''
+The charts below give information on the location and types of dance classes young people in a town in Australia are currently attending.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C19-4-2"
+title_zh = "谈超市货品国际化"
+book = 19
+test = 4
+task = 2
+task_type = "Task 2"
+category = "利弊比较"
+topic = "社会生活"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/8631.html"
+text = '''
+In many countries nowadays, consumers can go to a supermarket and buy food produced all over the world.
+
+Do you think this is a positive or negative development?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C20-1-1"
+book = 20
+test = 1
+task = 1
+task_type = "Task 1"
+category = "表格"
+min_words = 150
+attempted = false
+images = ["res/C20-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/10106.html"
+text = '''
+The first table below shows changes in the total population of New York City from 1800 to 2000. The second and third tables show changes in the population of the five districts of the city (Manhattan, Brooklyn, Bronx, Queens, Staten Island) over the same period.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C20-1-2"
+title_zh = "免费供水与基本人权"
+book = 20
+test = 1
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "环境"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/10108.html"
+text = '''
+Access to clean water is a basic human right. Therefore every home should have a water supply that is provided free of charge.
+
+Do you agree or disagree?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C20-2-1"
+book = 20
+test = 2
+task = 1
+task_type = "Task 1"
+category = "地图"
+min_words = 150
+attempted = false
+images = ["res/C20-2-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/10122.html"
+text = '''
+The plans below show the site of a farm in 1950 and the same site today.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C20-2-2"
+title_zh = "暑假是否应缩短"
+book = 20
+test = 2
+task = 2
+task_type = "Task 2"
+category = "报告"
+topic = "教育"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/10123.html"
+text = '''
+In many countries, primary and secondary schools close for two months or more in the summer holidays.
+
+What is the value of long school holidays?
+
+What are the arguments in favour of shorter school holidays?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C20-3-1"
+book = 20
+test = 3
+task = 1
+task_type = "Task 1"
+category = "混合图"
+min_words = 150
+attempted = false
+images = ["res/C20-3-1.jpg"]
+source_url = "https://liuxue.koolearn.com/ielts/write/10125.html"
+text = '''
+The charts below give information about a public library in a town called Little Chalfont.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C20-3-2"
+title_zh = "减少乘机出行"
+book = 20
+test = 3
+task = 2
+task_type = "Task 2"
+category = "利弊比较"
+topic = "社会生活"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/10126.html"
+text = '''
+Some people have decided to reduce the number of times they fly every year or to stop flying altogether.
+
+Do you think the environmental benefits of this development outweigh the disadvantages for individuals and businesses?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C20-4-1"
+book = 20
+test = 4
+task = 1
+task_type = "Task 1"
+category = "流程图"
+min_words = 150
+attempted = false
+images = ["res/C20-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/10129.html"
+text = '''
+The diagram below shows how fabric is manufactured from bamboo.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C20-4-2"
+title_zh = "全球时尚与穿着"
+book = 20
+test = 4
+task = 2
+task_type = "Task 2"
+category = "报告"
+topic = "城市化与全球化"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/10133.html"
+text = '''
+Many aspects of the way people dress today are influenced by global fashion trends.
+
+How has global fashion become such a strong influence on people's lives?
+
+Do you think this is a positive or negative development?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C21-1-1"
+book = 21
+test = 1
+task = 1
+task_type = "Task 1"
+category = "曲线图"
+min_words = 150
+attempted = false
+images = ["res/C21-1-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/11722.html"
+text = '''
+The graph below gives information about the number of jobs in four sectors of the economy in the US between 1960 and 2020.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C21-1-2"
+title_zh = "高层公寓与城市住房"
+book = 21
+test = 1
+task = 2
+task_type = "Task 2"
+category = "同意与否"
+topic = "社会生活"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/11723.html"
+text = '''
+The best way to provide enough homes in large cities is to build tall apartment blocks.
+
+To what extent do you agree or disagree with this statement?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C21-2-1"
+book = 21
+test = 2
+task = 1
+task_type = "Task 1"
+category = "地图"
+min_words = 150
+attempted = false
+images = ["res/C21-2-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/11724.html"
+text = '''
+The plans below show a college café before it was redesigned and how it looks now.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C21-2-2"
+title_zh = "影院剧院的价值"
+book = 21
+test = 2
+task = 2
+task_type = "Task 2"
+category = "双边讨论"
+topic = "社会生活"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/11725.html"
+text = '''
+Some people say that in the digital age, theatres and cinemas are no longer important as people can watch all the entertainment they want online. Others argue that theatres and cinemas are still important both economically and culturally.
+
+Discuss both these views and give your own opinion.
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C21-3-1"
+book = 21
+test = 3
+task = 1
+task_type = "Task 1"
+category = "流程图"
+min_words = 150
+attempted = false
+images = ["res/C21-3-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/11726.html"
+text = '''
+The diagram below shows how one type of desert, known as a rain-shadow desert, is formed.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C21-3-2"
+title_zh = "海外学习与实习"
+book = 21
+test = 3
+task = 2
+task_type = "Task 2"
+category = "利弊比较"
+topic = "教育"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/11727.html"
+text = '''
+All university undergraduate courses should include a period of time spent studying abroad or doing a work placement.
+
+Do you think the advantages of this would outweigh the disadvantages?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+
+[[prompt]]
+id = "C21-4-1"
+book = 21
+test = 4
+task = 1
+task_type = "Task 1"
+category = "混合图"
+min_words = 150
+attempted = false
+images = ["res/C21-4-1.png"]
+source_url = "https://liuxue.koolearn.com/ielts/write/11728.html"
+text = '''
+The chart and table below show the results of a survey of library users at a university.
+
+Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+
+Write at least 150 words.
+'''
+
+[[prompt]]
+id = "C21-4-2"
+title_zh = "小学正式学习的比重"
+book = 21
+test = 4
+task = 2
+task_type = "Task 2"
+category = "报告"
+topic = "教育"
+min_words = 250
+attempted = false
+images = []
+source_url = "https://liuxue.koolearn.com/ielts/write/11729.html"
+text = '''
+Some people argue that primary schools focus too much on formal learning.
+
+To what extent do you agree with this opinion?
+
+How important do you think it is for children to play as well as learn in the primary school classroom?
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+'''
+

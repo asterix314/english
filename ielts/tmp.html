@@ -1,0 +1,572 @@
+<!doctype html>
+<html data-n-head-ssr lang="zh-CN" class="html-page-pc" data-n-head="%7B%22lang%22:%7B%22ssr%22:%22zh-CN%22%7D,%22class%22:%7B%22ssr%22:%22html-page-pc%22%7D%7D">
+  <script>
+function parseURL(url) {
+    var a =  document.createElement('a');
+    a.href = url;
+    return {
+        source: url,
+        protocol: a.protocol.replace(':',''),
+        host: a.hostname,
+        port: a.port,
+        query: a.search,
+        params: (function(){
+            var ret = {},
+                seg = a.search.replace(/^\?/,'').split('&'),
+                len = seg.length, i = 0, s;
+            for (;i<len;i++) {
+                if (!seg[i]) { continue; }
+                s = seg[i].split('=');
+                ret[s[0]] = s[1];
+            }
+            return ret;
+        })(),
+        file: (a.pathname.match(/\/([^\/?#]+)$/i) || [,''])[1],
+        hash: a.hash.replace('#',''),
+        path: a.pathname.replace(/^([^\/])/,'/$1'),
+        relative: (a.href.match(/tps?:\/\/[^\/]+(.+)/) || [,''])[1],
+        segments: a.pathname.replace(/^\//,'').split('/')
+    };
+}
+//pc端跳转到移动端
+var parseURLObj=parseURL(location.href);
+//var domainTow=parseURLObj.host.split('.')[0]=='www'?parseURLObj.host.split('.')[1]:parseURLObj.host.split('.')[0];
+var domainTow=parseURLObj.host.split('.')[0];
+var newHref='//mtoutiao.xdf.cn/'+domainTow+parseURLObj.path+parseURLObj.query;
+var isMobile=/Android|webOS|iPhone|iPod|BlackBerry|iPad|Mobile/i.test(navigator.userAgent) ? true : false;
+if(isMobile){
+    location.href=newHref;
+}
+</script>
+<head >
+    <meta data-n-head="ssr" charset="utf-8"><meta data-n-head="ssr" name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no,viewport-fit=cover"><meta data-n-head="ssr" name="format-detection" content="telephone=no"><meta data-n-head="ssr" name="flexible" max-width="750"><meta data-n-head="ssr" name="referrer" content="no-referrer-when-downgrade"><meta data-n-head="ssr" property="og:image" content="https://images.xdf.cn/public/img/share.png"><meta data-n-head="ssr" data-hid="keywords" name="keywords" content="雅思小作文,雅思写作,动态图词汇"><meta data-n-head="ssr" data-hid="description" name="description" content="新东方网整理了2021雅思小作文动态图词汇，更多内容请关注新东方网。"><meta data-n-head="ssr" property="og:description" content="新东方网整理了2021雅思小作文动态图词汇，更多内容请关注新东方网。"><title>2021雅思小作文动态图词汇-新东方网</title><link data-n-head="ssr" rel="icon" type="image/x-icon" href="https://g.xdfimage.cn/upload/bd40387a55e6c7bbeaa2e82e010744ac.ico"><link data-n-head="ssr" rel="stylesheet" type="text/css" href="https://cdn1.xdf.cn/xdf-common-public-settings/resource/public/css/reset.css"><script data-n-head="ssr" before="true" ssr="false">
+      function initfesdk (info){
+        try{
+          _fesdk.init({
+            AppId: 'cms-ssr-app-node',
+          });
+        }catch (err){
+          console.log(err)
+        }
+      }
+    </script><script data-n-head="ssr" before="true" ssr="false">document.write('<script src="//fesdk.xdf.cn/fesdk/fixed.js?fever=' + Math.floor(new Date().getTime().toString().substring(0, 6)) + '" onload="initfesdk()"></sc'+'ript>')</script><script data-n-head="ssr" src="//www.xdf.cn/zhuanti/tongji/head.js" async></script><script data-n-head="ssr" src="//cdn1.xdf.cn/xdf-common-third-party/resource/js/polyfill.js" async></script><script data-n-head="ssr" src="//cdn1.xdf.cn/xdf-common-third-party/resource/js/flexible.js"></script><script data-n-head="ssr" src="//g.xdfstatic.cn/v/jquery/1.7.2/tmp/jquery.js"></script><script data-n-head="ssr" data-pbody="false">document.write('<script src="//cdn1.xdf.cn/xdf-common-public-settings/resource/js/index.js?' + Math.floor(Date.now()/300000) + '"></sc'+'ript>')</script><script data-n-head="ssr" data-pbody="false">document.write('<script src="//cdn1.xdf.cn/xdf-common-form-service/resource/js/index.js?' + Math.floor(Date.now()/300000) + '"></sc'+'ript>')</script><script data-n-head="ssr" data-pbody="false">document.write('<script src="//cdn1.xdf.cn/xdf-common-connection/resource/js/index.js?' + Math.floor(Date.now()/300000) + '"></sc'+'ript>')</script><script data-n-head="ssr" type="text/javascript" src="//cdn1.xdf.cn/xdf-common-form-service-super/resource/js/index.js"></script><link rel="stylesheet" href="https://cdn1.xdf.cn/cms-ssr-app-node/css/6be1248.css"><link rel="stylesheet" href="https://cdn1.xdf.cn/cms-ssr-app-node/css/461d700.css">
+  </head>
+  <body class="body-page-pc body-page-detail body-page-pc-padding body_page_undefined" id="zixun_site" data-n-head="%7B%22class%22:%7B%22ssr%22:%22body-page-pc%20body-page-detail%20body-page-pc-padding%20body_page_undefined%22%7D,%22id%22:%7B%22ssr%22:%22zixun_site%22%7D%7D">
+    <script data-n-head="ssr" src="//cdn1.xdf.cn/xdf-common-third-party/resource/public/vue.2.7.min.js" data-pbody="true"></script><script data-n-head="ssr" src="//cdn1.xdf.cn/xdf-common-third-party/resource/public/vue-router.3.min.js" data-pbody="true"></script><script data-n-head="ssr" data-pbody="true">document.write('<script src="//cdn1.xdf.cn/xdf-common-city-select/resource/js/index.js?' + Math.floor(Date.now()/300000) + '"></sc'+'ript>')</script><script data-n-head="ssr" data-pbody="true">document.write('<script src="//cdn1.xdf.cn/xdf-common-console/resource/js/index.js?' + Math.floor(Date.now()/300000) + '"></sc'+'ript>')</script><div data-server-rendered="true" id="__nuxt"><!----><div id="__layout"><div data-v-4dd1a4bc><img src="https://images.xdf.cn/public/img/share.png" alt="logo" class="hide_img" data-v-4dd1a4bc> <div data-v-4dd1a4bc><div data-tessar-info="{&quot;itemTitle&quot;:&quot;&quot;}" page="1" content="[object Object]" class="app iedu" data-v-32e0dc2c><xdf-common-rushi-wowen data-hide-when-empty="" data-position-hash="" data-product-category-code="3" style="width:100%;height:50px;overflow:hidden;margin:0 auto;max-width:1900px;min-width:1200px;"></xdf-common-rushi-wowen> <div class="xdf_header type_undefined site_iedu" data-v-889b332c><div class="xdf_header_content" data-v-889b332c><div class="xdf_header_city" data-v-889b332c><div class="xdf_logo" data-v-42e0242a data-v-889b332c><a target="_blank" href="https://www.xdf.cn/undefined" class="xdf_logo_link" data-v-42e0242a><img src="//images.xdf.cn/public/img/logo-pc.png" class="xdf_logo_icon" data-v-42e0242a></a> <a target="_blank" href="https://iedu.xdf.cn" class="xdf_logo_site" data-v-42e0242a><span class="line" data-v-42e0242a></span><span class="name" data-v-42e0242a>国际教育</span></a></div> <div data-v-496bc4d0 data-v-889b332c><div class="xdf_city_content" data-v-496bc4d0><span class="xdf_city_current" data-v-496bc4d0><span class="city_placeholder" style="display:;" data-v-496bc4d0>□□</span>
+      </span> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAKCAQAAAAXtxYXAAAAAXNSR0IArs4c6QAAAJ9JREFUGNNjYGCwFGLAAcAyFprG/0zm/GfElDaZYfzfXI/BgcP4rPF/44no0sY9QNELxlwgpojxVeP/ps3I0qZ1xv9NbliJQbnWUiZ3gUpK4NL5QN0PzGWQdJgpGj8F6kkH250EdNVzSxU0O4GOfW381zjKNMz4r8lbEx0snjI2Mv5g8tv4l8knU1Mc/jaxNv5q8s3UngE3MFc1U0MVAQBkZjAW+oYHKgAAAABJRU5ErkJggg==" alt class="city_arrow" data-v-496bc4d0> <div class="xdf_city_list" style="display:none;" data-v-496bc4d0><div class="xdf_city_pc xdf_city" data-v-860969f2 data-v-496bc4d0><ul class="xdf_city_pc_list" data-v-860969f2></ul> <ul class="xdf_city_pc_list" data-v-860969f2></ul></div></div></div> <!----></div></div> <!----> <div class="header_extra_data" data-v-889b332c></div> <div class="header_nav_login" data-v-ac1a0d2e data-v-889b332c><div class="xdf_header_right_search" data-v-ac1a0d2e><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAAXNSR0IArs4c6QAAAR1QTFRFAAAAAP//AP//ALaSAL+fALmLAL+VAMSJALuIAL+PALSWALiOALmLALyQALWKALOOALaJALWMALePALmLALSPALaKALWNALeJALmMALSJALSLALWIALeLALOJALWLALeLALWMALOLALWJALSIALOKALaKALSIALWIALSKALWIALWJALSJALWKALOKALOIALSJALWIALWKALSJALOJALSIALOIALSJALWKALOJALSIALSJALOJALOJALSJALOIALSIALSJALOIALOJALSIALSJALOJALSJALSJALSIALSIALSIALSJALOIALSJALSIALSJALOJALOJALSIALOJALSJALOIALOJALSJALOIALSJALSIALOJALOIALSJALOInajoeQAAAF50Uk5TAAECBwgLDA0PEBESFhcYGxwfICEiIyYnKCksLS42Nzk+QEVHSldYWmZnaGprb3Z3eHx9gIWHiImRkpmboqSytLe5wMHExsnLzNDZ2tvc3+Pr7/Dy9PX2+Pn6+/z9/oQK3ZUAAAFhSURBVBgZfcEJI2JRAIbhbywhIpEl27HE2Ma+L9mNYcbguCq39///DF1y69bheRTRNjDYrq8kfh4/UWZPlnrUqHPHI5TfS6jOzAOUrjdmJ0127dIHm1XELx//sF8Vyf0ibP5Q1Qrcj6lG5g62FZrx+d2tiPgZzKmi84H7btXp+IOX1Icd/DE1GHrhQO8SHody2KWYVmCeUr8cuvKsKnDMtZxOuVDgiQ05LfPaLKkNZuU0Db2SBmBSTqMwLmkQjJxGYEJSO2TlNAUplVnW5LRIqUVlJ1zKKceVAkv4STnEPdYV6MmzL4ct/CG926OYUYPUM0f6kLD8jatO6w2FtCqycN6hiNZ/MK/QJtwOq0bqBgpGoaZteNntUkV86xkKWKOqOQ/yp8vTo5mpxZwHhQVjsUZVyYMiIf8oLRmLNaqRXr14pax0tT6sgLFYo4jm3vGJvhZ9MpbHmL5jHv/H9K1YTG/cbVBSvIwrhwAAAABJRU5ErkJggg==" class="xdf_header_right_search_icon" data-v-ac1a0d2e> <input type="text" placeholder="课程或班号" value="" data-v-ac1a0d2e> <img src="//images.xdf.cn/abroad/xdf-icon-input-clear@2x.png" class="xdf_header_right_close_icon" style="display:none;" data-v-ac1a0d2e></div> <div class="xdf_login" style="display:none;" data-v-ac1a0d2e><div class="xdf_login_info" style="display:none;" data-v-ac1a0d2e><span class="xdf_login_user" data-v-ac1a0d2e>您好
+        </span> <a href="//login.xdf.cn/logout.html?redirect_uri=&amp;app_id=souke" target="_self" class="xdf_login_button logout" data-v-ac1a0d2e>退出</a></div> <a href="//login.xdf.cn/sso/login?app_id=souke&amp;response_type=code&amp;scope=login&amp;ehr_org_id=105&amp;redirect_uri=&amp;state=switch_account=false&amp;app_id=souke" class="xdf_login_button login" data-v-ac1a0d2e><div data-v-ac1a0d2e>登录</div></a></div></div></div></div>  <div class="xdf_navigation" data-v-712079d2 data-v-32e0dc2c><ul class="xdf_navigation_content" data-v-712079d2><li class="xdf_navigation_item" data-v-5e939e1a data-v-712079d2><a href="https://iedu.xdf.cn" target="_blank" data-v-5e939e1a>首页</a> <!----></li><li class="xdf_navigation_item" data-v-5e939e1a data-v-712079d2><a href="https://ielts.xdf.cn/" target="_blank" data-v-5e939e1a>雅思</a> <div class="home_nav_sub" data-v-5e939e1a><div class="home_nav_sub_content" data-v-5e939e1a><a href="https://ielts.xdf.cn/list_2675_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          备考攻略
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_2677_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          报考指南
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_1066_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          雅思口语
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_1067_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          雅思听力
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_1068_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          雅思写作
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_1069_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          雅思词汇
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_1070_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          雅思阅读
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/koolearn" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          雅思网课
+          <div style="display:none;" data-v-5e939e1a></div></a></div> <div class="home_nav_sub_content" data-v-5e939e1a><a href="https://ielts.xdf.cn/list_2675_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          备考攻略
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_2677_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          报考指南
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_1066_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          雅思口语
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_1067_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          雅思听力
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_1068_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          雅思写作
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_1069_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          雅思词汇
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/list_1070_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          雅思阅读
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://ielts.xdf.cn/koolearn" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          雅思网课
+          <div style="display:none;" data-v-5e939e1a></div></a></div></div></li><li class="xdf_navigation_item" data-v-5e939e1a data-v-712079d2><a href="https://toefl.xdf.cn/" target="_blank" data-v-5e939e1a>托福</a> <div class="home_nav_sub" data-v-5e939e1a><div class="home_nav_sub_content" data-v-5e939e1a><a href="https://toefl.xdf.cn/list_1469_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          小托福考试
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_2697_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          备考攻略
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_2698_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          报考指南
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_1076_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          托福口语
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_1077_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          托福听力
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_1078_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          托福写作
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_1079_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          托福词汇
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_1080_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          托福阅读
+          <div style="display:none;" data-v-5e939e1a></div></a></div> <div class="home_nav_sub_content" data-v-5e939e1a><a href="https://toefl.xdf.cn/list_1469_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          小托福考试
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_2697_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          备考攻略
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_2698_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          报考指南
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_1076_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          托福口语
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_1077_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          托福听力
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_1078_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          托福写作
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_1079_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          托福词汇
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://toefl.xdf.cn/list_1080_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          托福阅读
+          <div style="display:none;" data-v-5e939e1a></div></a></div></div></li><li class="xdf_navigation_item" data-v-5e939e1a data-v-712079d2><a href="https://gre.xdf.cn/" target="_blank" data-v-5e939e1a>GRE</a> <div class="home_nav_sub" data-v-5e939e1a><div class="home_nav_sub_content" data-v-5e939e1a><a href="https://gre.xdf.cn/list_2643_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          备考攻略
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://gre.xdf.cn/list_2644_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          考试动态
+          <div style="display:none;" data-v-5e939e1a></div></a></div> <div class="home_nav_sub_content" data-v-5e939e1a><a href="https://gre.xdf.cn/list_2643_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          备考攻略
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://gre.xdf.cn/list_2644_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          考试动态
+          <div style="display:none;" data-v-5e939e1a></div></a></div></div></li><li class="xdf_navigation_item" data-v-5e939e1a data-v-712079d2><a href="https://gmat.xdf.cn/" target="_blank" data-v-5e939e1a>GMAT</a> <div class="home_nav_sub" data-v-5e939e1a><div class="home_nav_sub_content" data-v-5e939e1a><a href="https://gmat.xdf.cn/list_2704_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          备考攻略
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://gmat.xdf.cn/list_2705_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          报考指南
+          <div style="display:none;" data-v-5e939e1a></div></a></div> <div class="home_nav_sub_content" data-v-5e939e1a><a href="https://gmat.xdf.cn/list_2704_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          备考攻略
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://gmat.xdf.cn/list_2705_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          报考指南
+          <div style="display:none;" data-v-5e939e1a></div></a></div></div></li><li class="xdf_navigation_item" data-v-5e939e1a data-v-712079d2><a target="_blank" data-v-5e939e1a>国际课程</a> <div class="home_nav_sub" data-v-5e939e1a><div class="home_nav_sub_content" data-v-5e939e1a><a href="https://sat.xdf.cn/" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          SAT
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://act.xdf.cn/" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          ACT
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://iedu.xdf.cn/list_19721_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          AP
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://iedu.xdf.cn/list_19722_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          A-Level
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://iedu.xdf.cn/list_19723_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          SSAT
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://iedu.xdf.cn/list_20076_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          HKDSE
+          <div style="display:none;" data-v-5e939e1a></div></a></div> <div class="home_nav_sub_content" data-v-5e939e1a><a href="https://sat.xdf.cn/" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          SAT
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://act.xdf.cn/" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          ACT
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://iedu.xdf.cn/list_19721_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          AP
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://iedu.xdf.cn/list_19722_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          A-Level
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://iedu.xdf.cn/list_19723_1.html" target="_blank" class="home_nav_sub_item" style="display:none;" data-v-5e939e1a>
+          SSAT
+          <div style="display:none;" data-v-5e939e1a></div></a><a href="https://iedu.xdf.cn/list_20076_1.html" target="_blank" class="home_nav_sub_item" style="display:;" data-v-5e939e1a>
+          HKDSE
+          <div style="display:none;" data-v-5e939e1a></div></a></div></div></li><li class="xdf_navigation_item" data-v-5e939e1a data-v-712079d2><a href="https://ielts.xdf.cn/list_17996_1.html" target="_blank" data-v-5e939e1a>国际学校</a> <!----></li><li class="xdf_navigation_item" data-v-5e939e1a data-v-712079d2><a href="https://ielts.xdf.cn/list_1064_1.html" target="_blank" data-v-5e939e1a>大学排名</a> <!----></li><li class="xdf_navigation_item" data-v-5e939e1a data-v-712079d2><a href="https://ielts.xdf.cn/list_1356_1.html" target="_blank" data-v-5e939e1a>校区活动</a> <!----></li></ul></div> <div class="xdf_content detail_content_iedu detail_content_undefined" data-v-32e0dc2c><div class="xdf_content_left" data-v-32e0dc2c><div class="xdf_content_info_v0" data-v-25bef9ab data-v-32e0dc2c><div class="xdf_content_info_nav location" data-v-25bef9ab><!----> <i data-v-25bef9ab><a target="_blank" href="https://www.xdf.cn" data-v-25bef9ab>新东方网</a></i><i data-v-25bef9ab><a target="_blank" href="http:/ielts.xdf.cn/" data-v-25bef9ab>雅思首页</a></i><i data-v-25bef9ab><a target="_blank" href="http:/ielts.xdf.cn/list_1065_1.html" data-v-25bef9ab>雅思辅导</a></i><i data-v-25bef9ab><a target="_blank" href="http:/ielts.xdf.cn/list_1068_1.html" data-v-25bef9ab>雅思写作</a></i>
+    正文
+  </div> <div class="xdf_content_title" data-v-25bef9ab>2021雅思小作文动态图词汇</div> <div class="xdf_content_info_basic" data-v-25bef9ab><div data-v-25bef9ab><span class="m-r-16" data-v-25bef9ab><span id="content_source" data-v-25bef9ab>新东方网整理</span> <span style="display:none;" data-v-25bef9ab>|</span> <span id="content_writer" data-v-25bef9ab></span></span> <span data-v-25bef9ab>2021-06-14 09:47</span></div> <div class="xdf_content_info_share_v0" data-v-25bef9ab>
+  分享至
+  <div class="xdf_content_info_share_item"><a id="NaNfenxiang" href="javascript:void(0);"></a> <div class="wechat_content"><div><img src=""><canvas style="display:none;"></canvas></div> <div class="wechat_content_text"><div class="mt-8">1.请使用微信扫码</div> <div>2.打开网页后点击屏幕右上角分享按钮</div></div></div></div> <div class="xdf_content_info_share_item"><a id="NaNfenxiang" target="_blank" href="https://service.weibo.com/share/share.php?url=&amp;title=&amp;pic=https://images.xdf.cn/abroad/share-1024.png"></a></div> <div class="xdf_content_info_share_item"><a id="NaNfenxiang" target="_blank" href="https://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=&amp;title=&amp;pics=https://images.xdf.cn/abroad/share-1024.png&amp;summary="></a></div> <div class="xdf_content_info_share_item"><a id="undefinedfenxiang" href="javascript:void(0)"></a> <div class="wechat_content tip">复制链接</div></div> <div class="tool_tip_msg" style="display:none;"></div></div></div> <xdf-common-rushi-wowen data-hide-when-empty="" data-position-hash="" data-product-category-code="3" style="width:828px;height:220px;border-radius:20px;margin-top:20px;overflow:hidden;" data-v-25bef9ab data-v-32e0dc2c></xdf-common-rushi-wowen> <!----> <div class="xdf_content_detail" data-v-25bef9ab><p>
+	　　从时态,词性,难易搭配和趋势四点来考虑单词上升:
+</p>
+<p>
+	　　Increase -­‐ increase/ grow -­‐ growth/ rise -­‐ rise/ jump -­‐ jump/ go 
+up
+</p>
+<p>
+	　　Recover (recovery) / soar / surge /boom (高端词汇)
+</p>
+<p>
+	　　下降:
+</p>
+<p>
+	　　Decrease -­‐ decrease / fall -­‐ fall/ drop -­‐ drop/ decline -­‐ decline/ 
+go down
+</p>
+<p>
+	　　Dip / slump / plunge / dive (高端词汇)
+</p>
+<p>
+	　　介词短语
+</p>
+<p>
+	　　In(动词)/of(名词) + very / extremely / noticeably/ markedly + big/ large/ 
+enormous / huge-­‐-­‐/small / mild/ gradual/ slight + scale.
+</p>
+<p>
+	　　稳 定 ： steady increase/ increase steadily, hold steady, remain steady, stay 
+constant, keep stable, be/remain static, be consistent, stagnate, stabilise, 
+level off
+</p>
+<p>
+	　　震动： Fluctuate, bounce between … and …
+</p>
+<p>
+	　　大约： about / around / approximately / roughly
+</p>
+<p>
+	　　in the neighborhood of / between… and…
+</p>
+<p>
+	　　显 著 significantly, noticeably, obviously, sharply dramatically, rapidly, 
+steeply, immensely, considerably, markedly
+</p>
+<p>
+	　　平缓稳定 slowly, gradually, steadily, slightly, gently, moderately, subtly, 
+modestly, smoothly
+</p>
+<p>
+	　　波动 fluctuating, swinging, undulating
+</p>
+<p>
+	　　数字: figure / statistics / number / percentage 注意使用代词达到文章词汇丰富，避免文章词汇重复
+</p>
+<p>
+	　　趋势: trend / tendency / movement/ progress  the number of radio audience 
+started to progress toward the reverse direction
+</p>
+<p>
+	　　顶 点 : at its highest level/top position, reach/attain/to a peak of… 
+(maximum/peak),或 peak at…这里的 peak 是动词
+</p>
+<p>
+	　　底点:Hit/reach a floor/ bottom/ base/ valley， 高位持续： reach a plateau
+</p>
+<p>
+	　　低位持续: bottom out(动词短语)
+</p>
+<p>
+	<strong><span style="font-size:14px;">更多内容请关注新东方网。</span></strong> 
+</p></div> <div id="material" data-v-25bef9ab></div> <!----> <!----></div> <!----> <!----> <div class="xdf_content_line" data-v-23cd7ca5 data-v-32e0dc2c></div> <div class="xdf_content_copyright_v0" data-v-41c53806 data-v-32e0dc2c><div class="xdf_content_copyright_title" data-v-41c53806>版权及免责声明</div> <div class="xdf_content_copyright_item mt-16" data-v-41c53806><span data-v-41c53806>①</span>凡本网注明&quot;稿件来源：新东方&quot;的所有图文、音视频等内容，版权均属新东方教育科技集团（含本网和新东方网）所有，未经本网协议授权不得转载、链接、转贴或以其他任何方式复制、发表。经授权使用时必须注明&quot;稿件来源：新东方&quot;，违者本网将依法追究法律责任。
+  </div> <div class="xdf_content_copyright_item" data-v-41c53806><span data-v-41c53806>②</span>本网未注明&quot;稿件来源：新东方&quot;的内容均为转载稿，本网转载仅基于信息传递之目的，并不表示认同其观点或证实其真实性。如拟从本网转载使用，必须保留本网注明的&quot;稿件来源&quot;，并自负版权等法律责任。如擅自篡改为&quot;稿件来源：新东方&quot;，本网将依法追究法律责任。
+  </div> <div class="xdf_content_copyright_item" data-v-41c53806><span data-v-41c53806>③</span>如本网转载稿涉及版权等问题，请作者见稿后在两周内速与新东方网联系，邮箱：adm@xdf.cn。
+  </div></div></div> <div class="xdf_content_right" data-v-32e0dc2c><xdf-common-rushi-wowen data-hide-when-empty="" data-position-hash="" data-product-category-code="3" style="width:290px;height:78px;border-radius:20px;margin-top:20px;overflow:hidden;" data-v-32e0dc2c></xdf-common-rushi-wowen> <!----> <!----> <!----> <!----> <!----> <!----> <div class="xdf_relative_v0 hot" style="display:none;" data-v-6b768d7b data-v-32e0dc2c><div class="xdf_relative_title" data-v-6b768d7b><div class="xdf_relative_title_name" data-v-6b768d7b>热门推荐</div> <div class="xdf_relative_more" data-v-6b768d7b><a id="falsegengduowenzhang" target="_blank" href="http:/ielts.xdf.cn/list_1068_1.html" data-v-6b768d7b>更多</a></div></div> <!----></div> <div class="xdf_relative_v0" style="display:none;" data-v-6b768d7b data-v-32e0dc2c><div class="xdf_relative_title" data-v-6b768d7b><div class="xdf_relative_title_name" data-v-6b768d7b>相关文章</div> <div class="xdf_relative_more" data-v-6b768d7b><a id="falsegengduowenzhang" target="_blank" href="http:/ielts.xdf.cn/list_1068_1.html" data-v-6b768d7b>更多</a></div></div> <!----></div>  <!----></div></div> <div class="xdf_common_bottom_undefined"><!----> <div></div></div></div></div></div></div></div><script>window.__NUXT__=(function(a,b,c,d,e,f,g,h,i,j,k,l){return {layout:"default",data:[{content:{body:["\u003Cp\u003E\n\t　　从时态,词性,难易搭配和趋势四点来考虑单词上升:\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　Increase -­‐ increase\u002F grow -­‐ growth\u002F rise -­‐ rise\u002F jump -­‐ jump\u002F go \nup\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　Recover (recovery) \u002F soar \u002F surge \u002Fboom (高端词汇)\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　下降:\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　Decrease -­‐ decrease \u002F fall -­‐ fall\u002F drop -­‐ drop\u002F decline -­‐ decline\u002F \ngo down\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　Dip \u002F slump \u002F plunge \u002F dive (高端词汇)\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　介词短语\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　In(动词)\u002Fof(名词) + very \u002F extremely \u002F noticeably\u002F markedly + big\u002F large\u002F \nenormous \u002F huge-­‐-­‐\u002Fsmall \u002F mild\u002F gradual\u002F slight + scale.\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　稳 定 ： steady increase\u002F increase steadily, hold steady, remain steady, stay \nconstant, keep stable, be\u002Fremain static, be consistent, stagnate, stabilise, \nlevel off\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　震动： Fluctuate, bounce between … and …\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　大约： about \u002F around \u002F approximately \u002F roughly\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　in the neighborhood of \u002F between… and…\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　显 著 significantly, noticeably, obviously, sharply dramatically, rapidly, \nsteeply, immensely, considerably, markedly\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　平缓稳定 slowly, gradually, steadily, slightly, gently, moderately, subtly, \nmodestly, smoothly\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　波动 fluctuating, swinging, undulating\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　数字: figure \u002F statistics \u002F number \u002F percentage 注意使用代词达到文章词汇丰富，避免文章词汇重复\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　趋势: trend \u002F tendency \u002F movement\u002F progress  the number of radio audience \nstarted to progress toward the reverse direction\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　顶 点 : at its highest level\u002Ftop position, reach\u002Fattain\u002Fto a peak of… \n(maximum\u002Fpeak),或 peak at…这里的 peak 是动词\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　底点:Hit\u002Freach a floor\u002F bottom\u002F base\u002F valley， 高位持续： reach a plateau\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t　　低位持续: bottom out(动词短语)\n\u003C\u002Fp\u003E\n\u003Cp\u003E\n\t\u003Cstrong\u003E\u003Cspan style=\"font-size:14px;\"\u003E更多内容请关注新东方网。\u003C\u002Fspan\u003E\u003C\u002Fstrong\u003E \n\u003C\u002Fp\u003E"],breadcrumb:[{typelink:"https:\u002F\u002Fwww.xdf.cn",typename:"新东方网"},{typelink:"http:\u002Fielts.xdf.cn\u002F",typename:"雅思首页"},{typelink:"http:\u002Fielts.xdf.cn\u002Flist_1065_1.html",typename:"雅思辅导"},{typelink:"http:\u002Fielts.xdf.cn\u002Flist_1068_1.html",typename:c}],articleid:"11192386",articletypeid:g,material:a,recommend:a,activity:h,demonstration:h,article:a,site:{name:"国际教育",href:i,site:j},connection:{deptCode:["guowaikaoshi"]},nav:[{title:"首页",link:i},{title:"雅思",link:"https:\u002F\u002Fielts.xdf.cn\u002F",children:[{title:b,link:"https:\u002F\u002Fielts.xdf.cn\u002Flist_2675_1.html"},{title:d,link:"https:\u002F\u002Fielts.xdf.cn\u002Flist_2677_1.html"},{title:"雅思口语",link:"https:\u002F\u002Fielts.xdf.cn\u002Flist_1066_1.html"},{title:"雅思听力",link:"https:\u002F\u002Fielts.xdf.cn\u002Flist_1067_1.html"},{title:c,link:"https:\u002F\u002Fielts.xdf.cn\u002Flist_1068_1.html"},{title:"雅思词汇",link:"https:\u002F\u002Fielts.xdf.cn\u002Flist_1069_1.html"},{title:"雅思阅读",link:"https:\u002F\u002Fielts.xdf.cn\u002Flist_1070_1.html"},{title:"雅思网课",link:"https:\u002F\u002Fielts.xdf.cn\u002Fkoolearn"}]},{title:"托福",link:"https:\u002F\u002Ftoefl.xdf.cn\u002F",children:[{title:"小托福考试",link:"https:\u002F\u002Ftoefl.xdf.cn\u002Flist_1469_1.html"},{title:b,link:"https:\u002F\u002Ftoefl.xdf.cn\u002Flist_2697_1.html"},{title:d,link:"https:\u002F\u002Ftoefl.xdf.cn\u002Flist_2698_1.html"},{title:"托福口语",link:"https:\u002F\u002Ftoefl.xdf.cn\u002Flist_1076_1.html"},{title:"托福听力",link:"https:\u002F\u002Ftoefl.xdf.cn\u002Flist_1077_1.html"},{title:"托福写作",link:"https:\u002F\u002Ftoefl.xdf.cn\u002Flist_1078_1.html"},{title:"托福词汇",link:"https:\u002F\u002Ftoefl.xdf.cn\u002Flist_1079_1.html"},{title:"托福阅读",link:"https:\u002F\u002Ftoefl.xdf.cn\u002Flist_1080_1.html"}]},{title:"GRE",link:"https:\u002F\u002Fgre.xdf.cn\u002F",children:[{title:b,link:"https:\u002F\u002Fgre.xdf.cn\u002Flist_2643_1.html"},{title:"考试动态",link:"https:\u002F\u002Fgre.xdf.cn\u002Flist_2644_1.html"}]},{title:"GMAT",link:"https:\u002F\u002Fgmat.xdf.cn\u002F",children:[{title:b,link:"https:\u002F\u002Fgmat.xdf.cn\u002Flist_2704_1.html"},{title:d,link:"https:\u002F\u002Fgmat.xdf.cn\u002Flist_2705_1.html"}]},{title:"国际课程",children:[{title:"SAT",link:"https:\u002F\u002Fsat.xdf.cn\u002F"},{title:"ACT",link:"https:\u002F\u002Fact.xdf.cn\u002F"},{title:"AP",link:"https:\u002F\u002Fiedu.xdf.cn\u002Flist_19721_1.html"},{title:"A-Level",link:"https:\u002F\u002Fiedu.xdf.cn\u002Flist_19722_1.html"},{title:"SSAT",link:"https:\u002F\u002Fiedu.xdf.cn\u002Flist_19723_1.html"},{title:"HKDSE",link:"https:\u002F\u002Fiedu.xdf.cn\u002Flist_20076_1.html"}]},{title:"国际学校",link:"https:\u002F\u002Fielts.xdf.cn\u002Flist_17996_1.html"},{title:"大学排名",link:"https:\u002F\u002Fielts.xdf.cn\u002Flist_1064_1.html"},{title:"校区活动",link:"https:\u002F\u002Fielts.xdf.cn\u002Flist_1356_1.html"}],adPositionHush:{top:"b73ce398c39f506af761d2277d853a92",carousel:"82aa4b0af34c2313a562076992e50aa3",sidebar:"bd4c9ab730f5513206b999ec0d90d1fb"},download:{parentid:15225,more:"https:\u002F\u002Fielts.xdf.cn\u002Flist_15225_1.html"},toolsParams:{site:j},qr:[],page:k,resourceConfig:"false",title:"2021雅思小作文动态图词汇",shortTitle:e,writer:e,source:"新东方网整理",keywords:"雅思小作文,雅思写作,动态图词汇",pubdate:1623635252000,description:"新东方网整理了2021雅思小作文动态图词汇，更多内容请关注新东方网。",typeId:"1068",typeName:c,cityCode:f,productCategory:"3",studyPeriodCode:f},page:k,typeid:g,client:"pc"}],fetch:{},error:f,state:{city:{currentCity:{}},"city.type":{},user:{userId:e},"user.type":{}},serverRendered:a,routePath:"\u002F1\u002F1.html",config:{_app:{basePath:l,assetsPath:l,cdnURL:"https:\u002F\u002Fcdn1.xdf.cn\u002Fcms-ssr-app-node\u002F"}}}}(true,"备考攻略","雅思写作","报考指南","",null,"4424_4448_1065_1068",false,"https:\u002F\u002Fiedu.xdf.cn","iedu","1","\u002F"));</script><script src="https://cdn1.xdf.cn/cms-ssr-app-node/runtime-23fde2ff.js" defer></script><script src="https://cdn1.xdf.cn/cms-ssr-app-node/2-5b7b34f2.js" defer></script><script src="https://cdn1.xdf.cn/cms-ssr-app-node/npm.ufo-dfac3128.js" defer></script><script src="https://cdn1.xdf.cn/cms-ssr-app-node/npm.vue-meta-6e3f8a91.js" defer></script><script src="https://cdn1.xdf.cn/cms-ssr-app-node/npm.vuex-b80a0d8a.js" defer></script><script src="https://cdn1.xdf.cn/cms-ssr-app-node/app-2b708f38.js" defer></script><script data-n-head="ssr" before="true" ssr="false" data-body="true">
+      function initReportData (){
+        window.xdfCommonReportData.init('plumbertrace');
+
+        setTimeout(function(){
+          window.xdfCommonReportData.init('exposure');
+        }, 3000);
+      }
+    </script><script data-n-head="ssr" before="true" ssr="false" data-body="true">document.write('<script src="//cdn1.xdf.cn/xdf-common-report-data/resource/js/index.js?fever=' + Math.floor(new Date().getTime().toString().substring(0, 6)) + '" onload="initReportData()"></sc'+'ript>')</script><script data-n-head="ssr" src="//cdn1.xdf.cn/xdf-common-rushi-wowen/index.js" data-body="true"></script><script data-n-head="ssr" src="//www.xdf.cn/zhuanti/tongji/foot.js" async data-body="true"></script>
+  <div class="common-pc-footer">
+  <!-- 底部链接 -->
+<div class="xdf_buttom_links">
+	<div class="xdf_bottom_links_wrap">
+		<div class="xdf_links_content">
+			<div class="xdf_bottom_links_item">
+				<div class="xdf_bottom_links_item_title">
+					关于新东方
+				</div>
+				<ul class="xdf_bottom_links_item_content">
+					<li>
+						<a target="_blank" href="http://www.xdf.cn/info/201906/10948995.html">营业执照</a> 
+					</li>
+					<li>
+						<a target="_blank" href="http://www.xdf.cn/about/law.html">法律声明</a> 
+					</li>
+					<li>
+						<a target="_blank" href="https://www.xdf.cn/zhuanti/privacy-pc/index.html">隐私协议</a> 
+					</li>
+					<li>
+						<a target="_blank" href="http://www.neworiental.org/foundation/index.html">社会责任</a> 
+					</li>
+					<li>
+						<a target="_blank" href="https://investor.neworiental.org/zh-hans">投资者关系</a> 
+					</li>
+				</ul>
+			</div>
+			<div class="xdf_bottom_links_item">
+				<div class="xdf_bottom_links_item_title">
+					最新资讯
+				</div>
+				<ul class="xdf_bottom_links_item_content">
+					<li>
+						<a target="_blank" href="https://iedu.xdf.cn/">国际教育</a> 
+					</li>
+					<li>
+						<a target="_blank" href="https://goabroad.xdf.cn/">留学申请</a> 
+					</li>
+					<li>
+						<a target="_blank" href="https://kaoyan.xdf.cn/">考研</a> 
+					</li>
+		<li>
+						<a target="_blank" href="https://cet4-6.xdf.cn/">四六级</a> 
+					</li>
+					<li>
+						<a target="_blank" href="https://zsb.xdf.cn/">专升本</a> 
+					</li>
+					<li>
+						<a target="_blank" href="https://xyz.xdf.cn/">小语种</a> 
+					</li>
+				</ul>
+			</div>
+			<div class="xdf_bottom_links_item">
+				<div class="xdf_bottom_links_item_title">
+					信息查询
+				</div>
+				<ul class="xdf_bottom_links_item_content">
+					<li>
+						<a target="_blank" href="https://souke.xdf.cn/area/110100.html">校区和报名点</a> 
+					</li>
+					<li>
+						<a target="_blank" href="https://souke.xdf.cn/teacher/info">教师信息</a> 
+					</li>
+				</ul>
+			</div>
+			<div class="xdf_bottom_links_item">
+				<div class="xdf_bottom_links_item_title">
+					学习工具
+				</div>
+				<ul class="xdf_bottom_links_item_content">
+					<li>
+						<a target="_blank" href="https://roombox.xdf.cn/">新东方云教室</a> 
+					</li>
+					<li>
+						<a target="_blank" href="http://www.xdf.cn/info/202111/11229351.html">新东方APP</a> 
+					</li>
+					<li>
+						<a target="_blank" href="http://www.xdf.cn/info/202111/11229350.html">新东方乐词APP</a> 
+					</li>
+				</ul>
+			</div>
+			<div class="xdf_bottom_links_item">
+				<div class="xdf_bottom_links_item_title">
+					加入我们
+				</div>
+				<ul class="xdf_bottom_links_item_content">
+					<li>
+						<a target="_blank" href="http://zhaopin.xdf.cn/">新东方招聘</a> 
+					</li>
+					<li>
+						<a target="_blank" href="https://zhaopin.xdf.cn/social/jobs">社会招聘</a> 
+					</li>
+					<li>
+						<a target="_blank" href="https://zhaopin.xdf.cn/campus">校园招聘</a> 
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div class="xdf_img_box">
+			<div class="xdf_img_box_content">
+				<img class="xdf_bottom_links_img" src="//images.xdf.cn/market/www/pc/market-gzh-qr.png" alt="" /> 
+				<div class="xdf_links_text">
+					新东方公众号
+				</div>
+			</div>
+<!--
+			<div class="xdf_img_box_content m-l-30">
+				<img class="xdf_bottom_links_img" src="//images.xdf.cn/market/www/pc/market-gzh-qr-mini.png" alt="" /> 
+				<div class="xdf_links_text">
+					新东方抖音直播间
+				</div>
+			</div>
+-->
+		</div>
+	</div>
+</div>
+<style>
+.xdf_buttom_links {
+  background: #f5f5f5;
+  padding: 0;
+  margin: 0;
+}
+.xdf_buttom_links * {
+  padding: 0;
+  margin: 0;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap {
+  padding: 60px 0 52px;
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  border-bottom: 1px solid #dddddd;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_links_content {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-right: 102px;
+  width: 550px;
+  list-style: none;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_links_content .xdf_bottom_links_item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_links_content .xdf_bottom_links_item .xdf_bottom_links_item_title {
+  font-size: 16px;
+  font-weight: 400;
+  color: #333333;
+  line-height: 22px;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_links_content .xdf_bottom_links_item .xdf_bottom_links_item_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_links_content .xdf_bottom_links_item .xdf_bottom_links_item_content li {
+  margin-bottom: 8px;
+  height: 20px;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_links_content .xdf_bottom_links_item .xdf_bottom_links_item_content li a {
+  font-size: 14px;
+  font-weight: 300;
+  color: #333333;
+  line-height: 20px;
+  text-decoration: none;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_links_content .xdf_bottom_links_item .xdf_bottom_links_item_content li a:hover {
+  color: #0fa784;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_img_box {
+  display: flex;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_img_box .xdf_img_box_content .xdf_bottom_links_img {
+  display: block;
+  width: 106px;
+  height: 106px;
+  margin: 0 auto;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_img_box .xdf_img_box_content .xdf_links_text {
+  font-size: 14px;
+  font-weight: 300;
+  color: #333333;
+  line-height: 20px;
+  padding-top: 12px;
+  text-align: center;
+  white-space: nowrap;
+}
+.xdf_buttom_links .xdf_bottom_links_wrap .xdf_img_box .m-l-30 {
+  margin-left: 30px;
+}
+.a_tab {
+  opacity: 0.5;
+  font-size: 10px;
+}
+.xdf_bottom_links_wrap {
+  padding: 60px 0 52px !important;
+}
+</style>
+  <div class="xdf_footer_wrap">
+	<div class="xdf_footer_content">
+		<!--基础服务链接-->
+		<div class="xdf_footer_reserved">
+			<p>
+				经营许可证编号：<a rel="nofollow" href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank">京ICP备05067667号-32</a> | 京ICP证060601号 | 
+        <!-- 京网文【2019】5257-605号 | --> <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802021790" target="_blank">京公网安备11010802021790号</a> 
+			</p>
+			<p>
+				Copyright 2011-<span id="nowYear"></span> 新东方教育科技集团有限公司, All Rights Reserved
+			</p>
+			<p>
+				公司总部地址：北京市海淀区海淀中街6号
+			</p>
+			<div class="xdf_footer_imgs">
+				<a href="https://ss.knet.cn/verifyseal.dll?sn=2011050300100008297&ct=df&a=1&pa=0.12573011522181332" target="_blank"> <img src="//file.xdf.cn/201501/cnnic.png" alt="可信网站" /> </a> 
+			</div>
+		</div>
+	</div>
+</div>
+<script>
+  (() => {
+    document.querySelector('#nowYear').innerText = new Date().getFullYear();
+  })();
+</script>
+<style>
+  body::after {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    content: '';
+    z-index: -1;
+    background: #f5f5f5;
+  }
+.xdf_footer_wrap {
+  background: #f5f5f5;
+}
+.xdf_footer_wrap .xdf_footer_content {
+  width: 1200px !important;
+  margin: 0 auto !important;
+}
+.xdf_footer_wrap .xdf_footer_content .xdf_footer_reserved {
+  padding-top: 40px !important;
+  padding-bottom: 80px !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  color: #333333 !important;
+  line-height: 25px !important;
+  position: relative !important;
+  text-align: center !important;
+}
+.xdf_footer_wrap .xdf_footer_content .xdf_footer_reserved p {
+  font-size: 14px !important;
+  font-weight: 300 !important;
+  color: #333333 !important;
+  line-height: 25px !important;
+}
+.xdf_footer_wrap .xdf_footer_content .xdf_footer_reserved p span {
+  color: #333333 !important;
+  font-weight: 300 !important;
+}
+.xdf_footer_wrap .xdf_footer_content .xdf_footer_reserved a {
+  font-size: 14px !important;
+  font-weight: 300 !important;
+  color: #333333 !important;
+  line-height: 25px !important;
+}
+.xdf_footer_wrap .xdf_footer_content .xdf_footer_reserved .xdf_footer_imgs {
+  margin-top: 10px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.xdf_footer_wrap .xdf_footer_content .xdf_footer_reserved .xdf_footer_imgs a {
+  text-decoration: none !important;
+  display: block !important;
+}
+.xdf_footer_wrap .xdf_footer_content .xdf_footer_reserved .xdf_footer_imgs img {
+  display: block !important;
+  height: 42px !important;
+}
+.xdf_footer_wrap .xdf_footer_content .xdf_footer_reserved .xdf_szfw_logo {
+  margin-right: 50px !important;
+}
+/* html { 
+    -webkit-filter: grayscale(100%); 
+    -moz-filter: grayscale(100%); 
+    -ms-filter: grayscale(100%); 
+    -o-filter: grayscale(100%); 
+    filter:progid:DXImageTransform.Microsoft.BasicImage(grayscale=1);  
+    _filter:none; 
+} */
+
+
+.xdf_header{
+z-index: 21!important;
+}
+
+.xdf_content_detail .yyd_2020319{
+ display: none;
+}
+</style>
+</div>
+<style>
+  .common-pc-footer {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+  }
+  .body-page-pc-padding{
+    padding-bottom: 562px!important;
+  }
+</style></body>
+</html>

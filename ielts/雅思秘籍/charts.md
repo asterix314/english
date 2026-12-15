@@ -1,0 +1,508 @@
+# 图表重绘手册（charts.md）
+
+本文件记录《雅思秘籍》附录图表重绘的**规范、技法与踩过的坑**。目标场景：把真题截图里的旧图（通常是上下堆叠、字小、四周有大片空白）重画成排进书里的干净横版图。
+
+---
+
+## 〇、环境
+
+| 用途 | 命令 |
+|---|---|
+| Python（有 numpy / cv2 / Pillow，系统 python3 没有） | `~/work/common/.venv/bin/python` |
+| Typst | `typst`（0.15.1，`~/.local/bin`） |
+| lilaq 官方文档（API 拿不准时查这里，比翻包源码快） | https://lilaq.org/docs/category/reference |
+
+**字体**：`Noto Sans` 和 `Noto Sans SC` 本机都有，带真粗体，规范写法照旧：
+
+```typst
+#set text(font: ("Noto Sans", "Noto Sans SC"), size: 10pt, lang: "en")
+```
+
+- **查字体用 `typst fonts | grep -i noto`，不要用 `fc-list`**：`fc-list` 只反映 fontconfig，Typst 走自己那套（也含 Windows 字体目录）。我曾因 `fc-list` 没列 `Noto Sans` 就断言"没装"，还把文档字体全改成 DejaVu，纯属误判。
+- **书里的字体会被 `main.typ` 的 `#show figure: set text(font: ("Noto Sans", ...))` 接管**：`main.typ:61` 这条规则会让所有 `figure` 内容用 Noto Sans。所以探针/图上看到的字体，要按"书里"来判断，别只看独立编译的对照页。
+- 在 figure 内容块内部再 `set text(...)` 是生效的（bookly + orly 下实测三种写法都正常），但**没必要**——除非要和书里不同的字体。
+
+**版心实测**：`bookly` + `orly`、A4、`open-right: false`。用第 241 页那张老图反推：`width: 80%` 时墨迹宽 12.01cm ⇒ 可用宽度 **≈ 15.0cm**（编号列表项的缩进已扣掉）。正文无编号处可到 18.4cm，但真题库里的图都在列表项内，**150mm 是上限**。
+
+所以给真题库画图时把画布宽设为 **151mm**（标题一行放得下），插入时不写 `width:`，让它 100% 输出——这样 10pt 就是纸上真 10pt。若沿用 `width: 82%` 之类，图会被缩到 12.5cm，10pt 实际只剩 8.3pt。
+
+
+---
+
+## 一、出图规范（硬性要求）
+
+### 1.0 文字：逐字照抄原图
+
+- **标题、图例项、坐标轴文字、表头、每一格数据，一律逐字沿用原图**——不改写、不改大小写、不改标点、不添加任何说明性词语（如给孩子图补 "by age group"）。
+- 原图的书写习惯也照抄：`Home Ownership in Australia (1981-2011)` 里用半角连字符 `1981-2011`，就不要改成 en dash `1981–2011`；`Ownership` 的大写 O 也保留。
+- 核对方法：把原图标题/图例裁出来放大看一眼，别凭记忆写。
+
+### 1.0b 图例成栏时默认左对齐
+
+**竖排 / 成列的图例，一律默认左对齐**（用户明确要求）：每条「色块或线样 + 文字」的文字起点必须落在同一 x 上。不要依赖 `grid(columns: (auto, auto))` 或 `align: horizon`——auto 列会随每条文字宽度变化，让整行跟着居中漂移。做法：用 `measure()` 量出最长标签宽度作固定列宽，线样列也定宽，`align: (left + horizon, left + horizon)`：
+
+```typst
+#let longest = series.map(s => measure(text(size: 9pt)[#s.name]).width).reduce(calc.max)
+grid(
+  columns: (swatch-w, longest),
+  column-gutter: 5mm,
+  align: (left + horizon, left + horizon),
+  sample(s), [#s.name],
+)
+```
+
+只有原图本身是居中排的图例才破例居中，且要在注释里写明理由。
+
+### 1.1 画幅：优先 2.5:1
+
+真题库里的图**优先做成 2.5:1**（宽 151mm ⇒ 高 60.4mm）。用户明确偏好这个比例。
+之前用过的 16:9 仍可作为备选，但新图默认 2.5:1。
+
+真题库里的图统一做成 **16:9**（宽 151mm ⇒ 高 84.94mm），插进书里正好占满版心、上下留白规整。实现：
+
+- 渲染入口页面直接 `#set page(width: 151mm, height: 84.9375mm, margin: 0mm, fill: none)`；
+- 图内容比 151mm 略宽时（y 轴标签会伸出绘图区），给页面加 `#pad(left: 6mm, right: 6mm, top: 1mm, bottom: 1mm)` 再居中，否则左侧刻度会被页面边界裁掉；
+- 图正文排好后用 `scale()` 整体缩放进"画布 − 2mm"的框里（取 min(宽比,高比)），比例 100% 由画布决定，不受图内标题/图例行高影响；
+- **插图时不要写 `width:`**：留 `width: 80%` / `86%` / `110%` / `120%` 会把图缩到 12cm 或撑出版心被裁。替换图时一定顺手删掉旧的 `width`，替换完用 `pdfimages -list` 核对每张图的实际打印宽度（应该在 15.2–15.3cm）。
+- 内容宽度要留足余量：`chart_png.py` 按"内容 bbox + bleed（约 1%，见 §3.3）"裁切后，比例应落在目标值 ±0.02；偏大说明内容顶到了页面右边界，把图表宽度收几毫米。
+
+
+
+所有交付的 PNG 必须同时满足四条：
+
+| # | 规范 | 做法 |
+|---|---|---|
+| 1 | **无衬线字体，10pt** | `#set text(font: ("Noto Sans", "Noto Sans SC"), size: 10pt)` |
+| 2 | **标题加粗** | `#text(size: 10pt, weight: "bold")[...]` |
+| 3 | **背景透明** | 页面 `fill: none`；不得铺白色底 |
+| 4 | **裁掉四周空白** | 渲染后按内容 bbox 裁切，仅留 ≤24px 内边距 |
+
+字体声明**必须写进渲染探针**。Typst 默认是衬线体，漏写这一行会静默回退，成图与书内其他图格格不入——这是本会话犯过的错，且靠肉眼在小图上看不出来，必须放大标题看字形有没有衬线脚。
+
+### 1.2 位图 → SVG 转换
+
+把旧位图转成 SVG 时，同样遵守上面的风格偏好（用户 2026-12-15 明确要求）：
+
+- **全部文字用无衬线 `Noto Sans`**（`font-family="Noto Sans, Noto Sans SC, sans-serif"`），原图里即使是衬线字（如尺寸标注的 Times）也改成无衬线，不留衬线。
+- 文字逐字照抄原图，保持原有字重关系（原图粗体就 bold，原图常规就 regular）；标题仍加粗。
+- 背景透明，不加白底。
+- **不要逐像素描摹扫描件**（用户 2026-12-15 明确要求）：先辨认每个图形是什么对象，再用规整的直线、圆弧、圆和统一的线宽重绘；忽略纸张扫描造成的毛边、断裂、噪点和歪斜。重复对象（房屋、汽车、电塔）用同一套干净造型。参考实现：`.charts/waste_redraw.py`（生活垃圾发电）。
+- 线稿与文字分开处理：先清掉原文字只追踪线稿，再用 SVG `<text>` 放回文字，不要把整张图直接 vtracer（字会被描成模糊块）。扫描噪点多的图不要只靠 vtracer 降噪，按上面的语义重绘。
+- 可以小幅移动图标/符号/引线来给文字让位（用户 2026-12-15 允许）；但不得改变符号含义、连接关系或文字内容。
+- 工具：`~/work/common/.venv` 已装 vtracer 1.0.0；不必再用工作区 `.charts/pylibs` 的临时副本。
+
+**lilaq 重绘一律导出 SVG 入书（用户 2026-12-15 明确要求）**：以后每次 lilaq 重绘都要导出**黑白或灰阶的 SVG** 放进书里，不再用 PNG。做法：渲染入口直接 `typst compile --root . <图名>_渲染.typ images/<图名>.svg`，书里 `image("../images/<图名>.svg")`。线条只能用黑、白、灰阶，靠线型（实线/虚线/点线/点划线）和灰阶深浅区分；文字导出后转成路径，不依赖字体。
+
+---
+
+## 二、审美偏好（软性，但同等重要）
+
+记录的这些偏好来自审阅意见，属于"默认就这么做"：
+
+- **横版优先**。原图纵向堆叠的两栏，一律改成左右并排（`grid(columns: (1fr, 1fr))`）。成品比例多在 2:1 ~ 3.5:1。
+- **压扁纵向**。柱状图高度常用 2.5–3.5cm；宁可牺牲一点竖向精度，也要让图排得下、不占版面。
+- **留白要"呼吸感"**。两栏之间的 `column-gutter` 常给到 3–4.6em，实测两绘图区之间留 170–600px 空隙才舒服。**图 + 表并排**时用户偏好再宽一点，实测 `column-gutter: 14mm`（图宽 56mm、表 ~76mm）比 9mm 舒服。
+- **两栏标题必须齐平**。用 `align: top` 对齐单元格顶部；若某一栏主体需要下移，**在标题之后**插 `#v(...)`，绝不能改用 `align: horizon`（那会把标题一起带偏）。
+- **纯白填充要加描边**。透明底上白色柱完全看不见，必须配 0.6–0.9pt 深色描边。
+- **灰阶层级拉开**。2016/2017 这类对照系列，两档灰至少差 100 级（如 `luma(95)` vs `luma(204)`），否则缩版后分不清。
+- **数据点写成一维/二维数组并加注释**，方便手工校准：
+
+  ```typst
+  #let house-16 = (510, 301, 431, 282)
+  #let house-17 = (541, 380, 541, 318)
+  ```
+
+- **图例**：多面板共用时放底部横排，用 `grid(columns: (1fr,)*N, align: center)` 均匀铺满宽度；单面板或空间紧张时用 `stack(dir: ttb)` 竖排。lilaq 内置 legend 在窄图里会压到数据区，一般不用。
+
+---
+
+## 三、核心工作流
+
+### 3.1 探针模式（**强制**：先探针，再等用户点头）
+
+**铁律：不要自己替换原图。** 重绘稿先做成探针插在原图**正上方**，用户核对数据点与版式、明确说"可以替换"之后，才允许生成 PNG 覆盖 `images/*.png`。提前覆盖过一次（2026-12-13，四国预期寿命），用户当场制止——恢复原图还得靠 `git show HEAD:<path>`，白费一轮。
+
+流程：
+
+1. 从原图逐像素量取数据点
+2. 重绘稿写成**可复用模块** `appendix/probes/<图名>.typ`，里面导出 `#let probe-figure() = figure(...)`：
+   - `kind: image`、`numbering: none`、`outlined: false`、`supplement: [探针]`——**不许占图号、不许进图表目录**，否则后面所有「图 C.x / 表 C.x」编号全被顶偏
+   - 标题写在 figure 内部（不靠 caption 当标题）
+3. 在 `appendix/小作文真题库.typ` 顶部加 `#import "probes/<图名>.typ": probe-figure as probe-<图名>`，并在原图 `#figure(...)` **正上方**写一行 `#probe-<图名>()`，加注释说明"确认后替换原图并删掉本段与 import"
+4. **交付前必须按整书规则验证**（用户明确要求）。做法：复制 `main.typ` 到 `preview/main.typ`，只把 `#include` 删到剩 `appendix/小作文真题库.typ`，并把 `utils.typ`、图片、include 的路径改成以 `/` 开头的根相对形式。这套**保留全部书级规则**（bookly 主题、`#show figure`、页眉页脚、TOC/LOF、页码），34 页、7 秒编完，比以前那种"只编一章"的 harness 真实得多。`appendix/probes/chapter_check.typ` 只能用来检查有无编译错误，**不能代替这一步**——它缺 `main.typ` 的 `#show figure: set text(...)`，字体、图号、页边距全都不一样。
+
+   验证分两级：
+   - **快（看数据/版式）**：对照页 `appendix/probes/<图名>_对照.typ`，上半 `#probe-figure()`、下半 `#image("/images/<原图>.png", width: 92%)`，中间一条细线隔开。`typst compile --root . appendix/probes/<图名>_对照.typ <预览>.png --ppi 300`，一两秒出图，能直接比数据点
+   - **慢（确认插进书里没错位）**：只编这一章。用最小 harness `appendix/probes/chapter_check.typ`，`#show: bookly.with(...)` 配同样的 theme/fonts/config-options，再 `#show: appendix` + `#include "/appendix/小作文真题库.typ"`；20 多页、几秒到十几秒。直接 `typst compile appendix/小作文真题库.typ` 会失败（`bookly-themes.typ` 里 `states.theme.get()` 是 none），必须套这一层
+   - 两种都要 `--root .`，import/图片路径用 `/appendix/...`、`/images/...` 这类**以 `/` 开头**的根相对路径，否则报 "would escape the project root"
+5. **等用户核对。** 用户点头后：`chart_png.py` 渲染 **400ppi** 覆盖 `images/*.png`，书中保留用户手设的 `width:`，删探针调用 + probes import；若该文件再无 `lq.` 调用则移除 `lilaq` import
+
+**一个源文件，两个入口**（避免"探针好看、成品走样"）：探针模块里把图正文抽成 `#let chart-block = [...]`，`#probe-figure()` 只是 `figure(chart-block, ...)` 的包装；再配一个 `probes/<图名>_渲染.typ`：
+
+```typst
+#import "/appendix/probes/<图名>.typ": chart-block
+#set page(width: 151mm, height: auto, margin: (x: 2mm, y: 2mm), fill: none)
+#set text(font: ("Noto Sans", "Noto Sans SC"), size: 10pt, lang: "en")
+#chart-block
+```
+
+```bash
+python3 scrape/chart_png.py appendix/probes/<图名>_渲染.typ \
+  ../雅思秘籍/images/<图名>.png --ppi 400 --root .
+```
+
+`chart_png.py` 已支持 `--root`，从子目录渲染时必带。探针里调过的位置/栏距/填充会原样进成品，不存在两边各改一遍的问题。
+
+**别留同名旧源文件**：`scrape/figures/` 里曾有一份早期的 `t1_四国预期寿命.typ`（Korea 浅灰、栏距 9mm），和成品不一致，很容易拿错。图正文只留 `appendix/probes/<图名>.typ` 一处；`scrape/figures/` 里的同名文件改成一行"已废弃"的说明。
+
+**探针模块的两个坑**：
+
+- `figure` 里的 `table` 会被主题规则染色。`bookly` 的 `orly` 主题有 `show table.cell.where(y: 0): set text(weight: "bold", fill: white)` + `set table(fill: (_, y) => if y == 0 {black})`，表头会变成**黑底白字**。要在自己的 table 里显式压回去：`fill: none`，每个表头 cell 写成 `#text(weight: "bold", fill: ink)[...]`。
+- 表头加粗后会变宽，列宽必须按**粗体**重量。10pt Noto Sans 实测：`Country` 40.2pt、`Life expectancy` 77.7pt、`Change from` 64.4pt、`Indonesia` 49.4pt（粗体比常规宽约 6–8%）。按常规字重量算列宽会折行。
+
+**用户核对完之后我该做的**：不要主动问"要不要我继续替换"——用户会自己说。探针挂着就是挂着。
+
+### 3.2 从原图量取数据
+
+**关键**：先建立坐标映射，再逐柱取顶。
+
+```python
+# 找网格线（去噪：要求整行大部分 x 都落在灰阶区间内）
+rows = [y for y in range(h)
+        if sum(1 for x in range(x0, x1) if 210 < gray(x, y) < 245) > (x1-x0)*0.6]
+# 0 与最大值对应的行 → 比例尺
+```
+
+**踩坑清单**：
+
+- **网格线会被当成柱顶**。柱顶检测要排除网格灰（约 211–230），判据：`alpha>150` 且 `abs(gray-211)>12`；或从基线向上扫、遇到连续 3–4 行空白才停。
+- **透明背景的像素 RGB 可能是 0**。必须用 `alpha > 200` 筛真像素，否则整片透明区会被当成深色。
+- **相邻线污染**（折线图尤其严重）。单列采样会串色，改为 ±8px 窗口内聚簇，再选"最接近预期值"的簇。
+- **细边框 alpha 偏低**。200dpi 下表格横线可能只有 1px 且 alpha<200，用 `alpha>150 且 gray<190` 才能拿全；漏掉两条会让表格中心算偏十几像素。
+- **加密网格掩盖结构**。检测不到全部网格线时，用间距外推补全缺失的那条。
+
+### 3.3 渲染与裁切
+
+**默认 `--ppi 400`**（2026-12 起，用户拍板；此前是 600）。400 下内容印刷有效 DPI 约 390（满版）/500（`width: 78%`）/330（`width: 120%`），全部高于 300 的印刷底线，8.5–10pt 刻度字仍清晰；文件约比 600 小一半。600 不是不行，只是对这批图纯属浪费。已装的几张 600 图不回炉重渲——混用 PPI 在纸上完全看不出，重渲只是徒劳。
+
+```bash
+~/work/common/.venv/bin/python scrape/chart_png.py \
+  scrape/figures/t1_xxx.typ images/xxx.png --ppi 400
+```
+
+`scrape/chart_png.py` 已封装「渲染 + 按内容密度裁切 + 保守外扩」，替代以前手搓的渲染脚本。要点：
+
+```python
+# 按"内容密度"裁切，不能直接用 getbbox()
+rows = [y for y in range(h) if sum(1 for x in range(w) if alpha(x,y) > 80) > 50]
+cols = [x for x in range(w) if sum(1 for y in range(h) if alpha(x,y) > 80) > 20]
+# 每边外扩 max(pad, 内容尺寸 × bleed)，bleed 默认 0.01（约留 1% 空白）
+```
+
+`getbbox()` 会被个位数像素的噪点拉大边界（实测让成品从 1420px 高变成 1762px），必须用密度阈值。
+
+**裁切宁松勿紧（bleed ≈ 1%）**：只外扩固定 24px 曾把 y 轴刻度标签的最左一位数字裁掉——画布 `PAD-X` 小于标签伸出量时，"最左缘内容 + 24px"仍不够。现在 `content_box` 每边取 `max(pad, round(内容宽或高 × bleed))`（内容宽 151mm 时：600ppi ≈ 35px、400ppi ≈ 23px；pad 下限 24px 在 400 下通常仍是主导）。**注意副作用**：当页面边距小于这个 bleed 时，裁切会顶到页面边界吃不满 1%，所以 .typ 里的 `PAD-X/PAD-Y` 要 ≥ bleed 对应的像素（1%×151mm≈1.5mm，即渲染入口 PAD 建议 ≥1.6mm），否则等于没加。成品比例因此可能偏离目标 0.01 左右；要严格 2.5:1 就仍以画布比例为准、内容两侧留够余量，别指望裁切来兜底。
+
+**比例校准**：想要精确 2:1 之类，必须看**裁切后**的内容比例反推图表高度，不能看页面渲染尺寸——标题、图例、轴标签占的边距裁掉后会消失。例如 5.95cm 图表排出 2.03，裁完只有 1.72，得降到 4.76cm 才得到 2.001。
+
+---
+
+## 四、lilaq 技法
+
+### 4.1 模式
+
+`{}` 是**代码模式**（不能写 `#`）；`[]` 是**内容模式**（必须写 `#`）。figure 的第一个位置参数直接写成 `[ ... ]`，全程 markup 模式最省心：
+
+```typst
+#figure(
+  [
+    #set text(font: ("Noto Sans", "Noto Sans SC"), size: 10pt)
+    #let data = (1, 2, 3)
+    #lq.diagram(...)
+  ],
+  caption: [...],
+)
+```
+
+### 4.2 去轴线但保留刻度
+
+**先看默认值**：lilaq 的轴默认 `mirror: auto`，会在绘图区**右侧/上方也画一套刻度**（细看才发现，成品上很脏）。凡是「只留左侧 y 刻度 + 底部 x 刻度」的图，三个轴参数都要显式写 `mirror: none`：
+
+```typst
+yaxis: (ticks: ..., stroke: none, mirror: none, subticks: none),
+```
+
+lilaq 的 **tick 描边默认继承 spine**，所以 `stroke: none` 会把刻度一起干掉。要么给 `tick-args` 显式设 stroke，要么用 `lq.place()` 在 y 负值处手绘短竖线 + 文字：
+
+```typst
+// x 轴只留刻度与年份
+xaxis: (ticks: none, stroke: none, mirror: none, subticks: none),
+..years.map(y => lq.place(y, -0.6, align: center + top,
+  line(length: 5pt, angle: 90deg, stroke: 0.8pt + luma(70)))),
+..years.map(y => lq.place(y, -4.2, align: center + top,
+  text(size: 10pt)[#y])),
+```
+
+### 4.2b 轴刻度文字：直接交给 lilaq
+
+**规范：刻度文字直接用 `xaxis: (ticks: ...)` / `yaxis: (ticks: ...)` 给，不要用 `lq.place` 手画。**
+
+- lilaq 会给 tick 内容套自己的默认字体，所以在 tick 里写 `text(font: ...)` 通常不起作用。**这一点用户已明确接受**——不去跟它较劲。
+- 独立编译时会看到刻度是衬线、正文是无衬线；插进书里后 `main.typ` 的 `#show figure: set text(...)` 会接管，呈现是完整的，不用担心。
+- 之前为了让刻度字体可控，我改用 `lq.place` 手绘标签，结果踩了一串坑（`lq.place` 没有 `dx/dy` 要绕 `box(inset:)`；包刻度的 box 高度不够会把短线裁掉；年份标签要额外给下边距才能落到轴下方）。**这些都不要了**，手绘只用于原本就该手绘的元素（例如标注、引线）。
+
+### 4.3 分组柱：用公式算，别试错
+
+`width`、`offset` 都是数据坐标单位：
+
+- 组内间距 = `2·offset − width`
+- 一组总宽 = `2·offset + width`
+- 组间间距 = `1 − 组总宽`
+
+调间距前先想清楚是改**组内**还是**组间**，套公式算一次就到位。柱宽和 offset 要一起改，只改 offset 会导致重叠。
+
+```typst
+lq.bar(range(4), a, width: 0.30, offset: -0.17, ...)
+lq.bar(range(4), b, width: 0.30, offset:  0.17, ...)
+```
+
+### 4.4 截断 y 轴
+
+只设 `ylim: (200, 700)` 不够——柱子仍从 0 画起，底部被裁。必须同时给每根柱传 `base`：
+
+```typst
+ylim: (200, 700),
+lq.bar(..., base: 200, ...),
+```
+
+### 4.5 **千万不要用 `lq.bar` 的 `label:`**
+
+`label:` 会让 lilaq 把它当图例条目处理，导致柱子高度渲染错误（实测 60.1 被画成 50）。分组柱图一律去掉 `label:`，自己用 `grid` 画图例。这个 bug 极难从图上看出，必须靠像素回测才能发现。
+
+### 4.6 饼图
+
+lilaq 没有饼图类型，用 `polygon` 手绘：圆心 + 逐度逼近的弧上点。
+
+```typst
+let pts = ((R, R),)
+for k in range(steps + 1) {
+  let a = a0 + (a1 - a0) * k / steps
+  pts.push((R + R * calc.sin(a), R - R * calc.cos(a)))
+}
+polygon(fill: fills.at(i), stroke: 0.55pt + luma(70), ..pts)
+```
+
+标签定位用 `context` + `measure(lab).width` 算宽度，再 `place(top + left, dx:, dy:)`——直接用 `place(dx:, dy:)` 会以内容框中心为原点，位置会跑偏。
+
+### 4.7 轴刻度标签
+
+`format-ticks` 的参数是 `(ticks, tick-info: ...)`，签名复杂。要给刻度加 `%` 等后缀，最简单是显式传元组：
+
+```typst
+yaxis: (ticks: range(0, 601, step: 100).map(v => (v, [#v%])), ...)
+```
+
+### 4.8 常用绘图参数速查
+
+| 需求 | 写法 |
+|---|---|
+| 线型 | `stroke: 2.2pt + luma(137)`；虚线 `(thickness: 2.2pt, paint: black, dash: (7pt, 4pt))`；点线 `dash: "dotted"` |
+| 去掉数据点标记 | `mark: none` |
+| 网格 | `grid: (stroke: 0.5pt + luma(210))` |
+| 图表尺寸 | `width: 7cm, height: 3.5cm` |
+| 绘图区留白 | `margin: (left: 6%, right: 2%, top: 3%, bottom: 0%)` |
+| 只要横向网格线 | 不要用 `grid:`（它会按 x 刻度也画竖线）；用 `grid: none` + `lq.hlines(..range(...), stroke: 0.5pt + luma(220), min: xmin, max: xmax)` |
+| 单轴要隐藏网格 | `#show: lq.cond-set(lq.grid.with(kind: "x"), stroke: none)`——**必须放在顶层**；塞进 `#let f = { show: ...; lq.diagram(...) }` 里不生效（show 只作用于块内内容，不作用于后续表达式） |
+| 轴两侧都不要 | `mirror: none`（默认 `auto` 会画出右侧/顶部那一套） |
+
+### 4.9 图例与多面板
+
+- **图例别用 lilaq 内置 `legend:`**：窄图里它会压住数据区。自建 `grid`/`stack`。
+- **多面板对齐**：`grid(columns: ..., align: (top, top))` 让各栏顶部齐平；`align: (top, horizon)` 会让每格内容各自垂直居中，标题就跑偏了。
+- **标题要跨栏**：两栏各自带 `title:` 时，栏一窄标题就自动折行（`Life expectancy in four countries, 2008` 在 64mm 里被折成两行）。除非原文就是分开的两个标题，否则把标题提到 `grid` 外面、`align(center, text(weight: "bold"))` 通栏一次。
+- **表格列宽用 `measure()` 量，别猜**：10pt Noto Sans 下 `"Life expectancy"` = 72.1pt、`"Change from"` = 61.5pt、`"Indonesia"` = 46.6pt。列宽 = 最宽单元 + 2×inset，否则不是折行就是右边被裁。
+- **页面宽度必须留够**：`#set page(width: Wmm)` 小于实际内容时，Typst 不会报错，而是直接把最右一列**裁掉**（表格外框消失）。先按估算画，再量 `pdfimages`/裁切结果反推，最后在页面加 `margin: (x: 2.5mm, y: 2mm)` 兜住描边。
+
+
+---
+
+## 五、填充与图案
+
+### 5.0 纯位图"裁切重拼"（图表本身不重画时）
+
+有些图（饼图、示意图）原图的字形和图案已经很对，只是**版式不合**——比如图例横排铺在底下、占掉一整行高度。这时不必重画，直接切块重拼：
+
+- 用 `PIL` 按内容带切：标题 / 饼一（含它的引线标注）/ 饼二 / 每一行图例分开切
+- 图例条目按"上下两项一组"重新组装成块，再在右栏 `paste` 成竖直列表，**x 坐标统一**即左对齐
+- 饼图 `resize(..., Image.LANCZOS)` 等比缩小给右栏腾宽；只有位图才需要这一步
+- 最后按 `getbbox()` 裁到内容、四周补约 1% 的透明边（对齐 `chart_png.py` 现在的 bleed 规则，至少 24px）
+- **图例条目要左对齐**：先把每个条目按自身 `getbbox()` 切紧（原图 Figma/PPT 里文字带缩进，留着缩进就会看起来居中），再以统一 x 粘贴；同组两行共用同一左边界，色块大小一致的条目自然对齐
+- **图例要"和饼水平对齐"**：用饼的实际 `alpha` 上下边界算中心再放图例，而不是均分外框——饼的引线标注会让外框偏高，纯居中看起来图例偏上，实测再下移 ~30px 才顺眼
+- **组间留白**：同组两行间距要小（~10px），三组之间要明显大（~46px），否则六个条目会连成一片、看不出分组
+- **别在整图上反复擦写**：先把每条图例（色块+文字）裁成独立的 RGBA 小图，之后只在这六张小图上排版。在整图上"擦掉→重画→再按 bbox 切"很容易把邻列内容卷进来（实测出现过残留的半个色块、被切掉首字母的 `PhD`）
+- **`getbbox()` 会吃掉字母 P**：`P` 的洞是透明的，bbox 从实心竖笔的左缘开始算，直接切会把首字母前面切掉。按列扫"是否存在非透明像素"找真正的文字起点才稳
+- **补画缺失的边框**：原图里浅色色块（如 #d9d9d9 的 First Degree Science）有时只剩填充没有描边，透明底上就更像"没有框"；用 `ImageDraw.rectangle(outline=..., width=1)` 内描 2px，颜色取其它条目边框色（本例 `#7a7a7a`）
+- **grid 的 `column-gutter` 在相对宽度下会被压成 0**：图例"色块 + 文字"用 `grid(columns: (0.9em, auto), column-gutter: 0.55em, ...)` 时，实测文字紧贴色块。改成三列 `(0.9em, 1em, auto)`，中间放一个空盒当间隔，才稳定
+- 切块时**别把引线标注切掉**：先逐行扫 `alpha>0` 的最左/最右像素，确认每块的真正边界再定裁剪框（本例第二张饼的 `7%`/`11%` 标注从 x≈1429 开始，比饼本身靠左很多）
+
+自动化脚本：`.charts/eng_relayout.py`（一次性，不纳入仓库），成品见 9.0 的「工程公司毕业生学历」。
+
+
+lilaq 的 `fill` 接受 `color` 或 `tiling`（用 `tiling` 做斜线/点阵）。**tiling 里必须自己铺白色底层**，否则图案间隙是透明的：
+
+```typst
+#let hatch-h(gap: 3.6pt, w: 0.9pt) = tiling(size: (8pt, gap), {
+  place(rect(width: 100%, height: 100%, fill: white, stroke: none))
+  place(line(start: (0%, 100%), end: (100%, 100%), stroke: w + black))
+})
+```
+
+注意：`tiling` 的白色底层会让整个柱子不透明。若最终要**全透明底**，去掉底层；若只要"图外透明、柱内不透明"，保留底层。
+
+复刻原图图案时，看**图例色块**而不是柱身——柱身太窄，看不清是横线还是竖线。本会话曾把交叉网格看成竖线、把横线看成竖线，都是靠放大图例色块才纠正。
+
+---
+
+## 六、非图表类：纯表格截图用 ImageMagick
+
+原图只是静态表格时不必重画，切图重拼更快、且能 100% 保真字形。
+
+```bash
+# 1. 按内容带定位每块的精确裁剪框，宁可多切再 -trim
+convert src.png -crop 821x40+0+0 +repage title.png
+convert src.png -crop 712x240+88+80 +repage tbl.png
+convert title.png -trim +repage title_t.png
+
+# 2. 拼前把每块对齐到相同宽度（居中）
+convert can_sub_t.png -background white -gravity center -extent 702x18 c1.png
+
+# 3. 横向拼接（+append），中间插空白块控制间距
+convert -size 70x18 xc:white gap.png
+convert c1.png gap.png c2.png +append +repage subs_row.png
+
+# 4. 纵向堆叠（-append），最后整体加透明 padding
+convert title.png g10.png subs_row.png g10.png tbl_row.png -append +repage out.png
+```
+
+切子标题时窗口开大一点就会把相邻元素带进来，图上会出现"标题重复且上半截被切"——按内容带（逐行暗像素数）定位边界，别凭目测。
+
+白底转透明：`convert x.png -transparent white -alpha on`。
+
+---
+
+## 七、验收清单
+
+每张图交付前跑一遍：
+
+- [ ] **用户已明确说"替换"**（探针阶段不许直接换 PNG，见 3.1）
+- [ ] 裁切后四角 `alpha == 0`
+- [ ] 透明占比合理（纯图表 75–93%）
+- [ ] 标题字形无衬线、10pt（与同字号参考渲染比字形高度）
+- [ ] 数据点像素回测，误差 ≤ 0.8 个数据单位
+- [ ] 多面板时：各栏标题同行、主体中心对齐（差 ≤ 2px）
+- [ ] 表格无「双线」——行高必须容得下 10pt 文字（约 28px），否则字母升部/降部会压到行线上
+- [ ] 书中 `#figure(` 与 `)<label>` 数量一致
+- [ ] 已删除探针代码块；若无 `lq.` 调用则移除 `lilaq` import
+
+---
+
+## 八、已知陷阱速查
+
+| 现象 | 原因 | 对策 |
+|---|---|---|
+| 字体变回衬线 | 探针漏 `#set text(font: ...)` | 补上，放大标题看字形验证 |
+| 柱子高度画错 | 用了 `lq.bar(label: ...)` | 删掉 `label:`，自绘图例 |
+| 柱子底部被裁 | 只改 `ylim` 没改 `base` | `lq.bar(base: ymin)` |
+| 表格出现双线 | 行高 < 文字行高 | 加大 `inset` 的 y 值，别改 stroke |
+| 柱顶测成网格线 | 检测未排除网格灰 | `alpha>150` 且 `abs(gray-211)>12` |
+| 透明区被当深色 | 只读 RGB 未读 alpha | 用 `alpha>200` 筛真像素 |
+| 裁切后尺寸忽大忽小 | `getbbox()` 被噪点拉大 | 改用内容密度阈值 |
+| 两栏标题错位 | 用了 `align: horizon` | 改 `align: top`，主体下沉用 `#v()` |
+| 图例压住数据 | lilaq 内置 legend | 自建 `grid` / `stack` 图例 |
+| 拼接图标题重复 | 裁剪窗口把相邻元素带入 | 按内容带精确切边界 |
+| 表头变黑底白字 | `orly` 主题 `show table.cell.where(y: 0)` | table 里写 `fill: none`，表头 text 显式 `fill: ink` |
+| 表头折行/出界 | 列宽按常规字重量算的，粗体更宽 | 按粗体重新 `measure()`（宽 6–8%） |
+| 右侧一列被无声裁掉 | `page(width:)` 小于内容宽 | 加 `margin: (x: 2.5mm)`，或先 `measure()` 再定页宽 |
+| 探针顶偏图号 | 探针用了默认 figure 编号 | `numbering: none` + `outlined: false` |
+| 一次编译几十分钟 | 用整书 `main.typ` 验证探针 | 单独编 `probes/<图名>_对照.typ` |
+| `would escape the project root` | 从子目录编译、用了 `../` 相对路径 | `--root .` + 以 `/` 开头的根相对路径 |
+| 纯白柱在透明底上消失 | 没描边 | 白柱一律配 0.5pt 深灰描边 |
+| 显示右侧/顶部多一套刻度 | lilaq 轴默认 `mirror: auto` | 各轴显式 `mirror: none` |
+| 查不准有没有装某字体 | 用了 `fc-list` | 用 `typst fonts` |
+| 独立编译和书里字形不一致 | 书里 `#show figure: set text(...)` 会接管 figure 内容 | 以书里（chapter_check）的呈现为准 |
+| 轴刻度字体改不动 | lilaq 内部重设 tick 内容的字体 | **不管它**，用 `ticks:` 正常给 |
+| 图例色块和文字叠在一起 | 外层 `grid` 的 auto/1fr 列把图例压扁，内容溢出 | 图例列宽度 `measure()` 算出来再用，别写死、别用 1fr |
+| 图表里用 `grid` 排多列，列宽全乱 | lilaq 把 diagram 主体里的 `grid` 换成了数据区网格 | 多列排版放在 `lq.diagram` **外面** |
+| 刻度显示成 `90 + "%"` | 标签写成了表达式，被当文本渲染 | 用内容块 `(v, text(size: 10pt, [#v%]))` |
+| 刻度短线看不见 | （只在 `lq.place` 手绘时才会遇到） | 别手绘刻度 |
+| 裁切后左/右贴边、y 轴标签像被切掉 | render 入口 `scale()` 没开 `reflow`，按未缩放尺寸居中导致溢出页面两侧 | `scale(s * 100%, origin: top + left, reflow: true, chart-block)`；或给图块加 `pad(left: ...)` 留出 y 标签伸出量 |
+| `lq.plot` 的线/标记是默认蓝橙红循环色 | 只写了 `stroke`/`mark-color`，没把 `color:` 传进 `lq.plot` 调用 | `lq.plot(xs, ys, color: 灰阶, stroke: 粗细, mark: "d"/"s"/"^", mark-size: ...)`——**`color:` 才是同时管线和标记的参数**，且必须在 plot 调用里显式传；`mark` 收形状字符串（`d` 菱形、`s` 方块、`^` 上三角），不是 `lq.mark.diamond()` |
+
+---
+
+## 九、成品与在途
+
+### 9.0 已替换进书的成品（参考比例）
+
+| 图 | 尺寸 | 比例 | 备注 |
+|---|---|---|---|
+| 澳洲五行业就业占比 | 3552×1706 | 2.08 | 5 条折线，灰阶 + 虚线区分 |
+| 澳洲四行业就业占比 | 151mm 画布 | 2.50 | 图例从底部移到右侧竖排左对齐（services 圆点、manufacturing 浅灰长划点线、agriculture 细实线、mining 黑色粗虚线）；画布 2.5:1；标题 10pt 粗体、标签 10pt；**书里已改用 SVG** `images/澳洲四行业就业占比.svg`（源码 `appendix/probes/澳洲四行业就业占比.typ` + `_渲染.typ`） |
+| 海平面上升损失与人口 | 3565×1420 | 2.51 | 柱状图 + 饼图 + 共享图例 |
+| 澳洲医生性别与出生地 | 4036×1827 | 2.21 | 表 + 双柱状图（上下布局保留） |
+| 东亚四国游客与旅游收入 | 4046×1183 | 3.42 | 表 + 折线图，图例底部横排 |
+| 英国城乡昼夜噪音影响 | 4588×1445 | 3.18 | 位图切块重拼：图例从底部移到右栏竖排左对齐（与绘图区垂直居中）；标题/坐标轴/柱体像素不变；去掉底部图例带与多余留白 |
+| 历史遗址两期变迁 | 1652×1686 | 0.98 | 位图文字重排：清除旧小字后用 Arial 重绘（标题 30px、标签 22px、罗盘字母 13px，原图坐标尺度），线稿 2x 放大；2004 两处 ancient house 改为两行居中以避让间距；脚本 `.charts/hist_relayout.py` |
+| 澳洲四城住房周租金 | 4151×1403 | 2.96 | 双面板分组柱，2016/2017 灰阶对照 |
+| 三航司非洲航线票价 | 4106×1351 | 3.04 | 双面板三系列，y 轴截断自 200 |
+| 美加国际学生人数 | 1522×345 | 4.41 | ImageMagick 切图重拼（纯表格） |
+| 四国预期寿命 | 3518×1539 | 2.29 | 柱状图 + 表格左右并排，标题通栏；表与绘图区垂直居中；Korea 纯白 + 描边；151mm 画布 |
+| 新西兰各年龄段休闲活动时间 | 3490×1872 | 1.86 | 两系列分组柱重绘（老图 Music 系列丢失）；Reading 深灰 / Music 浅灰 + 描边；151mm 画布 |
+| 现场体育赛事观众占比 | 3530×1412 | 2.50 | 三系列分组柱；图例右移竖排；全部柱子 0.5pt 描边；2005=#d9d9d9、2010=#7f7f7f、2015=#000 |
+| 澳洲各年龄段自有住房占比 | 3452×1383 | 2.50 | 重绘：y 轴自 40% 起、图例移到右侧、2.5:1；标题逐字沿用原图；四系列黑/浅灰/点阵/交叉点阵 |
+| 工程公司毕业生学历 | 3019×1021 | 2.96 | 两个饼 + 右栏三组图例：每组两行、色块与文字左对齐、组间 52px；六个色块统一重绘（57×57、2px #7a7a7a 边框），修好原本缺边框的 First Degree Science；饼缩到 0.86 |
+| 美国网络搜索量 | 3498×2261 | 1.55 | 表格 + 折线图纵向堆叠保持不动；折线图 2:1、图例右置竖排（左对齐、间距 14mm）、13 个日期旋转 -45°；标题只对图居中；五条线读数按 0%=y3913、1%=39.76px 量取；**书里已改用 SVG** `images/美国网络搜索量.svg`（渲染入口改成按内容自动量高、底部另留 8mm 防日期标签被裁，原固定 151×151mm 画布底部空 33mm 的问题已修）；表格也居中在与折线图同一栏（`pad(left: 6mm, block(width: 118mm, align(center, tbl)))`），标题与折线图标题同轴 |
+| 英国四机场乘客出行目的 | 3492×890 | 3.92 | **书里已改用 Typst 源码直出的 SVG** `images/英国四机场乘客出行目的.svg`（`scrape/figures/t1_英国四机场乘客出行目的.typ`）：四饼一行在左、图例改到右侧竖排左对齐并按饼圆中心垂直居中；饼半径缩到 14.5mm、饼距 35mm（饼间净空 6mm），删掉标题下的大空带与底部空白；图例与饼之间留 8mm（原 3mm），画布加宽到 195mm；旧的位图切块脚本 `.charts/uk_airports_relayout.py` 已不再使用 |
+| 三国房价走势 | 2325×935 | 2.49 | 三折线灰阶 + 菱形/方块/三角标记；图例右置竖排左对齐，线穿过标记中点（先画标记再画线）；画布 2.5:1；数据按网格线量取（0=y521、750=y157） |
+| 各地区两性工作时间 | 2246×659 | 3.41 | 两张表（Full-time / Part-time）从上下堆叠改为左右并排，栏距 10mm；标题各自栏内两行、断点在 "for" 之后；列宽 measure 定（Country 35/Women 16.2/Men 13.4mm） |
+| 四组人群家务时间 | 151mm 画布 | 2.50 | 四系列分组柱（1985/1995/2005）：Unemployed Women 7/6.5/7、Part-Time 6/6/6、Full-Time 2/1.5/2.8、Men 1/1/1.5；图例从底部移到右侧竖排左对齐（`align(left, stack(...))`，否则 stack 会让各行居中参差不齐）；y 轴标题 `Housework Hours per Day` 用 lilaq 的 `ylabel:`（竖排 -90°）；**书里已改用 SVG** `images/四组人群家务时间.svg`（探针 `appendix/probes/四组人群家务时间.typ` + `_渲染.typ` 直出） |
+| 英国三地区汽车数量 | 2351×939 | 2.50 | 三折线（点划线/实线/点线）重绘；图例从底部移到右侧竖排左对齐；画布 2.5:1；y 轴 30,000,000 千分位刻度；**书里已改用 SVG 版** `images/英国三地区汽车数量.svg`（由 `appendix/probes/英国三地区汽车数量_渲染.typ` 直接 `typst compile … .svg` 导出，文字已转路径、无字体依赖） |
+| 四国医疗支出 | 151mm 画布 | 2.50 | 四条线（实线/虚线/点线/点划线）重绘；图例从底部移到右侧竖排左对齐；2.5:1；**书里已改用 SVG 版** `images/四国医疗支出.svg`（由 `appendix/probes/四国医疗支出_渲染.typ` 直接导出，探针源码 `appendix/probes/四国医疗支出.typ`）；Italy 线用浅灰 `#808080` + 加宽虚线（7pt/3pt）以便区分 |
+| 煤矿场地改建前后 | 151mm 画布 | 3.35 | 双地图左右并排，按 §1.2 语义重绘（不 vtracer 扫描线）：矩形/椭圆/圆角胶囊/阶梯虚线围栏/扇贝树冠/爆炸形弃渣堆；文字全部 Noto Sans、透明底，**标题 10pt 粗体、其余标签 8pt**（较长的标签折成 2–4 行，字号按 `pt × 0.3528 × 1345/151` 换算成 SVG 单位）；爆炸形白底盖住身后椭圆线；**书里已改用 SVG** `images/煤矿场地改建前后.svg`（脚本 `.charts/mine_redraw.py`） |
+
+注：两间厨房布局、生活垃圾发电、煤矿场地改建前后均已生成矢量版并已在书里切换到 SVG：`images/两间厨房布局.svg`（干净原图的线稿追踪）、`images/生活垃圾发电.svg`（按对象语义重绘的干净线稿，脚本 `.charts/waste_redraw.py`）、`images/煤矿场地改建前后.svg`（语义重绘，脚本 `.charts/mine_redraw.py`）。都是 Noto Sans、透明底。
+
+**全部 lilaq / Typst 源码重绘的图已改用 SVG 入书（2026-12-15）**：不再从 PNG 转换，而是由各自 `.typ` 源码直接 `typst compile --root . <源文件> images/<图名>.svg` 导出，书里 `image("../images/<图名>.svg")`。已切换的 11 张：
+
+| 图 | 源码 | 导出入口 |
+|---|---|---|
+| 新西兰各年龄段休闲活动时间 | `appendix/probes/新西兰各年龄段休闲活动时间.typ` | `_渲染.typ` |
+| 四国预期寿命 | `appendix/probes/四国预期寿命.typ` | `_渲染.typ` |
+| 澳洲四行业就业占比 | `appendix/probes/澳洲四行业就业占比.typ` | `_渲染.typ` |
+| 四国电力来源 | `scrape/figures/t1_四国电力来源.typ` | 直接编译该文件（polygon 饼图，非 lilaq） |
+| 现场体育赛事观众占比 | `appendix/probes/现场体育赛事观众占比.typ` | `_渲染.typ` |
+| 澳洲各年龄段自有住房占比 | `appendix/probes/澳洲各年龄段自有住房占比.typ` | `_渲染.typ` |
+| 美国网络搜索量 | `appendix/probes/美国网络搜索量.typ` | `_渲染.typ` |
+| 英国四机场乘客出行目的 | `scrape/figures/t1_英国四机场乘客出行目的.typ` | 直接编译该文件（polygon 饼图，非 lilaq） |
+| 三国房价走势 | `appendix/probes/三国房价走势.typ` | `_渲染.typ` |
+| 公私交通使用占比 | `scrape/figures/t1_公私交通使用占比.typ` | 直接编译该文件 |
+| 五国病床数与手术等候 | `scrape/figures/t1_五国病床数与手术等候.typ` | 直接编译该文件 |
+
+（`scrape/` 目录本身被仓库根 `.gitignore` 忽略，这些 `.typ` 只在本地；`appendix/probes/` 也被忽略。已导出的 SVG 在 `images/` 下，入库。）
+
+### 9.1 探针待确认（**挂着的就是挂着的，不要主动替换**）
+
+| 图 | 探针模块 | 待确认点 |
+|---|---|---|
+| （当前没有挂起的探针） | | |
+
+### 9.2 还没重绘的（按「值得重画」排序）
+
+判据：**原图是纵向堆叠、或者字小到排进书里 <7pt** 才值得重画；地图/流程图/纯表格不在其列。
+
+| 优先 | 图 | 现状 | 打算 |
+|---|---|---|---|
+| 高 | 澳洲农贸市场布局 | 4425×3742 上下两幅地图 | 左右并排（图本身保留位图） |
+| 高 | 五国病床数与手术等候 | 已是 lilaq，但三图挤一行 | 复查字号 |
+| 中 | 七国大城市与其余城市人口 | 分组柱，图例压数据 | 重画 |
+| 中 | 四国电力来源 | 已是重绘饼图 | — |

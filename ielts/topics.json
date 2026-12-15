@@ -1,0 +1,442 @@
+{
+ "C11-T1-T1": {
+  "id": 3407,
+  "category": "饼状图",
+  "topic": null
+ },
+ "C11-T1-T2": {
+  "id": 3408,
+  "category": "同意与否题",
+  "topic": "政府类"
+ },
+ "C11-T2-T1": {
+  "id": 3409,
+  "category": "饼状图",
+  "topic": null
+ },
+ "C11-T2-T2": {
+  "id": 3410,
+  "category": "同意与否题",
+  "topic": "环境类"
+ },
+ "C11-T3-T1": {
+  "id": 3411,
+  "category": "曲线图",
+  "topic": null
+ },
+ "C11-T3-T2": {
+  "id": 3412,
+  "category": "双边讨论题",
+  "topic": "教育类"
+ },
+ "C11-T4-T1": {
+  "id": 3413,
+  "category": "混合图",
+  "topic": null
+ },
+ "C11-T4-T2": {
+  "id": 3414,
+  "category": "双边讨论题",
+  "topic": "政府类"
+ },
+ "C12-T1-T1": {
+  "id": 3381,
+  "category": "柱状图",
+  "topic": null
+ },
+ "C12-T1-T2": {
+  "id": 3382,
+  "category": "双边讨论题",
+  "topic": "科技类"
+ },
+ "C12-T2-T1": {
+  "id": 3383,
+  "category": "地图",
+  "topic": null
+ },
+ "C12-T2-T2": {
+  "id": 3384,
+  "category": "利弊比较题",
+  "topic": "城市化与全球化"
+ },
+ "C12-T3-T1": {
+  "id": 3385,
+  "category": "柱状图",
+  "topic": null
+ },
+ "C12-T3-T2": {
+  "id": 3386,
+  "category": "双边讨论题",
+  "topic": "教育类"
+ },
+ "C12-T4-T1": {
+  "id": 3387,
+  "category": "流程图",
+  "topic": null
+ },
+ "C12-T4-T2": {
+  "id": 3388,
+  "category": "双边讨论题",
+  "topic": "教育类"
+ },
+ "C13-T1-T1": {
+  "id": 3540,
+  "category": "地图",
+  "topic": null
+ },
+ "C13-T1-T2": {
+  "id": 3367,
+  "category": "同意与否题",
+  "topic": "城市化与全球化"
+ },
+ "C13-T2-T1": {
+  "id": 3368,
+  "category": "柱状图",
+  "topic": null
+ },
+ "C13-T2-T2": {
+  "id": 3369,
+  "category": "同意与否题",
+  "topic": "抽象类"
+ },
+ "C13-T3-T1": {
+  "id": 3370,
+  "category": "柱状图",
+  "topic": null
+ },
+ "C13-T3-T2": {
+  "id": 3371,
+  "category": "双边讨论题",
+  "topic": "教育类"
+ },
+ "C13-T4-T1": {
+  "id": 3372,
+  "category": "地图",
+  "topic": null
+ },
+ "C13-T4-T2": {
+  "id": 3373,
+  "category": "报告类",
+  "topic": "城市化与全球化"
+ },
+ "C14-T1-T1": {
+  "id": 3349,
+  "category": "饼状图",
+  "topic": null
+ },
+ "C14-T1-T2": {
+  "id": 3350,
+  "category": "双边讨论题",
+  "topic": "社会生活类"
+ },
+ "C14-T2-T1": {
+  "id": 3351,
+  "category": "混合图",
+  "topic": null
+ },
+ "C14-T2-T2": {
+  "id": 3352,
+  "category": "双边讨论题",
+  "topic": "环境类"
+ },
+ "C14-T3-T1": {
+  "id": 3353,
+  "category": "流程图",
+  "topic": null
+ },
+ "C14-T3-T2": {
+  "id": 3354,
+  "category": "同意与否题",
+  "topic": "社会生活类"
+ },
+ "C14-T4-T1": {
+  "id": 3355,
+  "category": "地图",
+  "topic": null
+ },
+ "C14-T4-T2": {
+  "id": 3356,
+  "category": "报告类",
+  "topic": "社会生活类"
+ },
+ "C15-T1-T1": {
+  "id": 3281,
+  "category": "柱状图",
+  "topic": null
+ },
+ "C15-T1-T2": {
+  "id": 3282,
+  "category": "报告类",
+  "topic": "社会生活类"
+ },
+ "C15-T2-T1": {
+  "id": 3288,
+  "category": "曲线图",
+  "topic": null
+ },
+ "C15-T2-T2": {
+  "id": 3290,
+  "category": "同意与否题",
+  "topic": "科技类"
+ },
+ "C15-T3-T1": {
+  "id": 3321,
+  "category": "流程图",
+  "topic": null
+ },
+ "C15-T3-T2": {
+  "id": 3322,
+  "category": "双边讨论题",
+  "topic": "媒体类"
+ },
+ "C15-T4-T1": {
+  "id": 3326,
+  "category": "混合图",
+  "topic": null
+ },
+ "C15-T4-T2": {
+  "id": 3348,
+  "category": "利弊比较题",
+  "topic": "教育类"
+ },
+ "C16-T1-T1": {
+  "id": 4191,
+  "category": "曲线图",
+  "topic": null
+ },
+ "C16-T1-T2": {
+  "id": 4192,
+  "category": "报告类",
+  "topic": "社会生活类"
+ },
+ "C16-T2-T1": {
+  "id": 4193,
+  "category": "流程图",
+  "topic": null
+ },
+ "C16-T2-T2": {
+  "id": 4194,
+  "category": "报告类",
+  "topic": "社会生活类"
+ },
+ "C16-T3-T1": {
+  "id": 4195,
+  "category": "地图",
+  "topic": null
+ },
+ "C16-T3-T2": {
+  "id": 4196,
+  "category": "同意与否题",
+  "topic": "社会生活类"
+ },
+ "C16-T4-T1": {
+  "id": 4197,
+  "category": "流程图",
+  "topic": null
+ },
+ "C16-T4-T2": {
+  "id": 4199,
+  "category": "利弊比较题",
+  "topic": "教育与科技类"
+ },
+ "C17-T1-T1": {
+  "id": 4807,
+  "category": "地图",
+  "topic": null
+ },
+ "C17-T1-T2": {
+  "id": 4800,
+  "category": "利弊比较题",
+  "topic": "抽象类"
+ },
+ "C17-T2-T1": {
+  "id": 4801,
+  "category": "混合图",
+  "topic": null
+ },
+ "C17-T2-T2": {
+  "id": 4802,
+  "category": "报告类",
+  "topic": "社会生活类"
+ },
+ "C17-T3-T1": {
+  "id": 4803,
+  "category": "柱状图",
+  "topic": null
+ },
+ "C17-T3-T2": {
+  "id": 4804,
+  "category": "双边讨论题",
+  "topic": "社会生活类"
+ },
+ "C17-T4-T1": {
+  "id": 4805,
+  "category": "曲线图",
+  "topic": null
+ },
+ "C17-T4-T2": {
+  "id": 4806,
+  "category": "利弊比较题",
+  "topic": "社会生活类"
+ },
+ "C18-T1-T1": {
+  "id": 5315,
+  "category": "曲线图",
+  "topic": null
+ },
+ "C18-T1-T2": {
+  "id": 5316,
+  "category": "同意与否题",
+  "topic": "科技类"
+ },
+ "C18-T2-T1": {
+  "id": 5317,
+  "category": "柱状图",
+  "topic": null
+ },
+ "C18-T2-T2": {
+  "id": 5318,
+  "category": "双边讨论题",
+  "topic": "教育类"
+ },
+ "C18-T3-T1": {
+  "id": 5319,
+  "category": "地图",
+  "topic": null
+ },
+ "C18-T3-T2": {
+  "id": 5320,
+  "category": "利弊比较题",
+  "topic": "城市化与全球化"
+ },
+ "C18-T4-T1": {
+  "id": 5321,
+  "category": "曲线图",
+  "topic": null
+ },
+ "C18-T4-T2": {
+  "id": 5322,
+  "category": "利弊比较题",
+  "topic": "社会生活类"
+ },
+ "C19-T1-T1": {
+  "id": 8624,
+  "category": "曲线图",
+  "topic": null
+ },
+ "C19-T1-T2": {
+  "id": 8625,
+  "category": "双边讨论题",
+  "topic": "社会生活类"
+ },
+ "C19-T2-T1": {
+  "id": 8626,
+  "category": "地图",
+  "topic": null
+ },
+ "C19-T2-T2": {
+  "id": 8627,
+  "category": "同意与否题",
+  "topic": "社会生活类"
+ },
+ "C19-T3-T1": {
+  "id": 8628,
+  "category": "流程图",
+  "topic": null
+ },
+ "C19-T3-T2": {
+  "id": 8629,
+  "category": "同意与否题",
+  "topic": "社会生活类"
+ },
+ "C19-T4-T1": {
+  "id": 8630,
+  "category": "混合图",
+  "topic": null
+ },
+ "C19-T4-T2": {
+  "id": 8631,
+  "category": "利弊比较题",
+  "topic": "社会生活类"
+ },
+ "C20-T1-T1": {
+  "id": 10106,
+  "category": "表格",
+  "topic": null
+ },
+ "C20-T1-T2": {
+  "id": 10108,
+  "category": "同意与否题",
+  "topic": "环境类"
+ },
+ "C20-T2-T1": {
+  "id": 10122,
+  "category": "地图",
+  "topic": null
+ },
+ "C20-T2-T2": {
+  "id": 10123,
+  "category": "报告类",
+  "topic": "教育类"
+ },
+ "C20-T3-T1": {
+  "id": 10125,
+  "category": "混合图",
+  "topic": null
+ },
+ "C20-T3-T2": {
+  "id": 10126,
+  "category": "利弊比较题",
+  "topic": "社会生活类"
+ },
+ "C20-T4-T1": {
+  "id": 10129,
+  "category": "流程图",
+  "topic": null
+ },
+ "C20-T4-T2": {
+  "id": 10133,
+  "category": "报告类",
+  "topic": "城市化与全球化"
+ },
+ "C21-T1-T1": {
+  "id": 11722,
+  "category": "曲线图",
+  "topic": null
+ },
+ "C21-T1-T2": {
+  "id": 11723,
+  "category": "同意与否题",
+  "topic": "社会生活类"
+ },
+ "C21-T2-T1": {
+  "id": 11724,
+  "category": "地图",
+  "topic": null
+ },
+ "C21-T2-T2": {
+  "id": 11725,
+  "category": "双边讨论题",
+  "topic": "社会生活类"
+ },
+ "C21-T3-T1": {
+  "id": 11726,
+  "category": "流程图",
+  "topic": null
+ },
+ "C21-T3-T2": {
+  "id": 11727,
+  "category": "利弊比较题",
+  "topic": "教育类"
+ },
+ "C21-T4-T1": {
+  "id": 11728,
+  "category": "混合图",
+  "topic": null
+ },
+ "C21-T4-T2": {
+  "id": 11729,
+  "category": "报告类",
+  "topic": "教育类"
+ }
+}

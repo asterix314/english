@@ -1,0 +1,970 @@
+[
+ {
+  "id": 3407,
+  "code": "ielts--c11_xz_t1_t1",
+  "name": "C11-T1-T1",
+  "task_type": "Task 1",
+  "category": "饼状图",
+  "stem_html": "<i><strong>The charts below show the percentage of water used for different purposes in six areas of the world.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493054/e1b0437e42cb43519fd2c982e6d04042.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493054/e1b0437e42cb43519fd2c982e6d04042.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3408,
+  "code": "ielts--c11_xz_t1_t2",
+  "name": "C11-T1-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>Governments should spend money on railways rather than roads.<br><br>To what extent do you agree or disagree with this statement?&nbsp;</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3409,
+  "code": "ielts--c11_xz_t2_t1",
+  "name": "C11-T2-T1",
+  "task_type": "Task 1",
+  "category": "饼状图",
+  "stem_html": "<i><strong>The charts below show the proportions of British students at one university in England who were able to speak other languages in addition to English, in 2000 and 2010.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493055/e495897ab85b436983a4ae20e71a14e9.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493055/e495897ab85b436983a4ae20e71a14e9.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3410,
+  "code": "ielts--c11_xz_t2_t2",
+  "name": "C11-T2-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>Some people claim that not enough of the waste from homes is recycled. They say that the only way to increase recycling is for governments to make it a legal requirement.<br><br>To what extent do you think laws are needed to make people recycle more of their waste?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3411,
+  "code": "ielts--c11_xz_t3_t1",
+  "name": "C11-T3-T1",
+  "task_type": "Task 1",
+  "category": "曲线图",
+  "stem_html": "<i><strong>The graph below shows average carbon dioxide (CO2) emissions per person in the United Kingdom, Sweden, Italy and Portugal between 1967 and 2007.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493056/40d635b1cc024abdbfe9cc75fc92044e.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493056/40d635b1cc024abdbfe9cc75fc92044e.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3412,
+  "code": "ielts--c11_xz_t3_t2",
+  "name": "C11-T3-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some people say that the only reason for learning a foreign language is in order to travel to or work in a foreign country. Others say that these are not the only reasons why someone should learn a foreign language.</strong></i> <br> <br> <i><strong>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3413,
+  "code": "ielts--c11_xz_t4_t1",
+  "name": "C11-T4-T1",
+  "task_type": "Task 1",
+  "category": "混合图",
+  "stem_html": "<i><strong>The table below shows the numbers of visitors to Ashdown Museum during the year before and the year after it was refurbished. The charts show the result of surveys asking visitors how satisfied they were with their visit, during the same two periods.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493057/425d0d819dd743ef8804ec6754e2291c.png\"> <br>&nbsp;",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493057/425d0d819dd743ef8804ec6754e2291c.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3414,
+  "code": "ielts--c11_xz_t4_t2",
+  "name": "C11-T4-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Many governments think that economic progress is their most important goal. Some people, however, think that other types of progress are equally important for a country.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3381,
+  "code": "ielts--c12_xz_t5_t1",
+  "name": "C12-T1-T1",
+  "task_type": "Task 1",
+  "category": "柱状图",
+  "stem_html": "<i><strong>The bar chart below shows the percentage of Australian men and women in different age groups who did regular physical activity in 2010.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493058/ce62f157a43949039d6002b370c388fb.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493058/ce62f157a43949039d6002b370c388fb.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3382,
+  "code": "ielts--c12_xz_t5_t2",
+  "name": "C12-T1-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some people believe that it is good to share as much information as possible in scientific research, business and the academic world. Others believe that some information is too important or too valuable to be shared freely.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3383,
+  "code": "ielts--c12_xz_t6_t1",
+  "name": "C12-T2-T1",
+  "task_type": "Task 1",
+  "category": "地图",
+  "stem_html": "<i><strong>The maps below show the centre of a small town called Islip as it is now, and plans for its development.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493059/a15a980bd0a648a7b35b012feb891ac4.png\"> <br> <br>&nbsp;",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493059/a15a980bd0a648a7b35b012feb891ac4.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3384,
+  "code": "ielts--c12_xz_t6_t2",
+  "name": "C12-T2-T2",
+  "task_type": "Task 2",
+  "category": "利弊比较题",
+  "stem_html": "<i><strong>At the present time, the population of some countries includes a relatively large number of young adults, compared with the number of older people.<br><br>Do the advantages of this situation outweigh the disadvantages?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3385,
+  "code": "ielts--c12_xz_t7_t1",
+  "name": "C12-T3-T1",
+  "task_type": "Task 1",
+  "category": "柱状图",
+  "stem_html": "<i><strong>The chart below shows how frequently people in the USA ate in fast food restaurants between 2003 and 2013.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493060/d26c856725a34aabbebc4a04c05706ae.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493060/d26c856725a34aabbebc4a04c05706ae.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3386,
+  "code": "ielts--c12_xz_t7_t2",
+  "name": "C12-T3-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>In a number of countries, some people think it is necessary to spend large sums of money on constructing new railway lines for very fast trains between cities. Others believe the money should be spent on improving existing public transport.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3387,
+  "code": "ielts--c12_xz_t8_t1",
+  "name": "C12-T4-T1",
+  "task_type": "Task 1",
+  "category": "流程图",
+  "stem_html": "<i><strong>The diagram below shows how geothermal energy is used to produce electricity.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493061/34852328ca0d4de1a68a81fe62244c4f.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493061/34852328ca0d4de1a68a81fe62244c4f.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3388,
+  "code": "ielts--c12_xz_t8_t2",
+  "name": "C12-T4-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some people believe that allowing children to make their own choices on everyday matters (such as food, clothes and entertainment) is likely to result in a society of individuals who only think about their own wishes. Other people believe that it is important for children to make decisions about matters that affect them.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3540,
+  "code": "ielts--c13_xz_t1_t1",
+  "name": "C13-T1-T1",
+  "task_type": "Task 1",
+  "category": "地图",
+  "stem_html": "<i><strong>The two maps below show road access to a city hospital in 2007 and in 2010.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493062/3c572effa49e475494ad2472db9ce0e4.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493062/3c572effa49e475494ad2472db9ce0e4.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3367,
+  "code": "ielts--c13_xz_t1_t2",
+  "name": "C13-T1-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>Living in a country where you have to speak a foreign language can cause serious social problems, as well as practical problems.<br><br>To what extent do you agree or disagree with this statement?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3368,
+  "code": "ielts--c13_xz_t2_t1",
+  "name": "C13-T2-T1",
+  "task_type": "Task 1",
+  "category": "柱状图",
+  "stem_html": "<i><strong>The chart below shows the percentage of households in owned and rented accommodation in England and Wales between 1918 and 2011.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493063/6a3007a063e7485faa49b0914fe94028.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493063/6a3007a063e7485faa49b0914fe94028.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3369,
+  "code": "ielts--c13_xz_t2_t2",
+  "name": "C13-T2-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<p><i><strong>Some people believe that nowadays we have too many choices.<br><br>To what extent do you agree or disagree with this statement?</strong></i><br><br>Give reasons for your answer and include any relevant examples from your own knowledge or experience.<br><br>Write at least 250 words.</p>",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3370,
+  "code": "ielts--c13_xz_t3_t1",
+  "name": "C13-T3-T1",
+  "task_type": "Task 1",
+  "category": "柱状图",
+  "stem_html": "<i><strong>The bar chart below shows the top ten countries for the production and consumption of electricity in 2014.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493064/90e46878dd5d486bbfb1c653809cde5a.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493064/90e46878dd5d486bbfb1c653809cde5a.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3371,
+  "code": "ielts--c13_xz_t3_t2",
+  "name": "C13-T3-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some people say History is one of the most important school subjects. Other people think that, in today’s world, subjects like Science and Technology are more important than History.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3372,
+  "code": "ielts--c13_xz_t4_t1",
+  "name": "C13-T4-T1",
+  "task_type": "Task 1",
+  "category": "地图",
+  "stem_html": "<i><strong>The plans below show the layout of a university’s sports centre now, and how it will look after redevelopment.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493065/9e046974b9d94e6496d3d882dddf9e8d.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493065/9e046974b9d94e6496d3d882dddf9e8d.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3373,
+  "code": "ielts--c13_xz_t4_t2",
+  "name": "C13-T4-T2",
+  "task_type": "Task 2",
+  "category": "报告类",
+  "stem_html": "<i><strong>In spite of the advances made in agriculture, many people around the world still go hungry.<br><br>Why is this the case?<br><br>What can be done about this problem?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3349,
+  "code": "ielts--c14_xz_t1_t1",
+  "name": "C14-T1-T1",
+  "task_type": "Task 1",
+  "category": "饼状图",
+  "stem_html": "<i><strong>The charts below show what percentage of their daily intake of various nutrients the average person in the USA consumes in each meal and in snacks. These nutrients may be unhealthy if eaten too much.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493095/6a7acea8c2f440d8bba99a9684b1652e.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493095/6a7acea8c2f440d8bba99a9684b1652e.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3350,
+  "code": "ielts--c14_xz_t1_t2",
+  "name": "C14-T1-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some people believe that it is best to accept a bad situation, such as an unsatisfactory job or shortage of money. Others argue that it is better to try and improve such situations.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3351,
+  "code": "ielts--c14_xz_t2_t1",
+  "name": "C14-T2-T1",
+  "task_type": "Task 1",
+  "category": "混合图",
+  "stem_html": "<i><strong>The chart below shows the value of one country’s exports in various categories during 2015 and 2016. The table shows the percentage change in each category of exports in 2016 compared with 2015.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493103/4606d0185d064abfa2727850acfd341a.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493103/4606d0185d064abfa2727850acfd341a.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3352,
+  "code": "ielts--c14_xz_t2_t2",
+  "name": "C14-T2-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some people say that the main environmental problem of our time is the loss of particular species of plants and animals. Others say that there are more important environmental problems.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3353,
+  "code": "ielts--c14_xz_t3_t1",
+  "name": "C14-T3-T1",
+  "task_type": "Task 1",
+  "category": "流程图",
+  "stem_html": "<i><strong>The diagram below shows how electricity is generated in a hydroelectric power station.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493107/5c641b793c1a4e0d849a393467c25744.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493107/5c641b793c1a4e0d849a393467c25744.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3354,
+  "code": "ielts--c14_xz_t3_t2",
+  "name": "C14-T3-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>Some people say that music is a good way of bringing people of different cultures and ages together.<br><br>To what extent do you agree or disagree with this opinion?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3355,
+  "code": "ielts--c14_xz_t4_t1",
+  "name": "C14-T4-T1",
+  "task_type": "Task 1",
+  "category": "地图",
+  "stem_html": "<i><strong>The plans below show a public park when it first opened in 1920 and the same park today.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493110/62c6cec9e8574f8a93d74f157c07de8f.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493110/62c6cec9e8574f8a93d74f157c07de8f.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3356,
+  "code": "ielts--c14_xz_t4_t2",
+  "name": "C14-T4-T2",
+  "task_type": "Task 2",
+  "category": "报告类",
+  "stem_html": "<i><strong>Nowadays many people choose to be self-employed, rather than to work for a company or organisation.<br><br>Why might this be the case?<br><br>What could be the disadvantages of being self-employed?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3281,
+  "code": "ielts--c15_xz_t1_t1",
+  "name": "C15-T1-T1",
+  "task_type": "Task 1",
+  "category": "柱状图",
+  "stem_html": "<i><strong>The chart below shows the results of a survey about people’s coffee and tea buying and drinking habits in five Australian cities.</strong></i> <br> <br> <strong><i>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></strong> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493112/8e09e90664644f8bbfa1198c55870743.png\"> <br>&nbsp;",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493112/8e09e90664644f8bbfa1198c55870743.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3282,
+  "code": "ielts--c15_xz_t1_t2",
+  "name": "C15-T1-T2",
+  "task_type": "Task 2",
+  "category": "报告类",
+  "stem_html": "<i><strong>In some countries, owning a home rather than renting one is very important for people.<br><br>Why might this be the case?<br><br>Do you think this is a positive or negative situation?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3288,
+  "code": "ielts--c15_xz_t2_t1",
+  "name": "C15-T2-T1",
+  "task_type": "Task 1",
+  "category": "曲线图",
+  "stem_html": "<i><strong>The graph below shows the number of tourists visiting a particular Caribbean island between 2010 and 2017.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493114/8cee8741d6d74a20a7918a5d36fe18bf.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493114/8cee8741d6d74a20a7918a5d36fe18bf.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3290,
+  "code": "ielts--c15_xz_t2_t2",
+  "name": "C15-T2-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>In the future, nobody will buy printed newspapers or books because they will be able to read everything they want online without paying.<br><br>To what extent do you agree or disagree with this statement?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3321,
+  "code": "ielts--c15_xz_t3_t1",
+  "name": "C15-T3-T1",
+  "task_type": "Task 1",
+  "category": "流程图",
+  "stem_html": "<i><strong>The diagram below shows how instant noodles are manufactured.</strong></i> <br> <br> <strong><i>Summarise the information by selecting and reporting the main features, and make comparisons where relevant. &nbsp;</i></strong> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493115/259d8b9f612e40819d37e0fb928b572f.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493115/259d8b9f612e40819d37e0fb928b572f.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3322,
+  "code": "ielts--c15_xz_t3_t2",
+  "name": "C15-T3-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some people say that advertising is extremely successful at persuading us to buy things. Other people think that advertising is so common that we no longer pay attention to it.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 3326,
+  "code": "ielts--c15_xz_t4_t1",
+  "name": "C15-T4-T1",
+  "task_type": "Task 1",
+  "category": "混合图",
+  "stem_html": "<i><strong>The chart below shows what Anthropology graduates from one university did after finishing their undergraduate degree course. The table shows the salaries of the anthropologists in work after five years.</strong></i> <br> <br> <strong><i>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></strong> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493117/5cf3ac47f5e7444ba48ae01453bcc8f4.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2493000-2494000/2493117/5cf3ac47f5e7444ba48ae01453bcc8f4.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 3348,
+  "code": "ielts--c15_xz_t4_t2",
+  "name": "C15-T4-T2",
+  "task_type": "Task 2",
+  "category": "利弊比较题",
+  "stem_html": "<p><i><strong>In some cultures, children are often told that they can achieve anything if they try hard enough.<br><br>What are the advantages and disadvantages of giving children this message?</strong></i><br><br>Give reasons for your answer and include any relevant examples from your own knowledge or experience.<br><br>Write at least 250 words.</p>",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 4191,
+  "code": "ielts--c16_xz_t1_t1",
+  "name": "C16-T1-T1",
+  "task_type": "Task 1",
+  "category": "曲线图",
+  "stem_html": "<i><strong>The charts below show the changes in ownership of electrical appliances and amount of time spent doing housework in households in one country between 1920 and 2019.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2521000-2522000/2521813/0738e0d455fa48088604a573ca4f6e8a.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2521000-2522000/2521813/0738e0d455fa48088604a573ca4f6e8a.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 4192,
+  "code": "ielts--c16_xz_t1_t2",
+  "name": "C16-T1-T2",
+  "task_type": "Task 2",
+  "category": "报告类",
+  "stem_html": "<i><strong>In some countries, more and more people are becoming interested in finding out about the history of the house or building they live in.</strong></i> <br> <br> <i><strong>What are the reasons for this?</strong></i> <br> <br> <i><strong>How can people research this?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 4193,
+  "code": "ielts--c16_xz_t2_t1",
+  "name": "C16-T2-T1",
+  "task_type": "Task 1",
+  "category": "流程图",
+  "stem_html": "<i><strong>The diagram below shows the manufacturing process for making sugar from sugar cane.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2521000-2522000/2521817/3395c3236ee34b9089e15f2ce4dfc9a9.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2521000-2522000/2521817/3395c3236ee34b9089e15f2ce4dfc9a9.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 4194,
+  "code": "ielts--c16_xz_t2_t2",
+  "name": "C16-T2-T2",
+  "task_type": "Task 2",
+  "category": "报告类",
+  "stem_html": "<i><strong>In their advertising, businesses nowadays usually emphasise that their products are new in some way.</strong></i> <br> <br> <i><strong>Why is this?</strong></i> <br> <br> <i><strong>Do you think it is a positive or negative development?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 4195,
+  "code": "ielts--c16_xz_t3_t1",
+  "name": "C16-T3-T1",
+  "task_type": "Task 1",
+  "category": "地图",
+  "stem_html": "<i><strong>The plans below show the site of an airport now and how it will look after&nbsp;redevelopment next year.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2521000-2522000/2521821/b0292d1d9f294f4a985e1591685caead.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2521000-2522000/2521821/b0292d1d9f294f4a985e1591685caead.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 4196,
+  "code": "ielts--c16_xz_t3_t2",
+  "name": "C16-T3-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>Many manufactured food and drink products contain high levels of sugar, which causes many health problems. Sugary products should be made more expensive to encourage people to consume less sugar.</strong></i> <br> <br> <i><strong>Do you agree or disagree?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 4197,
+  "code": "ielts--c16_xz_t4_t1",
+  "name": "C16-T4-T1",
+  "task_type": "Task 1",
+  "category": "流程图",
+  "stem_html": "<i><strong>The diagram below shows the process for recycling plastic bottles.</strong></i> <br> <br> <i><strong>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2521000-2522000/2521828/2cd41dbc747a4a7c914bce3b0a2b7d58.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2521000-2522000/2521828/2cd41dbc747a4a7c914bce3b0a2b7d58.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 4199,
+  "code": "ielts--c16_xz_t4_t2",
+  "name": "C16-T4-T2",
+  "task_type": "Task 2",
+  "category": "利弊比较题",
+  "stem_html": "<i><strong>In the future all cars, buses and trucks will be driverless. The only people travelling inside these vehicles will be passengers.</strong></i> <br> <br> <i><strong>Do you think the advantages of driverless vehicles outweigh the disadvantages?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 4807,
+  "code": "ielts--c17_xz_t1_t1",
+  "name": "C17-T1-T1",
+  "task_type": "Task 1",
+  "category": "地图",
+  "stem_html": "<i><strong>The maps below show an industrial area in the town of Norbiton, and planned future development of the site.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2599000-2600000/2599236/15da2a289588417daa55798a82f9169f.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2599000-2600000/2599236/15da2a289588417daa55798a82f9169f.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 4800,
+  "code": "ielts--c17_xz_t1_t2",
+  "name": "C17-T1-T2",
+  "task_type": "Task 2",
+  "category": "利弊比较题",
+  "stem_html": "<i><strong>It is important for people to take risks, both in their professional lives and their personal lives.<br><br>Do you think the advantages of taking risks outweigh the disadvantages?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 4801,
+  "code": "ielts--c17_xz_t2_t1",
+  "name": "C17-T2-T1",
+  "task_type": "Task 1",
+  "category": "混合图",
+  "stem_html": "<i><strong>The table and charts below give information on the police budget for 2017 and 2018 in one area of Britain. The table shows where the money came from and the charts show how it was distributed.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <div style=\"text-align:center;\"></div> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2599000-2600000/2599238/91e07dd4fb084edfa473ed10a5f3083d.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2599000-2600000/2599238/91e07dd4fb084edfa473ed10a5f3083d.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 4802,
+  "code": "ielts--c17_xz_t2_t2",
+  "name": "C17-T2-T2",
+  "task_type": "Task 2",
+  "category": "报告类",
+  "stem_html": "<i><strong>Some children spend hours every day on their smartphones.<br><br>Why is this the case?<br><br>Do you think this is a positive or a negative development?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 4803,
+  "code": "ielts--c17_xz_t3_t1",
+  "name": "C17-T3-T1",
+  "task_type": "Task 1",
+  "category": "柱状图",
+  "stem_html": "<i><strong>The chart below gives information about how families in one country spent their weekly income in 1968 and in 2018.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2599000-2600000/2599240/90515c4dfcc447148f4ed7c90be4c274.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2599000-2600000/2599240/90515c4dfcc447148f4ed7c90be4c274.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 4804,
+  "code": "ielts--c17_xz_t3_t2",
+  "name": "C17-T3-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some people believe that professionals, such as doctors and engineers, should be required to work in the country where they did their training. Others believe they should be free to work in another country if they wish.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 4805,
+  "code": "ielts--c17_xz_t4_t1",
+  "name": "C17-T4-T1",
+  "task_type": "Task 1",
+  "category": "曲线图",
+  "stem_html": "<i><strong>The graph below shows the number of shops that closed and the number of new shops that opened in one country between 2011 and 2018.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2599000-2600000/2599242/38b319058bac42dbb22cc8536964f464.png\"> <br>&nbsp;",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2599000-2600000/2599242/38b319058bac42dbb22cc8536964f464.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 4806,
+  "code": "ielts--c17_xz_t4_t2",
+  "name": "C17-T4-T2",
+  "task_type": "Task 2",
+  "category": "利弊比较题",
+  "stem_html": "<i><strong>Nowadays, a growing number of people with health problems are trying alternative medicines and treatments instead of visiting their usual doctor.<br><br>Do you think this is a positive or a negative development?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 5315,
+  "code": "ielts--c18_xz_t1_t1",
+  "name": "C18-T1-T1",
+  "task_type": "Task 1",
+  "category": "曲线图",
+  "stem_html": "<i><strong>The graph below gives information about the percentage of the population in four Asian countries living in cities from 1970 to 2020, with predictions for 2030 and 2040.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2630000-2631000/2630681/c1ffc9e75eda4e7ea6075170bb895fea.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2630000-2631000/2630681/c1ffc9e75eda4e7ea6075170bb895fea.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 5316,
+  "code": "ielts--c18_xz_t1_t2",
+  "name": "C18-T1-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>The most important aim of science should be to improve people's lives.<br><br>To what extent do you agree or disagree with this statement?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 5317,
+  "code": "ielts--c18_xz_t2_t1",
+  "name": "C18-T2-T1",
+  "task_type": "Task 1",
+  "category": "柱状图",
+  "stem_html": "<i><strong>The chart below shows the number of households in the US by their annual income in 2007, 2011 and 2015.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2630000-2631000/2630683/eb49ee793f9a41d7b189770ca76bf296.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2630000-2631000/2630683/eb49ee793f9a41d7b189770ca76bf296.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 5318,
+  "code": "ielts--c18_xz_t2_t2",
+  "name": "C18-T2-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some university students want to learn about other subjects in addition to their main subjects. Others believe it is more important to give all their time and attention to studying for a qualification.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 5319,
+  "code": "ielts--c18_xz_t3_t1",
+  "name": "C18-T3-T1",
+  "task_type": "Task 1",
+  "category": "地图",
+  "stem_html": "<i><strong>The diagram below shows the floor plan of a public library 20 years ago and how it looks now.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2630000-2631000/2630685/80b8b9c63d174d6bb327eb0b5686ee0c.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2630000-2631000/2630685/80b8b9c63d174d6bb327eb0b5686ee0c.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 5320,
+  "code": "ielts--c18_xz_t3_t2",
+  "name": "C18-T3-T2",
+  "task_type": "Task 2",
+  "category": "利弊比较题",
+  "stem_html": "<i><strong>In many countries around the world, rural people are moving to cities, so the population in the countryside is decreasing.<br><br>Do you think this is a positive or a negative development?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 5321,
+  "code": "ielts--c18_xz_t4_t1",
+  "name": "C18-T4-T1",
+  "task_type": "Task 1",
+  "category": "曲线图",
+  "stem_html": "<i><strong>The graph below shows the average monthly change in the prices of three metals during 2014.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2630000-2631000/2630687/125681e35ff544b892b0a7c745147799.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2630000-2631000/2630687/125681e35ff544b892b0a7c745147799.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 5322,
+  "code": "ielts--c18_xz_t4_t2",
+  "name": "C18-T4-T2",
+  "task_type": "Task 2",
+  "category": "利弊比较题",
+  "stem_html": "<i><strong>In many countries, people are now living longer than ever before. Some people say an ageing population creates problems for governments. Other people think there are benefits if society has more elderly people.<br><br>To what extent do the advantages of having an ageing population outweigh the disadvantages?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 8624,
+  "code": "ielts--c19_xz_t1_t1",
+  "name": "C19-T1-T1",
+  "task_type": "Task 1",
+  "category": "曲线图",
+  "stem_html": "<strong><i>The graph below gives information on the numbers of participants for different activities at one social centre in Melbourne, Australia for the period 2000 to 2020.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></strong> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2649000-2650000/2649355/f08ccaf76ef84028a8ba663e0f6f4276.png\"> <br>&nbsp;",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2649000-2650000/2649355/f08ccaf76ef84028a8ba663e0f6f4276.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 8625,
+  "code": "ielts--c19_xz_t1_t2",
+  "name": "C19-T1-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some people think that competition at work, at school and in daily life is a good thing. Others believe that we should try to cooperate more, rather than competing against each other.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 8626,
+  "code": "ielts--c19_xz_t2_t1",
+  "name": "C19-T2-T1",
+  "task_type": "Task 1",
+  "category": "地图",
+  "stem_html": "<strong><i>The plans below show a harbour in 2000 and how it looks today.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></strong> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2649000-2650000/2649356/e5f42d918c584c6194a694ef692c16c6.jpg\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2649000-2650000/2649356/e5f42d918c584c6194a694ef692c16c6.jpg"
+  ],
+  "free": false
+ },
+ {
+  "id": 8627,
+  "code": "ielts--c19_xz_t2_t2",
+  "name": "C19-T2-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>The working week should be shorter and workers should have a longer weekend.<br><br>Do you agree or disagree?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words. <br>&nbsp;",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 8628,
+  "code": "ielts--c19_xz_t3_t1",
+  "name": "C19-T3-T1",
+  "task_type": "Task 1",
+  "category": "流程图",
+  "stem_html": "<strong><i>The diagram below shows how a biofuel called ethanol is produced.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</i></strong> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2649000-2650000/2649357/c31c55a4abf740468123f20182ba37fc.jpg\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2649000-2650000/2649357/c31c55a4abf740468123f20182ba37fc.jpg"
+  ],
+  "free": false
+ },
+ {
+  "id": 8629,
+  "code": "ielts--c19_xz_t3_t2",
+  "name": "C19-T3-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>It is important for everyone, including young people, to save money for their future.<br><br>To what extent do you agree or disagree with this statement?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 8630,
+  "code": "ielts--c19_xz_t4_t1",
+  "name": "C19-T4-T1",
+  "task_type": "Task 1",
+  "category": "混合图",
+  "stem_html": "<i><strong>The charts below give information on the location and types of dance classes young people in a town in Australia are currently attending.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2649000-2650000/2649358/f5201f9d047c438bb1d760bb612307fa.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2649000-2650000/2649358/f5201f9d047c438bb1d760bb612307fa.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 8631,
+  "code": "ielts--c19_xz_t4_t2",
+  "name": "C19-T4-T2",
+  "task_type": "Task 2",
+  "category": "利弊比较题",
+  "stem_html": "<i><strong>In many countries nowadays, consumers can go to a supermarket and buy food produced all over the world.<br><br>Do you think this is a positive or negative development?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 10106,
+  "code": "ielts--c20_xz_t1_t1",
+  "name": "C20-T1-T1",
+  "task_type": "Task 1",
+  "category": "表格",
+  "stem_html": "<i><strong>The first table below shows changes in the total population of New York City from 1800 to 2000. The second and third tables show changes in the population of the five districts of the city (Manhattan, Brooklyn, Bronx, Queens, Staten Island) over the same period.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2657000-2658000/2657248/e58160a25957413594383ea3393ea6d9.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2657000-2658000/2657248/e58160a25957413594383ea3393ea6d9.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 10108,
+  "code": "ielts--c20_xz_t1_t2",
+  "name": "C20-T1-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>Access to clean water is a basic human right. Therefore every home should have a water supply that is provided free of charge.&nbsp;<br><br>Do you agree or disagree?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 10122,
+  "code": "ielts--c20_xz_t2_t1",
+  "name": "C20-T2-T1",
+  "task_type": "Task 1",
+  "category": "地图",
+  "stem_html": "<i><strong>The plans below show the site of a farm in 1950 and the same site today. &nbsp;<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2657000-2658000/2657251/c07e63b59a6f44029a5e760bcd8024e2.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2657000-2658000/2657251/c07e63b59a6f44029a5e760bcd8024e2.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 10123,
+  "code": "ielts--c20_xz_t2_t2",
+  "name": "C20-T2-T2",
+  "task_type": "Task 2",
+  "category": "报告类",
+  "stem_html": "<i><strong>In many countries, primary and secondary schools close for two months or more in the summer holidays.&nbsp;<br><br>What is the value of long school holidays?&nbsp;<br><br>What are the arguments in favour of shorter school holidays?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 10125,
+  "code": "ielts--c20_xz_t3_t1",
+  "name": "C20-T3-T1",
+  "task_type": "Task 1",
+  "category": "混合图",
+  "stem_html": "<i><strong>The charts below give information about a public library in a town called Little Chalfont.&nbsp;<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2657000-2658000/2657249/4c1c115957f44257b01af7e500d43c69.jpg\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2657000-2658000/2657249/4c1c115957f44257b01af7e500d43c69.jpg"
+  ],
+  "free": false
+ },
+ {
+  "id": 10126,
+  "code": "ielts--c20_xz_t3_t2",
+  "name": "C20-T3-T2",
+  "task_type": "Task 2",
+  "category": "利弊比较题",
+  "stem_html": "<i><strong>Some people have decided to reduce the number of times they fly every year or to stop flying altogether.&nbsp;<br><br>Do you think the environmental benefits of this development outweigh the disadvantages for individuals and businesses?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 10129,
+  "code": "ielts--c20_xz_t4_t1",
+  "name": "C20-T4-T1",
+  "task_type": "Task 1",
+  "category": "流程图",
+  "stem_html": "<i><strong>The diagram below shows how fabric is manufactured from bamboo.&nbsp;<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2657000-2658000/2657250/d8224f4e2e554f44bf06e25071cd13b6.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2657000-2658000/2657250/d8224f4e2e554f44bf06e25071cd13b6.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 10133,
+  "code": "ielts--c20_xz_t4_t2",
+  "name": "C20-T4-T2",
+  "task_type": "Task 2",
+  "category": "报告类",
+  "stem_html": "<i><strong>Many aspects of the way people dress today are influenced by global fashion trends.&nbsp;<br><br>How has global fashion become such a strong influence on people's lives?&nbsp;<br><br>Do you think this is a positive or negative development?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 11722,
+  "code": "ielts--c21_xz_t1_t1",
+  "name": "C21-T1-T1",
+  "task_type": "Task 1",
+  "category": "曲线图",
+  "stem_html": "<i><strong>The graph below gives information about the number of jobs in four sectors of the economy in the US between 1960 and 2020.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2689000-2690000/2689611/a3f1d1f524d744e194d72f0a101d884b.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2689000-2690000/2689611/a3f1d1f524d744e194d72f0a101d884b.png"
+  ],
+  "free": true
+ },
+ {
+  "id": 11723,
+  "code": "ielts--c21_xz_t1_t2",
+  "name": "C21-T1-T2",
+  "task_type": "Task 2",
+  "category": "同意与否题",
+  "stem_html": "<i><strong>The best way to provide enough homes in large cities is to build tall apartment blocks.<br><br>To what extent do you agree or disagree with this statement?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": true
+ },
+ {
+  "id": 11724,
+  "code": "ielts--c21_xz_t2_t1",
+  "name": "C21-T2-T1",
+  "task_type": "Task 1",
+  "category": "地图",
+  "stem_html": "<i><strong>The plans below show a college café before it was redesigned and how it looks now.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2689000-2690000/2689617/3c75024b7cfe4a259c510b254198fac1.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2689000-2690000/2689617/3c75024b7cfe4a259c510b254198fac1.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 11725,
+  "code": "ielts--c21_xz_t2_t2",
+  "name": "C21-T2-T2",
+  "task_type": "Task 2",
+  "category": "双边讨论题",
+  "stem_html": "<i><strong>Some people say that in the digital age, theatres and cinemas are no longer important as people can watch all the entertainment they want online. Others argue that theatres and cinemas are still important both economically and culturally.<br><br>Discuss both these views and give your own opinion.</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 11726,
+  "code": "ielts--c21_xz_t3_t1",
+  "name": "C21-T3-T1",
+  "task_type": "Task 1",
+  "category": "流程图",
+  "stem_html": "<i><strong>The diagram below shows how one type of desert, known as a rain-shadow desert, is formed.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2689000-2690000/2689622/eb1c1f14f4fb4a82a24b4023a23d8aeb.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2689000-2690000/2689622/eb1c1f14f4fb4a82a24b4023a23d8aeb.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 11727,
+  "code": "ielts--c21_xz_t3_t2",
+  "name": "C21-T3-T2",
+  "task_type": "Task 2",
+  "category": "利弊比较题",
+  "stem_html": "<i><strong>All university undergraduate courses should include a period of time spent studying abroad or doing a work placement.<br><br>Do you think the advantages of this would outweigh the disadvantages?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ },
+ {
+  "id": 11728,
+  "code": "ielts--c21_xz_t4_t1",
+  "name": "C21-T4-T1",
+  "task_type": "Task 1",
+  "category": "混合图",
+  "stem_html": "<i><strong>The chart and table below show the results of a survey of library users at a university.<br><br>Summarise the information by selecting and reporting the main features, and make comparisons where relevant.</strong></i> <br> <br>Write at least 150 words. <br> <img src=\"https://daxue-oss.koocdn.com/upload/ti/sardine/2689000-2690000/2689634/5c8277428aa141289c5783a7b6cb0a74.png\">",
+  "img_urls": [
+   "https://daxue-oss.koocdn.com/upload/ti/sardine/2689000-2690000/2689634/5c8277428aa141289c5783a7b6cb0a74.png"
+  ],
+  "free": false
+ },
+ {
+  "id": 11729,
+  "code": "ielts--c21_xz_t4_t2",
+  "name": "C21-T4-T2",
+  "task_type": "Task 2",
+  "category": "报告类",
+  "stem_html": "<i><strong>Some people argue that primary schools focus too much on formal learning.<br><br>To what extent do you agree with this opinion?<br><br>How important do you think it is for children to play as well as learn in the primary school classroom?</strong></i> <br> <br>Give reasons for your answer and include any relevant examples from your own knowledge or experience. <br> <br>Write at least 250 words.",
+  "img_urls": [],
+  "free": false
+ }
+]

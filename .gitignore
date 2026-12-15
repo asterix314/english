@@ -11,3 +11,7 @@ __pycache__/
 
 # TutorABC lesson data
 /TutorABC/dsh-tutorabc-lesson/web/data/
+
+# IELTS scraping workspace: source data, intermediate JSON and figure scripts.
+# Kept out of git on purpose — the book only consumes the finished images.
+/ielts/scrape/
