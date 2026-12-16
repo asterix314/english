@@ -15,3 +15,6 @@ __pycache__/
 # IELTS scraping workspace: source data, intermediate JSON and figure scripts.
 # Kept out of git on purpose — the book only consumes the finished images.
 /ielts/scrape/
+
+# 图表重绘临时工作目录（.charts/ 随时可删）
+/.charts/

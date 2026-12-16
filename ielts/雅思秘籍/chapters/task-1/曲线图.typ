@@ -15,7 +15,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/旅游咨询处咨询量.png", width: 70%),
+  image("../../images/旅游咨询处咨询量.svg"),
   caption: [旅游咨询处咨询量])<旅游咨询处咨询量>
 
 #resp(src: "某考生")[
@@ -57,7 +57,7 @@ Meanwhile, the number of enquires made in person saw considerable growth to 800,
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/适龄女性就业率变化.png", width: 85%),
+  image("../../images/适龄女性就业率变化.svg"),
   caption: [适龄女性就业率变化])<适龄女性就业率变化>
 
 #resp(src: "某考生")[
@@ -99,7 +99,7 @@ After six years, Iceland saw a slight fall in the employment rate of women in th
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/铁路公司两月运营表现.png", width: 70%),
+  image("../../images/铁路公司两月运营表现.svg"),
   caption: [铁路公司两月运营表现])<铁路公司两月运营表现>
 
 #resp(src: "某考生")[
@@ -139,7 +139,7 @@ Starting at only 1% of total trains in the first week, the percentage of trains 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/商店开张与倒闭数量.png", width: 70%),
+  image("../../images/商店开张与倒闭数量.svg"),
   caption: [商店开业与倒闭])<商店开业与倒闭>
 
 #resp[
@@ -181,7 +181,7 @@ As for the closures, about 6400 shops closed down in 2011, well below the number
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/家电普及与家务时间.png", width: 70%),
+  image("../../images/家电普及与家务时间.svg"),
   caption: [家电普及与家务时间])<家电普及与家务时间>
 
 #resp[
@@ -223,7 +223,7 @@ As for the housework hours, in 1920 on average, 50 hours were spent per week per
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/亚洲四国城市化率预测.png", width: 70%),
+  image("../../images/亚洲四国城市化率预测.svg"),
   caption: [亚洲四国城市化])<亚洲四国城市化>
 
 #resp[
@@ -265,7 +265,7 @@ For Thailand and Indonesia, their growth story is less dramatic. They started at
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/活动中心各项目参与人数.png", width: 80%),
+  image("../../images/活动中心各项目参与人数.svg"),
   caption: [社区中心活动参与])<社区中心活动参与>
 
 #resp[
@@ -307,7 +307,7 @@ On the other hand, the figure for table tennis began to rise dramatically after 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/加勒比岛屿游客数量变化.png", width: 70%),
+  image("../../images/加勒比岛屿游客数量变化.svg"),
   caption: [加勒比岛游客量])<加勒比岛游客量>
 
 #resp[
