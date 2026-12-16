@@ -14,7 +14,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/英格兰住房产权变化.png", width: 70%),
+  image("../../images/英格兰住房产权变化.svg"),
   caption: [英国家庭住房类型])<英国家庭住房类型>
 
 #resp[
@@ -58,7 +58,7 @@ The situation continued to improve after 1971, until 2001 when as high as 69% of
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/十国电力生产与消费.png", width: 70%),
+  image("../../images/十国电力生产与消费.svg"),
   caption: [电力生产与消费])<电力生产与消费>
 
 #resp[
@@ -104,7 +104,7 @@ In contrast, Russia, Japan, and India ranked in the second echelon, each produci
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/美国各年龄独居比例.png", width: 90%),
+  image("../../images/美国各年龄独居比例.svg"),
   caption: [美国各年龄独居比例])<美国各年龄独居比例>
 
 #resp(src: "某考生")[
@@ -150,7 +150,7 @@ Additionally, Americans aged 27-36 did not start living alone until 1900, beginn
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/家庭每周支出构成.png", width: 70%),
+  image("../../images/家庭每周支出构成.svg"),
   caption: [家庭周支出结构])<家庭周支出结构>
 
 #resp[
@@ -196,7 +196,7 @@ Among the categories that had seen a significant rise between the two years as a
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/两城建房数量变化.png", width: 90%),
+  image("../../images/两城建房数量变化.svg"),
   caption: [两城建房数量])<两城建房数量>
 
 #resp(src: "某考生")[
@@ -240,7 +240,7 @@ Turning to another main feature, whereas in 2007 the figure for houses in Derby 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/五城市咖啡茶消费习惯.png", width: 70%),
+  image("../../images/五城市咖啡茶消费习惯.svg"),
   caption: [咖啡与茶饮习惯])<咖啡与茶饮习惯>
 
 #resp[
@@ -284,7 +284,7 @@ This pattern is also observed in 后接一串数字，近似罗列数字，改�
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/各国奥运奖牌数量.png", width: 80%),
+  image("../../images/各国奥运奖牌数量.svg"),
   caption: [各国奥运奖牌数量])<各国奥运奖牌数量>
 
 #resp(src: "某考生")[

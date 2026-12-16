@@ -11,7 +11,7 @@
 
 #set figure(placement: auto)
 
-== 数据分析
+== 趋势统计
 
 本附录小作文真题主要取自新东方在线（koolearn）雅思真经题库，并与另外两个独立来源（ielts-blog、ieltsactualtests）进行了交叉核对。通过分析2023年以来共148道真题，不难发现一些有意思的规律。
 

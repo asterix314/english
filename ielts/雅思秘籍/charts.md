@@ -468,11 +468,18 @@ convert title.png g10.png subs_row.png g10.png tbl_row.png -append +repage out.p
 | 四组人群家务时间 | 151mm 画布 | 2.50 | 四系列分组柱（1985/1995/2005）：Unemployed Women 7/6.5/7、Part-Time 6/6/6、Full-Time 2/1.5/2.8、Men 1/1/1.5；图例从底部移到右侧竖排左对齐（`align(left, stack(...))`，否则 stack 会让各行居中参差不齐）；y 轴标题 `Housework Hours per Day` 用 lilaq 的 `ylabel:`（竖排 -90°）；**书里已改用 SVG** `images/四组人群家务时间.svg`（探针 `appendix/probes/四组人群家务时间.typ` + `_渲染.typ` 直出） |
 | 英国三地区汽车数量 | 2351×939 | 2.50 | 三折线（点划线/实线/点线）重绘；图例从底部移到右侧竖排左对齐；画布 2.5:1；y 轴 30,000,000 千分位刻度；**书里已改用 SVG 版** `images/英国三地区汽车数量.svg`（由 `appendix/probes/英国三地区汽车数量_渲染.typ` 直接 `typst compile … .svg` 导出，文字已转路径、无字体依赖） |
 | 四国医疗支出 | 151mm 画布 | 2.50 | 四条线（实线/虚线/点线/点划线）重绘；图例从底部移到右侧竖排左对齐；2.5:1；**书里已改用 SVG 版** `images/四国医疗支出.svg`（由 `appendix/probes/四国医疗支出_渲染.typ` 直接导出，探针源码 `appendix/probes/四国医疗支出.typ`）；Italy 线用浅灰 `#808080` + 加宽虚线（7pt/3pt）以便区分 |
+| 英格兰住房产权变化 | 151mm 画布 | 2.50 | 两系列分组柱（owned 浅灰 / rented 黑）重绘；图例移右侧竖排左对齐；**书里已改用 SVG** `images/英格兰住房产权变化.svg`（源码 `appendix/probes/英格兰住房产权变化.typ` + `_渲染.typ`） |
+| 十国电力生产与消费 | 151mm 画布 | 1.50 | 横条图（生产上/消费下，黑/浅灰）重绘；图例右置，条末标数值；Rank/Country 为两个独立列（Rank 右对齐、Country 左对齐）各带表头，同一国家两条紧贴；图中文字统一 9pt；改用 Typst 原生 grid+rect 绘制以保证文字与柱逐行对齐；图例叠进柱区右侧空白处并垂直居中，画布固定 1.5:1、柱区加长，国家行距放宽到 9.2mm、条加粗到 2.6mm |
+| 美国各年龄独居比例 | 151mm 画布 | 2.50 | 五系列分组柱，按原图纹样（竖线/白/斜线/横线/黑）；图例移右侧竖排；**书里已改用 SVG** `images/美国各年龄独居比例.svg` |
+| 家庭每周支出构成 | 151mm 画布 | 1.53 | 横条图（1968 黑 / 2018 浅灰），y 轴类别右对齐；同一类别两条紧贴且加粗、类别中心间隔放到 2 数据单位；图例放进绘图区右侧空白处；按内容自动量高（约 1.5:1） |
+| 两城建房数量变化 | 151mm 画布 | 2.22 | 两系列分组柱（Derby 黑 / Nottingham 白底描边），图例右置；按内容自适应高度 |
+| 五城市咖啡茶消费习惯 | 151mm 画布 | 2.42 | 三系列分组柱（黑 / 交叉网格 / 灰），图例右侧三行（行内折两行）；按内容自适应高度 |
+| 各国奥运奖牌数量 | 151mm 画布 | 2.34 | 灰阶堆积横条（金浅灰/银中灰/铜黑），图例右侧；原图 12 国顺序与国名照抄；按内容自适应高度 |
 | 煤矿场地改建前后 | 151mm 画布 | 3.35 | 双地图左右并排，按 §1.2 语义重绘（不 vtracer 扫描线）：矩形/椭圆/圆角胶囊/阶梯虚线围栏/扇贝树冠/爆炸形弃渣堆；文字全部 Noto Sans、透明底，**标题 10pt 粗体、其余标签 8pt**（较长的标签折成 2–4 行，字号按 `pt × 0.3528 × 1345/151` 换算成 SVG 单位）；爆炸形白底盖住身后椭圆线；**书里已改用 SVG** `images/煤矿场地改建前后.svg`（脚本 `.charts/mine_redraw.py`） |
 
 注：两间厨房布局、生活垃圾发电、煤矿场地改建前后均已生成矢量版并已在书里切换到 SVG：`images/两间厨房布局.svg`（干净原图的线稿追踪）、`images/生活垃圾发电.svg`（按对象语义重绘的干净线稿，脚本 `.charts/waste_redraw.py`）、`images/煤矿场地改建前后.svg`（语义重绘，脚本 `.charts/mine_redraw.py`）。都是 Noto Sans、透明底。
 
-**全部 lilaq / Typst 源码重绘的图已改用 SVG 入书（2026-12-15）**：不再从 PNG 转换，而是由各自 `.typ` 源码直接 `typst compile --root . <源文件> images/<图名>.svg` 导出，书里 `image("../images/<图名>.svg")`。已切换的 11 张：
+**全部 lilaq / Typst 源码重绘的图已改用 SVG 入书（2026-12-15）**：不再从 PNG 转换，而是由各自 `.typ` 源码直接 `typst compile --root . <源文件> images/<图名>.svg` 导出，书里 `image("../images/<图名>.svg")`。已切换的 18 张：
 
 | 图 | 源码 | 导出入口 |
 |---|---|---|
@@ -487,6 +494,13 @@ convert title.png g10.png subs_row.png g10.png tbl_row.png -append +repage out.p
 | 三国房价走势 | `appendix/probes/三国房价走势.typ` | `_渲染.typ` |
 | 公私交通使用占比 | `scrape/figures/t1_公私交通使用占比.typ` | 直接编译该文件 |
 | 五国病床数与手术等候 | `scrape/figures/t1_五国病床数与手术等候.typ` | 直接编译该文件 |
+| 英格兰住房产权变化 | `appendix/probes/英格兰住房产权变化.typ` | `_渲染.typ` |
+| 十国电力生产与消费 | `appendix/probes/十国电力生产与消费.typ` | `_渲染.typ` |
+| 美国各年龄独居比例 | `appendix/probes/美国各年龄独居比例.typ` | `_渲染.typ` |
+| 家庭每周支出构成 | `appendix/probes/家庭每周支出构成.typ` | `_渲染.typ` |
+| 两城建房数量变化 | `appendix/probes/两城建房数量变化.typ` | `_渲染.typ` |
+| 五城市咖啡茶消费习惯 | `appendix/probes/五城市咖啡茶消费习惯.typ` | `_渲染.typ` |
+| 各国奥运奖牌数量 | `appendix/probes/各国奥运奖牌数量.typ` | `_渲染.typ` |
 
 （`scrape/` 目录本身被仓库根 `.gitignore` 忽略，这些 `.typ` 只在本地；`appendix/probes/` 也被忽略。已导出的 SVG 在 `images/` 下，入库。）
 
@@ -495,6 +509,8 @@ convert title.png g10.png subs_row.png g10.png tbl_row.png -append +repage out.p
 | 图 | 探针模块 | 待确认点 |
 |---|---|---|
 | （当前没有挂起的探针） | | |
+
+**柱状图章 7 张图**（英格兰住房产权变化、十国电力生产与消费、美国各年龄独居比例、家庭每周支出构成、两城建房数量变化、五城市咖啡茶消费习惯、各国奥运奖牌数量）已于 2026-12-16 逐张对照原图复核完毕，用户确认全部通过；各图按反馈修订后已由 `_渲染.typ` 重新导出 SVG 入书。
 
 ### 9.2 还没重绘的（按「值得重画」排序）
 
