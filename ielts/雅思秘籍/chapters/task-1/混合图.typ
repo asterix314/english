@@ -14,7 +14,7 @@
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/全球用水与两国消耗.png", width: 70%),
+  image("../../images/全球用水与两国消耗.svg"),
   caption: [全球用水与两国消耗])<全球用水与两国消耗>
 
 #resp(src: "某考生")[
@@ -58,7 +58,7 @@ In the year 2000, the populations of Brazil and the Congo were 176 million and 5
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/澳洲观影调查.png", width: 80%),
+  image("../../images/澳洲观影调查.svg"),
   caption: [澳洲观影调查])<澳洲观影调查>
 
 #resp(src: "某考生")[
@@ -101,7 +101,7 @@ Initially, the youngest group went to the cinema 12 times yearly, followed by 10
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/三城市气温与日照.png", width: 70%),
+  image("../../images/三城市气温与日照.svg"),
   caption: [三城市气温与日照])<三城市气温与日照>
 
 #resp(src: "某考生")[
@@ -143,7 +143,7 @@ Overall, the temperature patterns for London and New York are similar with the h
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/人类学毕业生去向与薪资.png", width: 70%),
+  image("../../images/人类学毕业生去向与薪资.svg"),
   caption: [人类学毕业生去向])<人类学毕业生去向>
 
 #resp[
@@ -185,7 +185,7 @@ Salary-wise and 5 years later, 50% of the students working in the government sec
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/某国出口额与类别变化.png", width: 70%),
+  image("../../images/某国出口额与类别变化.svg"),
   caption: [出口额变化])<出口额变化>
 
 #resp[
@@ -227,7 +227,7 @@ Notably, the category of Gems and jewellery, which scored \$42 billion in 2015, 
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/小镇图书馆使用情况.png", width: 70%),
+  image("../../images/小镇图书馆使用情况.svg"),
   caption: [小镇图书馆使用情况])<小镇图书馆使用情况>
 
 #resp[
