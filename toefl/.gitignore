@@ -1,0 +1,11 @@
+# Generated preview images (regenerate with the command in README.md)
+toefl-writing-2026/out/
+
+# Scratch downloads / converted text from source research
+# (regenerable from the URLs listed in README.md)
+research/
+
+# Typst and editor temp files
+**/.typst-check-*/
+*.tmp
+.DS_Store
