@@ -1,0 +1,2582 @@
+{
+  "labelId": 1330,
+  "count": 46,
+  "list": [
+    {
+      "questionId": 12647,
+      "questionCode": "TOEFL--write for an Academic Discussion-1",
+      "questionName": "【学术讨论】#1",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12464,
+      "questionCode": "TOEFL--write for an Academic Discussion-2",
+      "questionName": "【学术讨论】#2",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169611,
+      "topicKlbName": "政府政策",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12465,
+      "questionCode": "TOEFL--write for an Academic Discussion-3",
+      "questionName": "【学术讨论】#3",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12466,
+      "questionCode": "TOEFL--write for an Academic Discussion-4",
+      "questionName": "【学术讨论】#4",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12467,
+      "questionCode": "TOEFL--write for an Academic Discussion-5",
+      "questionName": "【学术讨论】#5",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169611,
+      "topicKlbName": "政府政策",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12468,
+      "questionCode": "TOEFL--write for an Academic Discussion-6",
+      "questionName": "【学术讨论】#6",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169612,
+      "topicKlbName": "工作商业",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12469,
+      "questionCode": "TOEFL--write for an Academic Discussion-7",
+      "questionName": "【学术讨论】#7",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12470,
+      "questionCode": "TOEFL--write for an Academic Discussion-8",
+      "questionName": "【学术讨论】#8",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169612,
+      "topicKlbName": "工作商业",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12471,
+      "questionCode": "TOEFL--write for an Academic Discussion-9",
+      "questionName": "【学术讨论】#9",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12472,
+      "questionCode": "TOEFL--write for an Academic Discussion-10",
+      "questionName": "【学术讨论】#10",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12473,
+      "questionCode": "TOEFL--write for an Academic Discussion-11",
+      "questionName": "【学术讨论】#11",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169611,
+      "topicKlbName": "政府政策",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12474,
+      "questionCode": "TOEFL--write for an Academic Discussion-12",
+      "questionName": "【学术讨论】#12",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12475,
+      "questionCode": "TOEFL--write for an Academic Discussion-13",
+      "questionName": "【学术讨论】#13",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12655,
+      "questionCode": "TOEFL--write for an Academic Discussion-14",
+      "questionName": "【学术讨论】#14",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169610,
+      "topicKlbName": "社区公共",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12656,
+      "questionCode": "TOEFL--write for an Academic Discussion-15",
+      "questionName": "【学术讨论】#15",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12803,
+      "questionCode": "TOEFL--write for an Academic Discussion-16",
+      "questionName": "【学术讨论】#16",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12804,
+      "questionCode": "TOEFL--write for an Academic Discussion-17",
+      "questionName": "【学术讨论】#17",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12805,
+      "questionCode": "TOEFL--write for an Academic Discussion-18",
+      "questionName": "【学术讨论】#18",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169608,
+      "topicKlbName": "工作职业",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12806,
+      "questionCode": "TOEFL--write for an Academic Discussion-19",
+      "questionName": "【学术讨论】#19",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12807,
+      "questionCode": "TOEFL--write for an Academic Discussion-20",
+      "questionName": "【学术讨论】#20",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169610,
+      "topicKlbName": "社区公共",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12808,
+      "questionCode": "TOEFL--write for an Academic Discussion-21",
+      "questionName": "【学术讨论】#21",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169605,
+      "topicKlbName": "日常生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12809,
+      "questionCode": "TOEFL--write for an Academic Discussion-22",
+      "questionName": "【学术讨论】#22",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13479,
+      "questionCode": "TOEFL--write for an Academic Discussion-23",
+      "questionName": "【学术讨论】#23",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169606,
+      "topicKlbName": "学术场景",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13480,
+      "questionCode": "TOEFL--write for an Academic Discussion-24",
+      "questionName": "【学术讨论】#24",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169612,
+      "topicKlbName": "工作商业",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13481,
+      "questionCode": "TOEFL--write for an Academic Discussion-25",
+      "questionName": "【学术讨论】#25",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169612,
+      "topicKlbName": "工作商业",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13482,
+      "questionCode": "TOEFL--write for an Academic Discussion-26",
+      "questionName": "【学术讨论】#26",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169611,
+      "topicKlbName": "政府政策",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13483,
+      "questionCode": "TOEFL--write for an Academic Discussion-27",
+      "questionName": "【学术讨论】#27",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13484,
+      "questionCode": "TOEFL--write for an Academic Discussion-28",
+      "questionName": "【学术讨论】#28",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13485,
+      "questionCode": "TOEFL--write for an Academic Discussion-29",
+      "questionName": "【学术讨论】#29",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13486,
+      "questionCode": "TOEFL--write for an Academic Discussion-30",
+      "questionName": "【学术讨论】#30",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13487,
+      "questionCode": "TOEFL--write for an Academic Discussion-31",
+      "questionName": "【学术讨论】#31",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13488,
+      "questionCode": "TOEFL--write for an Academic Discussion-32",
+      "questionName": "【学术讨论】#32",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169612,
+      "topicKlbName": "工作商业",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13489,
+      "questionCode": "TOEFL--write for an Academic Discussion-33",
+      "questionName": "【学术讨论】#33",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169612,
+      "topicKlbName": "工作商业",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13490,
+      "questionCode": "TOEFL--write for an Academic Discussion-34",
+      "questionName": "【学术讨论】#34",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169606,
+      "topicKlbName": "学术场景",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13491,
+      "questionCode": "TOEFL--write for an Academic Discussion-35",
+      "questionName": "【学术讨论】#35",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13492,
+      "questionCode": "TOEFL--write for an Academic Discussion-36",
+      "questionName": "【学术讨论】#36",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13493,
+      "questionCode": "TOEFL--write for an Academic Discussion-37",
+      "questionName": "【学术讨论】#37",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13494,
+      "questionCode": "TOEFL--write for an Academic Discussion-38",
+      "questionName": "【学术讨论】#38",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13495,
+      "questionCode": "TOEFL--write for an Academic Discussion-39",
+      "questionName": "【学术讨论】#39",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13496,
+      "questionCode": "TOEFL--write for an Academic Discussion-40",
+      "questionName": "【学术讨论】#40",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169610,
+      "topicKlbName": "社区公共",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13497,
+      "questionCode": "TOEFL--write for an Academic Discussion-41",
+      "questionName": "【学术讨论】#41",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169610,
+      "topicKlbName": "社区公共",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13498,
+      "questionCode": "TOEFL--write for an Academic Discussion-42",
+      "questionName": "【学术讨论】#42",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169612,
+      "topicKlbName": "工作商业",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13499,
+      "questionCode": "TOEFL--write for an Academic Discussion-43",
+      "questionName": "【学术讨论】#43",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13500,
+      "questionCode": "TOEFL--write for an Academic Discussion-44",
+      "questionName": "【学术讨论】#44",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13501,
+      "questionCode": "TOEFL--write for an Academic Discussion-45",
+      "questionName": "【学术讨论】#45",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13502,
+      "questionCode": "TOEFL--write for an Academic Discussion-46",
+      "questionName": "【学术讨论】#46",
+      "difficultyKlbId": 169561,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169612,
+      "topicKlbName": "工作商业",
+      "labelId": 1330,
+      "labelName": "学术讨论",
+      "userTestResult": "--"
+    }
+  ],
+  "results": [
+    {
+      "questionId": 12647,
+      "list": {
+        "questionId": 12647,
+        "questionCode": "TOEFL--write for an Academic Discussion-1",
+        "questionName": "【学术讨论】#1",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12647,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-1",
+          "questionName": "【学术讨论】#1",
+          "qtiObj": {
+            "reference": "From my perspective, it is better to acquire information from online resources than from friends and family when making purchasing decisions.<br /><br />To begin with, online information is more comprehensive and accurate. Nowadays, there are numerous content creators writing reviews or making testing videos, which are good sources of information because many of them have pertinent expertise and professional equipment. For example, there are videos online comparing different cellphones from all major brands like Apple, Samsung, Xiaomi, and Huawei in laboratory experiments. The products are tested on all aspects, ranging from appearance to durability and signal strength. By contrast, family and friends do not likely have laboratories and all those phones.<br /><br />Moreover, it is easier to get information from online resources. When people want to know about any product, they only need to visit certain websites to check tremendous information like professional analysis and authentic customer reviews, spending several minutes. Meanwhile, asking for advice from friends and family can be more time-consuming. Having their own things to attend to, they may not be able to respond immediately. Plus, exchanging messages can also take longer than just browsing pages online.<br /><br />In conclusion, online resources are more helpful when people want to buy something.",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on social life. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2681000-2682000/2681759/c4cf7580a1f942c89e72b305e73f9b4c.png\" style=\"width: 200px;\" /><br /><strong>Dr. Achebe</strong><br />Let&#39;s continue talking about consumer behavior. We have been discussing different ways people go about choosing what products to buy, and there are many potential sources of information and advice for consumers. In your opinion, which is the better strategy for making purchasing decisions, relying on advice from friends and family, or depending on information from online sources? Why?&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2681000-2682000/2681759/6ef1892157464f65a534eb5540ddfacb.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />Asking friends and family members for product recommendations might seem like an easier option, but it might take too much time to get all the information you need. An internet search would be much more efficient. There are many consumer magazines available online that compile lots of data to compare the advantages and disadvantages of one product versus another.&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2681000-2682000/2681759/c35304971aa649f2b114af11b077e72e.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />The last time I bought a computer, I just watched a few videos online to make a decision, and now I regret that. My friends could have advised me better because they know my preferences and the kind of features that I am interested in. Consumers should get advice from the people around them to get the most suitable products."
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "nextQuestionId": 12464
+        }
+      }
+    },
+    {
+      "questionId": 12464,
+      "list": {
+        "questionId": 12464,
+        "questionCode": "TOEFL--write for an Academic Discussion-2",
+        "questionName": "【学术讨论】#2",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169611,
+        "topicKlbName": "政府政策",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12464,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-2",
+          "questionName": "【学术讨论】#2",
+          "qtiObj": {
+            "reference": "To attract more people to live in rural areas, I believe that improving transportation infrastructure is the most effective strategy. Living in the countryside offers easy access to beautiful scenery and fresh air while providing spacious homes at a lower cost compared to city living. However, life in rural areas cannot be limited only to these aspects. People need to commute to work or school, purchase groceries, and socialize with friends in commercial areas. Yet, it is not feasible to transform all rural areas into urban-like environments by constructing every type of facility. Thus, constructing adequate highways and train routes can effectively connect the rural living with convenient urban facilities and services. With accessible transportation options, many individuals would consider living in idyllic countryside areas without worrying about conveniently commuting to work or accessing city amenities. (136 words)",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on government policy. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following.</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673562/cdda2eef609c446383f5171d475716e0.png\" style=\"width: 136px;\" /><br /><strong>Doctor Achebe</strong><br />Let&#39;s think about population trends in urban and rural areas (villages). Living in urban areas can be expensive; nonetheless, when they have a choice of where to live, people in some countries do not wish to live in rural areas even if the cost of living there is lower. If governments of some countries want to attract more people to live in rural areas or villages, what is the best strategy or approach that governments can use? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673562/baa87b0282244fceabe50b5f669b3c60.jpg\" style=\"width: 136px;\" /><br /><strong>Clare</strong><br />I would live in a rural area if the government gave more financial help to farmers. Although it may cost very little to live in a rural area, it costs a lot to begin a career in agriculture. If I had financial help, I would start my own farm and be happy to live in a rural area.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673562/6cbfb7f5965542e5b94ed9288027f2ef.png\" style=\"width: 136px;\" /><br /><strong>Kelly</strong><br />In my country, urban centers are great places to live because you can access shops, restaurants, and museums. If the government of my country wanted to attract me to live in a rural area, the area would first have to attract more businesses focused on entertainment and culture than most rural areas have now."
+          },
+          "klbS": "169561,169572,169577,169611",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12647,
+          "nextQuestionId": 12465
+        }
+      }
+    },
+    {
+      "questionId": 12465,
+      "list": {
+        "questionId": 12465,
+        "questionCode": "TOEFL--write for an Academic Discussion-3",
+        "questionName": "【学术讨论】#3",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12465,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-3",
+          "questionName": "【学术讨论】#3",
+          "qtiObj": {
+            "reference": "I believe that academic grades should be determined solely based on academic performance. While Paul brings up a valid point that rewarding students for their hard work can help build character, there are other ways to recognize and encourage effort without affecting academic grades. For instance, teachers can give verbal recognition, gifts, or in-person praise to students who put in extra effort. As Kelly mentioned, grades should serve as a fair criterion for evaluating student performance and measuring how well they have learned certain knowledge. By using grades in this way, teachers and students can better understand the progress made and identify areas where more effort is needed. Moreover, a grading system based on performance can motivate outstanding students by giving them an impressive grade while incentivizing those who receive lower grades to apply themselves more diligently. (137 words)",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on education. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673570/bac7bee5c99240b3a6ca704f052e5307.png\" style=\"width: 136px;\" /><br /><strong>Professor Gupta</strong><br />This week, I want you to discuss assessment criteria. Some schoolteachers give high grades (marks) only to those students who perform well on their homework assignments and tests. Other teachers, however, may give high grades to students who have worked very hard on their assignments but have not performed so well. Which approach do you think is better: Giving grades based only on performance, or grading students not just on performance but also on their effort? &nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673570/6d6fbbad344a4d0684daa67557f2420b.png\" style=\"width: 136px;\" /><br /><strong>Kelly</strong><br />I think grades should be based on performance only. It&#39;s a matter of fairness. I&#39;d be really upset if another student got nearly the same grade that I did when I turned in work that was almost perfect and the other student&#39;s work had incorrect answers or unclear ideas. It wouldn&#39;t matter to me if they worked harder.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673570/62358b772e2e42c9a5861314f71599a2.png\" style=\"width: 136px;\" /><br /><strong>Paul</strong><br />Sure, evaluation should mainly be based upon the student&#39;s performance, but hard work should count for something. A student who works hard, even when the final grade isn&#39;t the highest in the class, builds character, which will benefit the student later in life when they go to university or apply for a job."
+          },
+          "klbS": "169561,169572,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12464,
+          "nextQuestionId": 12466
+        }
+      }
+    },
+    {
+      "questionId": 12466,
+      "list": {
+        "questionId": 12466,
+        "questionCode": "TOEFL--write for an Academic Discussion-4",
+        "questionName": "【学术讨论】#4",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12466,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-4",
+          "questionName": "【学术讨论】#4",
+          "qtiObj": {
+            "reference": "I think it is a good idea for students to take a gap year. I agree with Andrew that taking a gap year allows high school graduates to reflect on their education goals and university plans. By spending a year working part-time and figuring out their interests, capabilities, and goals, high school graduates can have a better idea of what they are going to study in university and make the right decisions. By contrast, if students attend university right after graduating from high school, it is highly likely that many students do not have a clear clue about their future paths. This is because high school students do not have a lot of opportunities to know about society and think about their academic and professional plans. As a result, high school graduates might end up picking the wrong majors. For example, some might study finance or computer science merely because majors like these are popular rather than because they are a good fit. In fact, they might not like their major at all. It might turn out to be a waste of time and university tuition. The cost of books and living expenses do rise every year, as Claire says, but rushing to attend university and choosing the wrong major would cause a more terrible waste. (216 words)",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on education. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673584/6c098537d42449548f545df7cd6ed5b0.png\" style=\"width: 136px;\" /><br /><strong>Doctor Achebe</strong><br />This week, we&#39;ll look at how well students transition to university. Many recent high school graduates have taken a gap year&mdash;a yearlong break after graduation&mdash;before studying at a university. During a gap year, students may get jobs, travel, or simply relax and think about their future. Some students say their gap year was beneficial, while others regret having taken one. In your opinion, does taking a gap year create more advantages or disadvantages for students? Why?&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673584/58363766ffb64e29ae668b80abc82ad5.jpg\" style=\"width: 136px;\" /><br /><strong>Andrew</strong><br />The gap year would be a good opportunity for students to reflect on their education goals and confirm their plans for university. At least it would give someone time to investigate different fields and get a better sense of what it means to be in business, to work in an office, or to work with their hands, etc.&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673584/70c6a14e0d2a415f918e77803b7dbb5c.jpg\" style=\"width: 121px;\" /><br /><strong>Claire</strong><br />Because university can be expensive, students should not take a gap year. Tuition, the cost of books, and living expenses rise every year. The money a student might save during a gap year might not be enough to cover the rise in prices when they enter university a year later."
+          },
+          "klbS": "169561,169572,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12465,
+          "nextQuestionId": 12467
+        }
+      }
+    },
+    {
+      "questionId": 12467,
+      "list": {
+        "questionId": 12467,
+        "questionCode": "TOEFL--write for an Academic Discussion-5",
+        "questionName": "【学术讨论】#5",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169611,
+        "topicKlbName": "政府政策",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12467,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-5",
+          "questionName": "【学术讨论】#5",
+          "qtiObj": {
+            "reference": "I believe that establishing an open green space would be a better option. While Claire&lsquo;s suggestion of creating green spaces on rooftops of both business and residential buildings does have its merits in terms of maximizing urban space, there are significant concerns to consider. One major issue is accessibility, as rooftop green spaces would only be accessible to those who live or work in the respective buildings. Unfortunately, this means that a large portion of the population would not have access to such spaces. Therefore, it would be more beneficial to establish an open green space that can be utilized and enjoyed by everyone. Additionally, rooftop green spaces may not significantly contribute to the overall city view since most people would not have the opportunity to view them from a higher point. On the other hand, an open green space would undeniably enhance the liveliness and natural ambiance of the neighborhood, providing an enjoyable view for all. (157 words)",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on government policy. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673588/3ae97856fe514f23a6e64f352edfb57d.png\" style=\"width: 136px;\" /><br /><strong>Doctor Achebe</strong><br />In our textbook, we read that parks and other green spaces with trees and plants have numerous benefits for people in cities. But city governments sometimes must choose between using a piece of available land as a green space or using it for other important purposes, such as for shopping areas or for manufacturing plants. In your opinion, which is the better use for available urban space? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673588/704a074aff874fe0b23d03c071a24798.png\" style=\"width: 136px;\" /><br /><strong>Kelly</strong><br />It&#39;s true that parks can benefit people in cities, especially health-wise. But it&#39;s more important to use the limited space for things that people cannot survive without, like hospitals or clinics. Medical care is often an urgent necessity. Visiting a park is not.&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673588/faf9d7b7a23b4f4491dac762e186c5ab.jpg\" style=\"width: 121px;\" /><br /><strong>Claire</strong><br />I&#39;m all for creating green spaces for people to enjoy, but you don&#39;t necessarily need an open piece of land to do that. Let the available land be used for business or housing purposes. Green spaces can be created on the rooftops of existing buildings. And new buildings can be constructed creatively to include open spaces with plants and trees."
+          },
+          "klbS": "169561,169572,169577,169611",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12466,
+          "nextQuestionId": 12468
+        }
+      }
+    },
+    {
+      "questionId": 12468,
+      "list": {
+        "questionId": 12468,
+        "questionCode": "TOEFL--write for an Academic Discussion-6",
+        "questionName": "【学术讨论】#6",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169612,
+        "topicKlbName": "工作商业",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12468,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-6",
+          "questionName": "【学术讨论】#6",
+          "qtiObj": {
+            "reference": "In the workplace, one of the most important factors to consider when deciding whether to communicate in writing or by speaking is efficiency. After all, only when coworkers communicate efficiently can they collaborate better and produce reliable, timely results. Written communication, such as emails or messages, is often more efficient for conveying information clearly and quickly. It allows people to communicate without interrupting each other&#39;s workflow, especially when the message does not require immediate feedback. For example, sending an email allows the recipient to read and respond at their convenience, without disrupting their tasks. On the other hand, speaking face-to-face or over the phone is more efficient when immediate interaction is needed. It enables a quicker exchange of ideas, allows for real-time clarification, and often reduces the need for multiple follow-up messages. For instance, if a project requires immediate attention or brainstorming, speaking directly to a colleague can lead to faster problem-solving. Ultimately, choosing the right communication method depends on the situation. Written communication is more efficient for detailed, non-urgent matters, while speaking is better for urgent or complex discussions.",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on business. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673642/75dc7aece1884ac7a3c547233bb4eacc.png\" style=\"width: 136px;\" /><br /><strong>Doctor Diaz</strong><br />Over the next few weeks, we&#39;ll begin discussing communication strategies in the workplace. These days, there are many options for workplace communications. Sometimes people choose to communicate in writing through email or through messaging apps, while at other times they prefer talking to others face-to-face or by phone. What is the most important factor to consider when deciding whether to communicate in writing or by speaking in the workplace? Why?&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673642/f100cef51d25425da01917f33cb1619f.png\" style=\"width: 136px;\" /><br /><strong>Kelly</strong><br />I think privacy is the biggest factor in choosing to communicate in writing or speaking at work. If it&#39;s personal or confidential, it&#39;s better to email or message instead of talking out loud where everyone can hear. My dad always emails his boss private stuff rather than discussing it in the open office. Written communication lets you control who sees what you say.&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673642/d77bb3a463dd459a926258c3d8042d9f.jpg\" style=\"width: 136px;\" /><br /><strong>Andrew</strong><br />I think the main factor in deciding to speak or write at work is how well you know someone. If you don&#39;t know a coworker that well, randomly showing up in their office to chat can interrupt their workflow. It&#39;s better to email new coworkers at first until you build more of a rapport. Once you&#39;re more familiar with each other, face-to-face talks are easier and less disruptive."
+          },
+          "klbS": "169561,169572,169577,169612",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12467,
+          "nextQuestionId": 12469
+        }
+      }
+    },
+    {
+      "questionId": 12469,
+      "list": {
+        "questionId": 12469,
+        "questionCode": "TOEFL--write for an Academic Discussion-7",
+        "questionName": "【学术讨论】#7",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12469,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-7",
+          "questionName": "【学术讨论】#7",
+          "qtiObj": {
+            "reference": "In my opinion, older students (ages 14-18) would benefit more from working in small groups on learning activities. One reason is that high school students are at a stage where intellectual development and social interaction play key roles in their learning. In small groups, teens can challenge each other, exchange ideas, and learn from different perspectives, which often leads to deeper understanding and higher-quality work. This fundamentally benefits their ability to tackle more challenging schoolwork in middle and high school. Additionally, older students are typically more self-aware and motivated to perform well in group settings. The competitive nature of high school students can foster a productive environment where they push each other to excel. In contrast, younger students may not yet have the maturity or focus required for effective collaboration. They may get distracted more easily, and their eagerness to participate could be influenced by a need for teacher guidance or one-on-one attention. Therefore, small group activities are more beneficial for older students, as they provide opportunities for intellectual growth, skill development, and peer-driven motivation.",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on education. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673653/e00cb033f1a9491f9fef703ad2ae0b52.png\" style=\"width: 136px;\" /><br /><strong>Doctor Achebe</strong><br />Having students work together in small groups on learning activities is a popular alternative to teaching the whole class as one large group. The average age of students in a classroom can, of course, be an important consideration when choosing any teaching approach. I&#39;d like us to consider two age groups: very young students (ages 5-11) and older students (ages 14-18). Which age group do you think would benefit more from working in small groups on learning activities? Why?&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673653/7a5cdb9d09414721b46670075938b899.jpg\" style=\"width: 121px;\" /><br /><strong>Claire</strong><br />I think young elementary school kids would benefit more from small group activities than high schoolers. Young kids are often more eager to participate and cooperate, whereas teens can be disengaged and distracted during class. Grouping kids when they&#39;re young can teach them social skills and get them excited about learning together. High schoolers may prefer independent work where they can focus without distractions from peers.&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673653/57e16d56a4cc4abaa9547cebf5367828.jpg\" style=\"width: 136px;\" /><br /><strong>Andrew</strong><br />I think older high school students would benefit more from small group work. Teens tend to be more competitive and motivated to stand out, so working in groups can encourage them to challenge each other intellectually. From my experience in group projects, we pushed each other to think deeper and produce better work than we could have&nbsp;<br />individually."
+          },
+          "klbS": "169561,169572,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12468,
+          "nextQuestionId": 12470
+        }
+      }
+    },
+    {
+      "questionId": 12470,
+      "list": {
+        "questionId": 12470,
+        "questionCode": "TOEFL--write for an Academic Discussion-8",
+        "questionName": "【学术讨论】#8",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169612,
+        "topicKlbName": "工作商业",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12470,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-8",
+          "questionName": "【学术讨论】#8",
+          "qtiObj": {
+            "reference": "I agree with Claire that having a diverse workforce has a positive impact on company efficiency and productivity. A diverse team brings a variety of perspectives, which leads to more creative problem-solving and innovative solutions. To be more specific, employees from different backgrounds contribute unique ideas based on their personal experiences and cultural knowledge, which can drive the company forward in new directions. Furthermore, diversity encourages collaboration and learning. When employees interact with colleagues from various backgrounds, they expand their understanding and skills. This can lead to improved teamwork, as diverse groups tend to approach challenges from different angles, increasing the likelihood of finding effective solutions. Moreover, when employees feel that their unique identities and perspectives are valued, they are more engaged and motivated. This sense of inclusion boosts morale, which translates into higher productivity and efficiency. In a globalized economy, companies that embrace diversity are better equipped to understand and meet the needs of a diverse customer base, contributing to long-term success. In conclusion, diversity is a key driver of innovation and efficiency in the workplace.",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on business. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673674/411e7bec6f9a4627b6edccf38ba4ed7a.png\" style=\"width: 136px;\" /><br /><strong>Doctor Diaz</strong><br />In today&#39;s globalized and interconnected world, the concept of diversity in the workplace has gained significant attention. Diversity refers to the representation of individuals from different backgrounds, including but not limited to ethnicity, gender, age, religion, nationality, and educational background. Proponents argue that a diverse workforce brings numerous benefits to companies, including increased efficiency and productivity. Let&rsquo;s consider the following question: Does having a diverse workforce indeed have a positive impact on company efficiency and production?&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673674/b1e887986fae45219ada75bbc4bfa6b3.jpg\" style=\"width: 121px;\" /><br /><strong>Claire</strong><br />I believe that having a diverse workforce has a positive impact on company efficiency and production. When employees come from different cultural backgrounds, it creates a vibrant and dynamic work environment. This diversity brings fresh perspectives, ideas, and approaches to problem-solving, leading to increased creativity and innovation. Moreover, employees from diverse backgrounds can learn from one another, fostering a sense of enjoyment and fun in the workplace. When employees feel included and valued, they are more engaged and motivated, ultimately enhancing overall efficiency and productivity.&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673674/f0e0fe7180ee4e72884bee0e2f8985cb.png\" style=\"width: 136px;\" /><br /><strong>Paul</strong><br />I believe that having a diverse workforce can potentially bring some challenges that may impact company efficiency and production. For instance, employees from different backgrounds might misinterpret each other&#39;s behaviors due to cultural differences, leading to misunderstandings and communication barriers.&nbsp;"
+          },
+          "klbS": "169561,169572,169577,169612",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12469,
+          "nextQuestionId": 12471
+        }
+      }
+    },
+    {
+      "questionId": 12471,
+      "list": {
+        "questionId": 12471,
+        "questionCode": "TOEFL--write for an Academic Discussion-9",
+        "questionName": "【学术讨论】#9",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12471,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-9",
+          "questionName": "【学术讨论】#9",
+          "qtiObj": {
+            "reference": "I believe that social media influencers generally have a positive effect on their followers. First, influencers provide a fast and efficient way for people to stay updated on the latest trends, ideas, and news. Through their posts, followers gain access to new products, fashion, and lifestyle tips that they might not have discovered otherwise. This can help individuals make informed choices and stay connected to the world around them. Moreover, influencers often use their platform to promote social causes, share motivational messages, and offer educational content. To be more specific, many influencers use their popularity to raise awareness about important issues like mental health, environmental sustainability, and social justice. This helps educate their followers, encouraging them to care more about society and motivating them to take action. Over time, this can have a positive impact on society.",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on social life. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673678/4a5f2b0dcddc4f92807984180c1c76af.png\" style=\"width: 136px;\" /><br /><strong>Doctor Diaz</strong><br />This week, we discussed the importance of role models in society. One idea we discussed was the widespread impact of &ldquo; influencers.&rdquo; Influencers are people who are very active posting on social media and who have many followers. Influencers&lsquo; posts and opinions can influence their followers&rsquo; choices on everything from fashion to politics. In your opinion, do social media influencers generally have a positive or negative effect on their followers? Why do you think so?&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673678/9026a505b36d4b278b6679ebf4bc29df.png\" style=\"width: 136px;\" /><br /><strong>Kelly</strong><br />I think the influencers&lsquo; effect is generally positive. People can learn about the latest trends and topics in a very quick and efficient way by following influencers. In the past, people had to spend time looking through magazines or visiting boutiques to even know what was trending.&nbsp;<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673678/0c1c81dd5b5b4680a9d374c8cbd0f450.jpg\" style=\"width: 136px;\" /><br /><strong>Andrew</strong><br />I think influencers generally have a negative effect because they have far too much influence. I can think of one influencer who only has to mention a particular kind of sports shoes, and the next day they&rsquo;ll be sold out. The followers aren&rsquo;t really thinking for themselves; they&rsquo;re just blindly following their influencers&rsquo; choices."
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12470,
+          "nextQuestionId": 12472
+        }
+      }
+    },
+    {
+      "questionId": 12472,
+      "list": {
+        "questionId": 12472,
+        "questionCode": "TOEFL--write for an Academic Discussion-10",
+        "questionName": "【学术讨论】#10",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12472,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-10",
+          "questionName": "【学术讨论】#10",
+          "qtiObj": {
+            "reference": "I agree that overconsumption is a serious problem.&nbsp;<br /><br />First of all, purchasing too many unnecessary things is harmful to mental health. Consumers today, brainwashed by all kinds of advertisements, tend to buy things without careful consideration. When they finally face financial difficulties, they would reflect on those purchases and feel guilty. Even worse, it can be frustrating to organize and clean their houses if they have too many possessions, further hurting their mental health.<br /><br />Besides, excessive consumption, as is usually considered a negative character, can reduce one&rsquo;s reputation. In our society, overconsumption is often associated with extravagance and flashy personality, which can lead to social consequences. For example, couples may divorce because one buys too many products that the other deems unnecessary.<br /><br />In conclusion, irrational consumption is indeed a problem.&nbsp;",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on social life. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673682/ce965146794c416db3bf524732e3a3b0.png\" style=\"width: 136px;\" /><br /><strong>Doctor Diaz</strong><br />We&#39;ve been discussing the idea that human well-being is not necessarily improved by ever-increasing production and consumption of goods and services. Some people argue that humans already consume too many goods, from clothing to electronics to food; they believe that excessive consumption has created serious problems for humanity and even the planet. Do you agree that excessive consumption--buying more than we truly need--has become a serious problem? Why or why not?<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673682/472109f293234e6b8356503691dde28e.png\" style=\"width: 136px;\" /><br /><strong>Kelly</strong><br />I absolutely agree. We buy far more than we need, and that can&#39;t continue indefinitely. For years, people have used shopping as a form of recreation. The products bought on a whim are filling up landfills, and the energy expended producing the goods has created a global warming crisis. We should start gradually reducing consumption.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673682/d5b7a38db92f41b9b4cd8a9f290d3f21.jpg\" style=\"width: 136px;\" /><br /><strong>Andrew</strong><br />I disagree with the idea that over-consumption is a dramatic problem. I agree there is some over-consumption, but it happens mostly with wealthy people. I think, in general, almost everyone else already buys only what they need. In fact, many people around the world are not even able to obtain everything they need.&nbsp;"
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12471,
+          "nextQuestionId": 12473
+        }
+      }
+    },
+    {
+      "questionId": 12473,
+      "list": {
+        "questionId": 12473,
+        "questionCode": "TOEFL--write for an Academic Discussion-11",
+        "questionName": "【学术讨论】#11",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169611,
+        "topicKlbName": "政府政策",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12473,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-11",
+          "questionName": "【学术讨论】#11",
+          "qtiObj": {
+            "reference": "In my opinion, it is not a good idea to ban vehicles in downtown areas.<br /><br />First of all, it creates inconveniences for citizens. In many cities, most crucial facilities such as schools and hospitals, especially the best ones, are located in downtown areas. If vehicles are completely banned in these areas, it would be difficult for citizens to access these facilities. For example, if people living in the city center are severely sick or injured, they would have to walk to the hospital because ambulances are not allowed there, which is ridiculous to imagine.<br /><br />Moreover, the overall economy would be crippled by the car-free policy because the car industry would be significantly impacted. If governments forbid driving in the downtown area, customers would be discouraged from buying cars, leading to a decrease in car sales. Car manufacturers would, in turn, limit their production and even start laying off their employees, causing numerous engineers, streamlined workers, salespeople, and even people in the advertising industry to lose their jobs.<br /><br />Therefore, a car-free policy has a negative influence on the whole society. &nbsp;",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on government policy. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673708/276ff1a1d82746239e9d809d3861a87e.png\" style=\"width: 136px;\" /><br /><strong>Doctor Achebe</strong><br />In the next few weeks, we&#39;ll be talking about urban traffic management. Let&#39;s begin by discussing one popular idea&mdash;creating car-free central zones. Some cities around the world have recently designated their downtown areas as being automobile-free, which means that vehicles are not allowed to enter the city centers. Do you think that more cities should make their central zones car-free? Why or why not?<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673708/66554df0cc6e416e84fc34649f231059.jpg\" style=\"width: 121px;\" /><br /><strong>Claire</strong><br />I support the idea of establishing car-free central zones because this will result in one important benefit for city residents&mdash;it will be better for their health. Instead of driving everywhere. People will be encouraged to walk or cycle more. It would be a great way to incorporate exercise into people&#39;s routines.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673708/0c89307d650e46eda22f6418a74fc794.png\" style=\"width: 136px;\" /><br /><strong>Paul</strong><br />It sounds like a good idea, but I&#39;m skeptical. My main concern is that many businesses located in the city centers, such as shops and restaurants, may suffer because customers will no longer be able to reach those businesses by car. For some customers, if they can&#39;t drive, they won&#39;t go at all."
+          },
+          "klbS": "169561,169572,169577,169611",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12472,
+          "nextQuestionId": 12474
+        }
+      }
+    },
+    {
+      "questionId": 12474,
+      "list": {
+        "questionId": 12474,
+        "questionCode": "TOEFL--write for an Academic Discussion-12",
+        "questionName": "【学术讨论】#12",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12474,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-12",
+          "questionName": "【学术讨论】#12",
+          "qtiObj": {
+            "reference": "From my perspective, the ability to read and write fictional texts is crucial to students, and schools should not limit the teaching of it.<br /><br />To begin with, students can have richer social experiences with education in fictional texts. It is very common that people make friends based on shared interests, and education in fictional texts guides students into the world of stories and romances, allowing them to make friends with people who have similar tastes. There are fan clubs of all kinds of books, such as the Harry Potter or Game of Thrones franchise, where students can develop friendships, while non-fiction texts hardly serve this purpose.<br /><br />More importantly, teaching fictional texts provides students with more career options. Today&rsquo;s world is not only about science and technology, but also about cultures and arts. Students pursuing a career in businesses such as the movie industry or the advertising industry would need a formal school education to acquire the skills demanded in these fields. For example, without creative writing skills, someone cannot be a successful Hollywood playwright.<br /><br />In conclusion, schools should keep teaching fictional texts. &nbsp;",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on education. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following：</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673712/55532e48154c4312bd8a9453e97295c8.png\" style=\"width: 136px;\" /><br /><strong>Doctor Diaz</strong><br />Some educators think that in our global, tech-oriented world, students need to focus on nonfiction texts, such as news stories, technical manuals, or other informational materials. They say that reading poetry, novels, and short stories is not the optimal use of the limited time that students have in the classroom. How do you view this approach of education? Should schools limit the teaching of fictional texts in favor of teaching more practical, nonfiction texts?<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673712/5c90a52a577e428c92aa204c0135740a.jpg\" style=\"width: 136px;\" /><br /><strong>Andrew</strong><br />Education has to evolve. Nowadays, there&#39;s an enormous amount of economic and political data freely available online. It&#39;s important that students can evaluate this information to understand local and world events in order to be good citizens. Reading fiction is a wonderful hobby, but school should prepare students for adult life and its responsibilities.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673712/a9f151dabf734217bc8de75adb667352.jpg\" style=\"width: 121px;\" /><br /><strong>Claire</strong><br />I spent a lot of class time in high school analyzing literature. I&#39;m studying to be an engineer, so I admit that reading fiction in school was not directly applicable to my future occupation, but it did instill in me a love of reading, which is very valuable. I feel better equipped now to understand all sorts of written material."
+          },
+          "klbS": "169561,169572,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12473,
+          "nextQuestionId": 12475
+        }
+      }
+    },
+    {
+      "questionId": 12475,
+      "list": {
+        "questionId": 12475,
+        "questionCode": "TOEFL--write for an Academic Discussion-13",
+        "questionName": "【学术讨论】#13",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12475,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-13",
+          "questionName": "【学术讨论】#13",
+          "qtiObj": {
+            "reference": "From my perspective, it is better to acquire information from online resources than from friends and family when making purchasing decisions.<br /><br />To begin with, online information is more comprehensive and accurate. Nowadays, there are numerous content creators writing reviews or making testing videos, which are good sources of information because many of them have pertinent expertise and professional equipment. For example, there are videos online comparing different cellphones from all major brands like Apple, Samsung, Xiaomi, and Huawei in laboratory experiments. The products are tested on all aspects, ranging from appearance to durability and signal strength. By contrast, family and friends do not likely have laboratories and all those phones.<br /><br />Moreover, it is easier to get information from online resources. When people want to know about any product, they only need to visit certain websites to check tremendous information like professional analysis and authentic customer reviews, spending several minutes. Meanwhile, asking for advice from friends and family can be more time-consuming. Having their own things to attend to, they may not be able to respond immediately. Plus, exchanging messages can also take longer than just browsing pages online.<br /><br />In conclusion, online resources are more helpful when people want to buy something.",
+            "stander": "/",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Instructions<br />Your professor is teaching a class on sociology. Write a post responding to the professor&#39;s question.<br />In your response, you should do the following.<br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673719/a51b043815ef4824b28adaa3a02921d8.png\" style=\"width: 200px;\" /><br /><strong>Doctor Achebe</strong><br />Let&#39;s think about population trends in urban and rural areas (villages). Living in urban areas can be expensive; nonetheless, when they have a choice of where to live, people in some countries do not wish to live in rural areas even if the cost of living there is lower. If governments of some countries want to attract more people to live in rural areas or villages, what is the best strategy or approach that governments can use? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673719/55288a99dc434db1badc30fd31d5a98b.png\" style=\"width: 200px;\" /><br /><strong>Claire</strong><br />I would live in a rural area if the government gave more financial help to farmers. Although it may cost very little to live in a rural area, it costs a lot to begin a career in agriculture. If I had financial help, I would start my own farm and be happy to live in a rural area.<br /><img alt=\"\" src=\"/upload/ti/sardine/2673000-2674000/2673719/a0d9dc14f4324ac0af18a0fd09f1714d.png\" style=\"width: 200px;\" /><br /><strong>Kelly</strong><br />In my country, urban centers are great places to live because you can access shops, restaurants, and museums. If the government of my country wanted to attract me to live in a rural area, the area would first have to attract more businesses focused on entertainment and culture than most rural areas have now."
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12474,
+          "nextQuestionId": 12655
+        }
+      }
+    },
+    {
+      "questionId": 12655,
+      "list": {
+        "questionId": 12655,
+        "questionCode": "TOEFL--write for an Academic Discussion-14",
+        "questionName": "【学术讨论】#14",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169610,
+        "topicKlbName": "社区公共",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12655,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-14",
+          "questionName": "【学术讨论】#14",
+          "qtiObj": {
+            "reference": "&nbsp;&nbsp;",
+            "stander": "&nbsp;&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on social studies. Write a post responding to the professor&rsquo;s question.<br />In your response, you should do the following.<br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2674000-2675000/2674925/6edb81ef6def460994aca4c604190cd9.png\" style=\"width: 200px;\" /><br /><strong>Dr. Achebe</strong><br />Volunteerism refers to the act of offering your time and service without financial compensation to benefit a community, organization, or cause. While many people volunteer mainly to help others, some institutions have mandatory volunteer programs. High schools are one example, where students may be required to complete a certain number of volunteer hours to graduate. What do you think? Should high school students be required to do volunteer work? Why or why not?<br /><br /><img alt=\"\" src=\"/upload/ti/sardine/2674000-2675000/2674925/aaa256685ef84dfbbb71267ceeda090d.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />Yes, I think high schools should require volunteer hours because it helps students build a sense of civic responsibility. Many teenagers don&rsquo;t naturally think about helping others, and this requirement can introduce them to the idea that their time and effort can make a real difference in the lives of others.<br /><br /><img alt=\"\" src=\"/upload/ti/sardine/2674000-2675000/2674925/4a43632d79ce4af5badcb2b17e8ad8b2.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />I don&rsquo;t think volunteer hours should be required because many students already have limited free time. Some have part- time jobs or take care of younger siblings after school. Adding a mandatory volunteer requirement could create extra stress and make it harder for those students to balance their existing responsibilities."
+          },
+          "klbS": "169561,169572,169577,169610",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12475,
+          "nextQuestionId": 12656
+        }
+      }
+    },
+    {
+      "questionId": 12656,
+      "list": {
+        "questionId": 12656,
+        "questionCode": "TOEFL--write for an Academic Discussion-15",
+        "questionName": "【学术讨论】#15",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12656,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-15",
+          "questionName": "【学术讨论】#15",
+          "qtiObj": {
+            "reference": "&nbsp;&nbsp;",
+            "stander": "&nbsp;&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "A professor has posted a question about a topic and students have responded with their thoughts and ideas. Make a contribution to the discussion.<br />You will have 10 minutes to write.<br />Your professor is teaching a class on psychology. Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following.</strong><br />&bull; Express and support your opinion.<br />&bull;&nbsp;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2674000-2675000/2674929/847eda21b97645e5a6db374794bfc0e5.png\" style=\"width: 130px;\" /><br /><strong>Doctor Achebe</strong><br />Today we&rsquo;ll discuss the effects of exercise on mental health. Clearly, regular physical activity can improve mood and reduce stress. On the other hand, some people believe that mental health is primarily influenced by other factors such as genetics and the environment. Which do you believe plays a larger role in mental health? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2674000-2675000/2674929/8ab8f6d8b7814b71a51bc009964b01c5.jpg\" style=\"width: 121px;\" /><br /><strong>Kelly</strong><br />I think regular exercise has a significant positive impact on mental health. It can reduce stress, improve mood, and increase overall well- being by releasing endorphins and promoting a healthy lifestyle.<br /><img alt=\"\" src=\"/upload/ti/sardine/2674000-2675000/2674929/b3e5032ea0b74f1882a8696561be0014.jpg\" style=\"width: 136px;\" /><br /><strong>Clare</strong><br />I believe that while exercise is important, other factors like genetics and environment play a larger role in mental health. A supportive environment and good mental health practices are crucial for overall well- being."
+          },
+          "klbS": "169561,169572,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12655,
+          "nextQuestionId": 12803
+        }
+      }
+    },
+    {
+      "questionId": 12803,
+      "list": {
+        "questionId": 12803,
+        "questionCode": "TOEFL--write for an Academic Discussion-16",
+        "questionName": "【学术讨论】#16",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12803,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-16",
+          "questionName": "【学术讨论】#16",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on education. Write a post responding to the professor&#39;s question.<br /><strong>In your response, you should do the following.</strong><br />&bull;Express and support your opinion.<br />&bull;Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684012/7a8c1c7d25694fb1bb2d8dd3d04233ab.png\" style=\"width: 200px;\" /><br /><strong>Doctor Gupta</strong><br />This week, I want you to discuss assessment criteria. Some schoolteachers give high grades (marks) only to those students who perform well on their homework assignments and tests. Other teachers, however, may give high grades to students who have worked very hard on their assignments but have not performed so well.Which approach do you think is better: Giving grades based only on performance, or grading students not just on performance but also on their effort?<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684012/4b5b289d3d2d4c2e8d6f8744ff50b562.png\" style=\"width: 200px;\" /><br /><strong>Kelly</strong><br />I think grades should be based on performance only. It&#39;s a matter of fairness. I&#39;d be really upset if another student got nearly the same grade that I did when I turned in work that was almost perfect and the other student&#39;s work had incorrect answers or unclear ideas. It wouldn&#39;t matter to me if they worked harder.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684012/47a95432f51e45b5b16609dd148f04c3.png\" style=\"width: 200px;\" /><br /><strong>Paul</strong><br />Sure, evaluation should mainly be based upon the student&#39;s performance, but hard work should count for something. A student who works hard, even when the final grade isn&#39;t the highest in the class, builds character, which will benefit the student later in life when they go to university or apply for a job."
+          },
+          "klbS": "169560,169572,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12656,
+          "nextQuestionId": 12804
+        }
+      }
+    },
+    {
+      "questionId": 12804,
+      "list": {
+        "questionId": 12804,
+        "questionCode": "TOEFL--write for an Academic Discussion-17",
+        "questionName": "【学术讨论】#17",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12804,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-17",
+          "questionName": "【学术讨论】#17",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on environmental science. Write a post responding to the professor&#39;s question.<br /><strong>In your response, you should do the following.</strong><br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684013/3623adba96d14b918aea908537c30f4f.png\" style=\"width: 200px;\" /><br /><strong>Doctor Diaz</strong><br />Nowadays, the world is facing a number of pressing environmental problems, and over the next few weeks, we&#39;ll be discussing various innovations that may help solve these problems. To begin our discussion, I&#39;d like you to think of one global environmental problem -for example, it could be related to water, air, land, climate, biodiversity, energy, or something similar. Then explain what you think would be an effective solution to this problem.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684013/1d7dee3011fe4f2aa88a6484ef6ded3e.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><br />One of the major environmental problems is the limited freshwater supply in many areas of the world, which means that we need to find effective technologies to provide people with enough drinking water. One solution is to improve the technology for removing salt from seawater, which could allow us to use seawater to replenish dwindling freshwater supplies.<br /><br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684013/f3029e329c9d463e9371bea3a7d1551b.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />I think the biggest problem is the air pollution caused by the overuse of motorized vehicles. The obvious solution is for local governments to promote alternatives, like building bike lanes in cities or improving public transportation with electric buses. Both of these would be easy to implement as well."
+          },
+          "klbS": "169560,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12803,
+          "nextQuestionId": 12805
+        }
+      }
+    },
+    {
+      "questionId": 12805,
+      "list": {
+        "questionId": 12805,
+        "questionCode": "TOEFL--write for an Academic Discussion-18",
+        "questionName": "【学术讨论】#18",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169608,
+        "topicKlbName": "工作职业",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12805,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-18",
+          "questionName": "【学术讨论】#18",
+          "qtiObj": {
+            "reference": "&nbsp;&nbsp;",
+            "stander": "&nbsp;&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>A professor has posted a question about a topic and students have responded with their thoughts and ideas. Make a contribution to the discussion.</p><p>You will have 10 minutes to write.</p><p>Your professor is teaching a course on labor studies. Write a post responding to the professor&rsquo;s question.</p><p><strong>In your response, you should do the following.</strong></p><p>&bull; Express and support your opinion.</p><p>&bull; Make a contribution to the discussion in your own words.</p><p>An effective response will contain at least 100 words.</p><p><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684014/15bceae5180d4ffd9f65763c8e529e3a.png\" /><br /><strong>Doctor Achebe</strong></p><p style=\"text-align:left; margin:0pt 0pt 0.0001pt\">More and more people can work remotely on portable electronic devices rather than in a dedicated office. These workers often have more flexibility regarding when and where they work, allowing them to become what are known as &ldquo;digital nomads&rdquo;&mdash;that is, workers who travel regularly and work from different locations, both inside and outside their own countries. Do you think digital nomadism is likely to continue increasing? Why or why not?<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684014/3422c0ede7984dd18b3c98f850cd085e.png\" style=\"width: 180px;\" /></p><p style=\"text-align:left; margin:0pt 0pt 0.0001pt\"><strong>Claire</strong></p><p style=\"text-align:left; margin:0pt 0pt 0.0001pt\">While digital nomadism does offer unparalleled freedom, it&#39;s important to note that it heavily relies on strong Internet connectivity. This requirement can significantly limit the destinations one can choose to work from, so digital nomadism probably won&rsquo;t increase globally as much as some people think.<br /><span style=\"font-size:10.5pt\"><span style=\"font-family:Calibri\"><span style=\"font-size:12.0000pt\"><span style=\"font-family:Arial\"><span style=\"color:#000000\"><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684014/217df62f81ae4ede959ecad4b209450a.png\" style=\"width: 164px;\" /> </span></span></span></span></span></p><p style=\"text-align:left; margin:0pt 0pt 0.0001pt\"><strong>Andrew</strong><br />While Claire makes a good point, Internet technologies and speed are always&nbsp;improving, so I think digital nomadism will continue to grow. Why work in a stuffy city office building just so you can afford to travel to someplace beautiful once or twice a year when you could work from such places all year round?</p>"
+          },
+          "klbS": "169561,169572,169577,169608",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12804,
+          "nextQuestionId": 12806
+        }
+      }
+    },
+    {
+      "questionId": 12806,
+      "list": {
+        "questionId": 12806,
+        "questionCode": "TOEFL--write for an Academic Discussion-19",
+        "questionName": "【学术讨论】#19",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12806,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-19",
+          "questionName": "【学术讨论】#19",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "A professor has posted a question about a topic and students have responded with their thoughts and ideas. Make a contribution to the discussion.<br />You will have 10 minutes to write.<br />Your professor is teaching a class on environmental science. Write a post responding to the professor&#39;s<br />question.<br /><strong>In your response, you should do the following.</strong><br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684606/61e35242b6194db9b40a7289d9def90c.png\" style=\"width: 125px;\" /><br /><strong>Doctor&nbsp;anne</strong><br />Art and media have the power to influence public opinion and behavior on environmental issues. For example, movies and social media can bring attention to climate change and inspire action with powerful words, images, and stories. However, some worry that art and media may oversimplify complex environmental issues or focus too much on negative aspects for dramatic effect. Do you think art and media are an appropriate way to increase public awareness of complex environmental issues? Why or why not?<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684606/4f4b9a2051984ba5bda168b1ad863325.png\" style=\"width: 76px;\" /><br /><strong>Lucas</strong><br />It&#39;s evident that commercial interests in media can slant the representation of issues like climate change, pushing certain agendas. This bias can mislead the public, overshadowing impartial scientific evidence.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684606/3875f8593db840f6a07c06d5542295f2.png\" style=\"width: 76px;\" /><br /><strong>Alice</strong><br />I believe innovative media campaigns and interactive artworks have a unique ability to connect with people on a personal level, driving home the urgency of environmental issues more than dry facts ever could. Such creative expressions can motivate individuals to take immediate action, showcasing practical ways to contribute to environmental sustainability."
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12805,
+          "nextQuestionId": 12807
+        }
+      }
+    },
+    {
+      "questionId": 12807,
+      "list": {
+        "questionId": 12807,
+        "questionCode": "TOEFL--write for an Academic Discussion-20",
+        "questionName": "【学术讨论】#20",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169610,
+        "topicKlbName": "社区公共",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12807,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-20",
+          "questionName": "【学术讨论】#20",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "A professor has posted a question about a topic and students have responded with their thoughts and ideas. Make a contribution to the discussion.<br />You will have 10 minutes to write.<br />Your professor is teaching a class on sociology. Write a post responding to the professor&#39;s question.<br /><strong>In your response, you should do the following.</strong><br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684734/70a46068e4c44218a4ab139daec51d0b.png\" style=\"width: 200px;\" /><br /><strong>Doctor Diaz</strong><br />Next week we&#39;ll be discussing the impact of urbanization on community life.Urbanization has led to the development of large cities with diverse populations.Some people believe that urbanization fosters a sense of community and cultural exchange, while others think it leads to social isolation and the breakdown of close-knit communities usually found in small towns and villages. What are your thoughts on this and why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684734/610ed98d6ed84f3ebedda122b1586eda.png\" style=\"width: 200px;\" /><br /><strong>Alice</strong><br />I believe urbanization fosters a sense of community and cultural exchange.Large cities bring together people from different backgrounds, creating opportunities for cultural interaction and mutual understanding.Urban areas often have vibrant social scenes that encourage community building.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684734/edb8dcccd9ef47bd96d6b862db359f38.png\" style=\"width: 200px;\" /><br /><strong>Patton</strong><br />In my opinion, urbanization leads to social isolation and the breakdown of close-knit communities. The fast-paced city life can make it difficult for people to form meaningful connections. Traditional community bonds,often found in smaller towns, tend to weaken in urban settings."
+          },
+          "klbS": "169561,169572,169577,169610",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12806,
+          "nextQuestionId": 12808
+        }
+      }
+    },
+    {
+      "questionId": 12808,
+      "list": {
+        "questionId": 12808,
+        "questionCode": "TOEFL--write for an Academic Discussion-21",
+        "questionName": "【学术讨论】#21",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169605,
+        "topicKlbName": "日常生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12808,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-21",
+          "questionName": "【学术讨论】#21",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "A professor has posted a question about a topic and students have responded with their thoughts and ideas. Make a contribution to the discussion.<br />You will have 10 minutes to write.<br />Your professor is teaching a class on digital media. Write a post responding to the professor&#39;s question.<br /><strong>In your response, you should do the following.</strong><br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684735/1dfdd19a62c444cebf933c637af7561e.png\" style=\"width: 200px;\" /><br /><br /><strong>Dr. Achebe</strong><br />Next week we&#39;ll be discussing the impact of digital media on traditional forms of communication. Some argue that digital media has had a beneficial effect overall, as it has greatly improved global communication and connectivity. Others believe it has had a largely negative effect, leading to the decline of face-to-face interactions and reduced quality of relationships. What is your opinion on this?<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684735/89a3ef6a16024b9296216fc8e1c6d81d.png\" style=\"width: 200px;\" /><br /><strong>Nicole</strong><br />I believe digital media has primarily had a positive effect. It allows people to stay in touch over long distances with friends and family with whom they may not have had much contact otherwise. The convenience and speed of digital media allow people to communicate with ease.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684735/369f942ceb7047f29d604ca3bbc07bb7.png\" style=\"width: 200px;\" /><br /><strong>Anthony</strong><br />Although it seems like a good thing on the surface, I think digital media has led to some serious problems. People often spend more time online than engaging in real-life conversations, which can erode social bonds and reduce the quality of communication with others. We need to find a balance between digital and traditional communication."
+          },
+          "klbS": "169561,169572,169577,169605",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12807,
+          "nextQuestionId": 12809
+        }
+      }
+    },
+    {
+      "questionId": 12809,
+      "list": {
+        "questionId": 12809,
+        "questionCode": "TOEFL--write for an Academic Discussion-22",
+        "questionName": "【学术讨论】#22",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12809,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-22",
+          "questionName": "【学术讨论】#22",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "A professor has posted a question about a topic and students have responded with their thoughts and ideas. Make a contribution to the discussion.<br />You will have 10 minutes to write.<br />Your professor is teaching a class on environmental science. Write a post responding to the professor&#39;s question.<br /><strong>In your response, you should do the following.</strong><br />&bull;&nbsp; Express and support your opinion.<br />&bull;&nbsp; Make a contribution to the discussion in your own words.<br />An effective response wil contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684736/092affce9b1741ff8c88f02227ad23db.png\" style=\"width: 200px;\" /><br /><strong>Dr. Gupta</strong><br />Human activities like pollution and deforestation harm the environment. Some argue we must reduce or eliminate these actions to mitigate their impact. Others support technologies and initiatives that lessen the damage without stopping the activities-such as pollution cleanup or forest restoration. This alternative approach focuses on managing consequences rather than prevention. What do you think is the most effective way to address environmental issues-eliminating harmful activities or minimizing their impact?Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684736/3626d84345734f7fbebd2ff850f13e93.png\" style=\"width: 200px;\" /><br /><strong>Venus</strong><br />The best way to protect the environment is to stop harmful activities like pollution and deforestation. If we don&#39;t end them, the damage will continue and get worse. Prevention is more effective than trying to fix problems after they happen. Reducing future damage only delays the inevitable destruction these activities cause.<br /><img alt=\"\" src=\"/upload/ti/sardine/2684000-2685000/2684736/c1d69a08f03a45e29d9ea74b73549ed2.png\" style=\"width: 200px;\" /><br /><strong>Arthur</strong><br />Human development has increased to the extent that stopping all harmful activities in time for it to make a difference would be nearly impossible.Instead, we should focus o smarter solutions that reduce harm.Innovations like carbon capture to reduce climate change help limit damage while allowing progress. This approach supports environmental protection without demanding drastic lifestyle changes."
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12808,
+          "nextQuestionId": 13479
+        }
+      }
+    },
+    {
+      "questionId": 13479,
+      "list": {
+        "questionId": 13479,
+        "questionCode": "TOEFL--write for an Academic Discussion-23",
+        "questionName": "【学术讨论】#23",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169606,
+        "topicKlbName": "学术场景",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13479,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-23",
+          "questionName": "【学术讨论】#23",
+          "qtiObj": {
+            "reference": "<p>I agree with the proposal that nurture&nbsp;has a greater impact on human development. First of all, the way people are raised, the education they receive, and the people they interact with can strongly influence their personality and values. For example, children who grow up in families that encourage discussion and reading often develop stronger communication skills and perform better in critical thinking tasks.&nbsp;In addition, people often change over time as they gain new experiences, which suggests that nurture continues to shape who we are throughout life.&nbsp;While it is true that genetics can affect traits such as intelligence and physical abilities, these traits do not develop in isolation. A supportive environment can help individuals reach their full potential, while a negative environment may limit their development, despite their genetic advantages.&nbsp;Therefore, nurture&nbsp;has a greater impact on human development.</p>",
+            "stander": "&nbsp;&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on psychology.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685419/f2e9c2bfad9d4040bfd18f8b156b8ff1.png\" style=\"width: 200px;\" /><br /><strong>Dr. Achebe</strong><br />We&#39;ve been discussing the role of nature versus nurture in human development. Some experts believe that genetics play the most significant role in shaping who we are, while others argue that our environment and experiences are more important. Which do you think has a greater impact on human development: nature or nurture? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685419/1de4a93e88a641899496350752e20bf4.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />I think nurture has a greater impact on human development. Our environment and experiences shape our beliefs, behaviors, and personalities. While genetics provide a foundation, it is our interactions and experiences that truly define who we become.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685419/a50fe9ccd3b64b128fdde60e6f1ac08e.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />In my opinion, nature has a more significant role. Genetics determine many aspects of our personality, intelligence, and physical abilities. While the environment can influence these traits, our genetic makeup is the primary factor in shaping who we are.</p>"
+          },
+          "klbS": "169561,169572,169577,169606",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 12809,
+          "nextQuestionId": 13480
+        }
+      }
+    },
+    {
+      "questionId": 13480,
+      "list": {
+        "questionId": 13480,
+        "questionCode": "TOEFL--write for an Academic Discussion-24",
+        "questionName": "【学术讨论】#24",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169612,
+        "topicKlbName": "工作商业",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13480,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-24",
+          "questionName": "【学术讨论】#24",
+          "qtiObj": {
+            "reference": "<p>I agree with the proposal that personalization is the key to building strong brand loyalty. First of all, personalization can foster deep emotional connections between customers and brands. For example, when customers receive tailored services or products, such as an online store recommending items based on their past purchases or a cafe remembering a regular&rsquo;s preferred drink, they feel genuinely valued and understood, as Claire suggests. In addition, personalization can create an irreplaceable brand experience. In a highly competitive market, many brands offer similar product quality or basic services, but personalized experiences are unique to each customer. For instance, a beauty brand customizing skincare routines based on individual skin conditions provides value that generic products cannot match. This uniqueness will make customers reluctant to switch to other brands, as they cannot get the same tailored experience elsewhere, thus solidifying long-term brand loyalty. Therefore, personalization is the key to building strong brand loyalty.</p>",
+            "stander": "&nbsp;&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on marketing.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685421/fd9fed1917a246a2b4b2d494dcdebe8e.png\" style=\"width: 200px;\" /><br /><strong>Dr. Gupta</strong><br />We&#39;ve been discussing various strategies to build brand loyalty. One effective strategy is offering personalized services and products to customers. Personalization can make customers feel valued and understood. Do you think personalization is the key to building strong brand loyalty? Why or why not?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685421/09692e8dd6bd4e34aef3cfcb6a90849a.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />I believe personalization is essential for building brand loyalty. When customers receive tailored services and products, they feel valued and are more likely to stick with the brand. It creates a unique customer experience that sets the brand apart from competitors.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685421/037244eeca3d48b2a020ffb101b9d8e1.png\" style=\"width: 197px;\" /><br /><strong>Andrew</strong><br />In my opinion, while personalization is important, it&#39;s not the only factor in building brand loyalty. Other aspects like customer service, product quality, and pricing also play a significant role. A balanced approach is needed to maintain strong brand loyalty.</p>"
+          },
+          "klbS": "169561,169572,169577,169612",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13479,
+          "nextQuestionId": 13481
+        }
+      }
+    },
+    {
+      "questionId": 13481,
+      "list": {
+        "questionId": 13481,
+        "questionCode": "TOEFL--write for an Academic Discussion-25",
+        "questionName": "【学术讨论】#25",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169612,
+        "topicKlbName": "工作商业",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13481,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-25",
+          "questionName": "【学术讨论】#25",
+          "qtiObj": {
+            "reference": "<p>I agree with the proposal that corporate transparency is essential, but it must be balanced with the protection of sensitive business information. On the one hand, transparency builds trust with consumers and stakeholders, as Claire noted. When companies are open about their ethical practices and operations, they foster stronger customer loyalty and long-term success. This trust is a valuable asset that differentiates businesses in the market. On the other hand, Paul&rsquo;s concern about competitive advantages is valid. Proprietary information, such as strategic plans or trade secrets, must remain confidential to safeguard a company&rsquo;s position. Complete transparency could expose these assets to competitors, leading to lost advantages. That is to say, selective transparency is the best choice. Businesses should share values, sustainability efforts, and financial health to build trust, while keeping core strategic information confidential. Companies can gain transparency benefits without compromising competitiveness&nbsp;through this balance.</p>",
+            "stander": "&nbsp;&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on business ethics.Write a post responding to the professor&#39;s question.<br /><strong>In your response,you should do the following.</strong><br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685423/e97f762bb34a4cfc9f4d91f5101a286a.png\" style=\"width: 200px;\" /><br /><strong>Dr.Achebe</strong><p>We&#39;ve been discussing the practice of corporate transparency,where businesses are completely transparent with their employees about their operations.Others argue that certain information should remain confidential to protect competitive advantages.Do you think corporate transparency is essential,or should some information&nbsp;be kept confidential?Why?</p><br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685423/1d4697fd482d49f59949a087ec265ad7.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />I think corporate transparency is essential.It builds trust with consumers and stakeholders and demonstrates a company&#39;s commitment to ethical practices.Transparency can lead to greater accountability and long-term success,as customers appreciate honest and open communication.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685423/f81aecf84f8d4301bae8b82fe8ecb850.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />In my opinion,certain information should be kept confidential to protect competitive advantages.While transparency is important,businesses need to safeguard proprietary infomation and strategic plans to stay competitive.Complete transparency could potentially harm a company&#39;s position in the market."
+          },
+          "klbS": "169561,169572,169577,169612",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13480,
+          "nextQuestionId": 13482
+        }
+      }
+    },
+    {
+      "questionId": 13482,
+      "list": {
+        "questionId": 13482,
+        "questionCode": "TOEFL--write for an Academic Discussion-26",
+        "questionName": "【学术讨论】#26",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169611,
+        "topicKlbName": "政府政策",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13482,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-26",
+          "questionName": "【学术讨论】#26",
+          "qtiObj": {
+            "reference": "From my perspective, moderate government intervention is the most effective role for governments in the economy. While Andrew correctly points out that excessive regulations can hinder innovation, I argue that completely unregulated markets often lead to exploitation and instability. As Claire emphasizes, government oversight is essential for maintaining economic stability and protecting consumers. Without basic rules, businesses may engage in harmful practices, such as false advertising or monopolies, that undermine fair competition and public welfare. These regulations do not strangle innovation; instead, they create a level playing field where ethical businesses can thrive. A balanced intervention strategy ensures sustainable growth. It sets clear standards to prevent crises while allowing industries the flexibility to adapt. Therefore, moderate government intervention is the most effective role for governments in the economy.",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on economics.Write a post responding to the professor&#39;s question.<br /><strong>In your response,you should do the following.</strong><br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685432/55261342a8ac44e19f28addcb6dad87e.png\" style=\"width: 200px;\" /><br /><strong>Dr.Gupta</strong><p>We often discuss the impact of government intervention in the economy.Some argue that government regulations and policies can improve economic stability and protect consumers.Others believe that to&nbsp; much intervention can stifle innovation and lead to inefficiencies.What do you think is the most effective role of government in the economy?</p><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685432/8b09e3c4a99b45a190c413b9405cc181.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><p>I think government intervention is important for ensuring economic stability and protecting consumers.Regulations can prevent businesses from engaging in harmful practices and help maintain fair competition.Without government oversight, the economy could become chaotic.</p><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685432/bafba64573f94057b8f95933fc342f11.png\" style=\"width: 197px;\" /><br /><strong>Andrew</strong><br />In my opinion,too much government intervention can hinder economic growth and innovation.Businesses need the freedom to operate without excessive regulations,which can be costly and create inefficiencies.The economy would benefit more from government with a limited role."
+          },
+          "klbS": "169561,169572,169577,169611",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13481,
+          "nextQuestionId": 13483
+        }
+      }
+    },
+    {
+      "questionId": 13483,
+      "list": {
+        "questionId": 13483,
+        "questionCode": "TOEFL--write for an Academic Discussion-27",
+        "questionName": "【学术讨论】#27",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13483,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-27",
+          "questionName": "【学术讨论】#27",
+          "qtiObj": {
+            "reference": "<p>I agree with the proposal that cultural globalization leads to the loss of unique and diverse cultural identities. To begin with, dominant global cultures often overshadow local practices and languages. For example, many indigenous communities are abandoning their native tongues in favor of English or other global languages, as these are seen as more useful for education and economic opportunities. This linguistic shift directly leads to the loss of oral traditions, myths, and cultural knowledge that are passed down through language. In addition, mass-produced goods from the global market replace traditional crafts and customs. Younger generations, exposed to global fashion and media, are less likely to learn traditional skills such as weaving or pottery, leading these practices to fade into obscurity. While some argue that globalization promotes cultural exchange, this exchange is often one-sided, with powerful Western cultures overwhelming smaller local ones. Therefore, cultural globalization ultimately undermines the diversity and vitality of local traditions, making urgent preservation efforts essential. Therefore, cultural globalization leads to the loss of unique and diverse cultural identities.</p>",
+            "stander": "&nbsp;&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class anthropology.Write a post responding to the professor&#39;s question.<br /><strong>In your response,you should do the following.</strong><br />Express and support your opinion.<br />Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685433/aa6687a6c03f439abfa5435c72485d35.png\" style=\"width: 200px;\" /><br /><strong>Dr.Gupta</strong><br />We&#39;ve been discussing the impact of cultural globalization on local traditions.Some anthropologists argue that cultural globalization leads to the loss of unique and diverse cultural identities,while others believe it promotes cultural exchange and understanding.What is your perspective on the impact of cultural globalization on local traditions?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685433/284c2d4169cf4876969343f0976aadfe.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><br />I believe cultural globalization can lead to the loss of unique cultural identities.As global culture becomes more dominant,traditional practices and languages can be forgotten or replaced.It&#39;s important to preserve and celebrate local cultures to maintain diversity.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685433/339629bb6bfb46519aae144915b31562.png\" style=\"width: 197px;\" /><br /><strong>Andrew</strong><br />In my opinion, cultural globalization promotes cultural exchange and understanding.It allows people to learn about and appreciate different cultures.This exchange can enrich local traditions and create a more interconnected and tolerant world."
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13482,
+          "nextQuestionId": 13484
+        }
+      }
+    },
+    {
+      "questionId": 13484,
+      "list": {
+        "questionId": 13484,
+        "questionCode": "TOEFL--write for an Academic Discussion-28",
+        "questionName": "【学术讨论】#28",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13484,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-28",
+          "questionName": "【学术讨论】#28",
+          "qtiObj": {
+            "reference": "<p>I agree with the proposal that the use of technology in education is beneficial for students. The main reason for this is that digital tools create interactive experiences that simplify complex topics, making learning more engaging and accessible, as Kelly suggests. For example, online simulations allow students to visualize abstract concepts that traditional textbooks cannot easily convey, such as geometric figures, three-dimensional coordinates, and so on. Admittedly, distractions may occur when students use technology for games, but effective classroom management can mitigate inappropriate behavior. For instance, technologies can be set to require a password for every instance of the software to control its use. Therefore, the use of technology in education is beneficial for students.</p>",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor is teaching a class on technology in education. Write a post responding to the professor&#39;s question.<br /><strong>In your response, you should do the following.</strong><br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685434/c5e32d657ad44e598f8a17a6cfab84d2.png\" style=\"width: 200px;\" /><br /><strong>Dr.Gupta</strong><p>We have been discussing the integration of technology in educational settings.Some educators believe that digital tools enhance student learning by providing interactive and engaging experiences,Others are concerned that too much technology in the classroom can be distracting and may negatively impact learning outcomes.Do you think the use of technology in education is beneficial or harmful to students?Why?</p><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685434/47eae6bcab2b403f94ca8074a36dde49.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><p>I believe that technology in education is beneficial for students.It provides interactive learning experiences that can make complex topics easier to understand.Additionally,digital tools can cater to various learning styles,making education more accessible.</p><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685434/118efe33bfbc40ddb4cda2c841e0aa33.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><p>In my opinion,excessive use of technology in the classroom can be harmful.It can distract students from their studies and reduce face-to-face interactions with teachers and peers.A balance approach is necessary to ensure that technology enhances,rather than hinders learning.</p>"
+          },
+          "klbS": "169561,169572,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13483,
+          "nextQuestionId": 13485
+        }
+      }
+    },
+    {
+      "questionId": 13485,
+      "list": {
+        "questionId": 13485,
+        "questionCode": "TOEFL--write for an Academic Discussion-29",
+        "questionName": "【学术讨论】#29",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13485,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-29",
+          "questionName": "【学术讨论】#29",
+          "qtiObj": {
+            "reference": "<p>I agree with the proposal that social media&nbsp;platforms&rsquo;&nbsp;influence on public opinion is mostly beneficial. The main reason for this is that it allows people to access a wide range of viewpoints and engage in all kinds of discussions and across languages, as Andrew suggests. Mass media can democratize access to information, amplifying marginalized voices and global issues that mainstream media often overlooks. For instance, movements like climate activism gained momentum through social media, mobilizing public support and driving real-world change that would have been impossible with traditional media alone.&nbsp;While Claire&rsquo;s concern about echo chambers is valid, this issue stems from user behavior, not the platform itself. Social media&rsquo;s ability to connect global communities and foster open dialogue far outweighs its drawbacks, making it a net positive force for shaping informed public opinion.&nbsp;Therefore, social media&nbsp;platforms&rsquo;&nbsp;influence on public opinion is mostly beneficial.</p>",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on sociology.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685435/d2925389ad3645a581ed5c6ce87819f9.png\" style=\"width: 200px;\" /><br /><strong>Dr. Gupta</strong><br />We&#39;ve been exploring how social media platforms influence public opinion in today&#39;s connected world. These platforms allow ideas, news, and perspectives to spread quickly, giving individuals and organizations powerful tools to shape conversations. From raising awareness to mobilizing support, social media plays a key role in how people engage with current events. Do you think its influence is mostly beneficial, or should we be more cautious about its reach and impact?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685435/3506631b9f83492aabf122507bec6319.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />I think social media has a negative impact on public opinion. It can often create echo chambers, where people only hear opinions that reinforce their existing beliefs. For example, if my friends on social media all seem to be saying the same thing, how can we be challenged to think more independently?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685435/712dc12d91e149048844d4fde7081b67.png\" style=\"width: 197px;\" /><br /><strong>Andrew</strong><br />I believe that the influence of social media is mostly beneficial. It allows people to access a wide range of viewpoints and engage in all kinds of discussions and across languages. This enhances understanding and awareness of different issues.</p>"
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13484,
+          "nextQuestionId": 13486
+        }
+      }
+    },
+    {
+      "questionId": 13486,
+      "list": {
+        "questionId": 13486,
+        "questionCode": "TOEFL--write for an Academic Discussion-30",
+        "questionName": "【学术讨论】#30",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13486,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-30",
+          "questionName": "【学术讨论】#30",
+          "qtiObj": {
+            "reference": "<p>I agree with the proposal that art creates change by making people aware of problems and motivating them to act, as Andrew suggests. While Claire is correct that art often draws inspiration from real-life experiences and cultural contexts, its true value lies in its ability to spark empathy, unite communities, and motivate action.&nbsp;For example, protest songs give a voice to the marginalized, rallying people around justice, and&nbsp;murals in communities foster a sense of belonging and encourage advocacy. Unlike mere reflection, art turns abstract issues into personal, emotional experiences, pushing people to question unfairness and take action. It doesn&rsquo;t just show what exists&mdash;it challenges it, shapes perspectives, and drives progress.&nbsp;Therefore, art creates change by making people aware of problems and motivating them to act.</p>",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on art history.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685436/37d869f4c1a440e99b661d178346dcbf.png\" style=\"width: 200px;\" /><br /><strong>Dr. Gupta</strong><br />We&#39;ve been discussing how different art forms affect people and communities. Consider these specific examples: protest songs that motivate people to join movements, murals that bring communities together, or movies that change how people think about important issues. Some people argue that art creates change by making people aware of problems and motivating them to act. Others believe art simply shows what already exists in society without actually changing anything. Which view do you agree with. Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685436/6a189b9775c042ecb8560ab0af53666b.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />I think art mainly reflects society by showing us what people experience and observe in their daily lives. Artists create paintings, songs, and stories based on their personal experiences and cultural backgrounds. While art can sometimes inspire people to think differently, its primary role is to document and preserve the current state of society for future generations.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685436/c9b8edcd01454fd3b3f6baf38555ea1e.png\" style=\"width: 197px;\" /><br /><strong>Andrew</strong><br />I believe art has the power to drive social change. At many times in history, protest songs helped unite people to support important causes, while political cartoons exposed corruption and motivated voters to demand better leadership. Art doesn&#39;t just show problems; it gives people emotional reasons to care and practical ways to take action for justice.</p>"
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13485,
+          "nextQuestionId": 13487
+        }
+      }
+    },
+    {
+      "questionId": 13487,
+      "list": {
+        "questionId": 13487,
+        "questionCode": "TOEFL--write for an Academic Discussion-31",
+        "questionName": "【学术讨论】#31",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13487,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-31",
+          "questionName": "【学术讨论】#31",
+          "qtiObj": {
+            "reference": "<p>From my perspective, the most effective way to assess student learning is a combination of traditional exams and project-based activities. This balanced approach addresses the limitations of each method while leveraging its strengths. For one thing, traditional exams offer objective, consistent measurements of students&rsquo; mastery of core knowledge, enabling fair comparisons across groups, as Paul suggests. For another, students can apply knowledge to real-world tasks, revealing creativity and critical thinking that tests often miss through project-based activities, as Claire suggests. For instance, a math exam tests equation-solving skills, while a budget design project demonstrates practical application. Therefore, the most effective way to assess student learning is a combination of traditional exams and project-based activities.</p>",
+            "stander": "&nbsp;&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on educational&nbsp;psychology.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685437/a1133420e181415fa9b9c3f04326e62e.png\" style=\"width: 200px;\" /><br /><strong>Dr. Achebe</strong><br />We&#39;ve been discussing different approaches to student assessment. Traditional exams and standardized tests are commonly used to objectively measure student performance. Some educators, however, advocate for alternative measurements of aptitude other than tests, such as project-based activities and class participation, because tests are limited in their ability to assess learning. What do you think is the most effective way to assess student learning? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685437/d3637767bb964760a7f563df0d9de8af.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />I believe project-based activities are the most effective way to measure student learning. They allow students to apply their knowledge in real-world contexts and demonstrate their skills through practical tasks. This approach encourages deeper understanding and creativity.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685437/02fe4954acb141dcb4e1a2e052b4fe0a.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />In my opinion, traditional exams and standardized tests are still the best way to assess student performance. They provide a consistent and objective measure of what students have learned and allow for easy comparison across different groups of students.</p>"
+          },
+          "klbS": "169561,169572,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13486,
+          "nextQuestionId": 13488
+        }
+      }
+    },
+    {
+      "questionId": 13488,
+      "list": {
+        "questionId": 13488,
+        "questionCode": "TOEFL--write for an Academic Discussion-32",
+        "questionName": "【学术讨论】#32",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169612,
+        "topicKlbName": "工作商业",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13488,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-32",
+          "questionName": "【学术讨论】#32",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on marketing.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685438/caac4575721e43c5bbbe891808000fba.png\" style=\"width: 200px;\" /><br /><strong>Dr. Gupta</strong><br />We&#39;ve been discussing the importance of customer feedback in product development. Gathering feedback can help companies understand customer needs and improve their products. However, some argue that relying too heavily on customer feedback can stifle innovation and lead to mediocre products. What is your opinion on this?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685438/e11ddfae3de644cc8f30a6dd9e09cfff.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />Customer feedback is essential for product development. It helps companies understand customer needs and preferences,ensuring that products are tailored to the market. Feedback can guide improvements and enhance customer satisfaction.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685438/883ad3f5bc1c42829e7439b684de1d10.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><br />I believe that relying too heavily on customer feedback can stifle innovation. Companies should balance feedback with creative vision to avoid producing mediocre products. Innovation often requires taking risks and pursuing new ideas that customers may not initially recognize.</p>"
+          },
+          "klbS": "169561,169572,169577,169612",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13487,
+          "nextQuestionId": 13489
+        }
+      }
+    },
+    {
+      "questionId": 13489,
+      "list": {
+        "questionId": 13489,
+        "questionCode": "TOEFL--write for an Academic Discussion-33",
+        "questionName": "【学术讨论】#33",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169612,
+        "topicKlbName": "工作商业",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13489,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-33",
+          "questionName": "【学术讨论】#33",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on marketing.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685439/4748366dd1174f41b39b0989e23a6ee0.png\" style=\"width: 200px;\" /><br /><strong>Dr. Diaz</strong><br />We&#39;ve been discussing how companies hire popular social media personalities with thousands of followers to promote their products through posts, videos, and reviews on social media platforms. Some marketers believe these influencers can effectively increase sales because their followers trust their personal recommendations and view them as friends rather than advertisers. Others argue that hiring influencers is expensive and unpredictable since their popularity can decline suddenly. Which view about using social media personalities for marketing do you agree with?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685439/9b432c72b7d44d2a8adca07035b9432a.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />Social media influencers are highly effective for marketing because they create authentic connections with their audiences. When popular personalities share reviews and demonstrate products in their daily lives, followers trust these recommendations more than traditional advertisements. Influencers also reach specific target groups like young adults, helping companies connect with customers who are genuinely interested in their products.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685439/490ac61822d3484c9f277e5bfa68d1aa.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />I think relying on influencers for marketing can be risky and unpredictable for business success. Their popularity can change quickly due to scandals or changing trends, potentially damaging the brand&#39;s reputation. Additionally, many influencer campaigns fail to generate actual sales despite high costs, making it difficult for companies to measure whether their investment produced profitable results and increased revenue.</p>"
+          },
+          "klbS": "169561,169572,169577,169612",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13488,
+          "nextQuestionId": 13490
+        }
+      }
+    },
+    {
+      "questionId": 13490,
+      "list": {
+        "questionId": 13490,
+        "questionCode": "TOEFL--write for an Academic Discussion-34",
+        "questionName": "【学术讨论】#34",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169606,
+        "topicKlbName": "学术场景",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13490,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-34",
+          "questionName": "【学术讨论】#34",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on history.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685440/b69ad58c650f42ab86adaf174cd8468f.png\" style=\"width: 200px;\" /><br /><strong>Dr. Achebe</strong><br />We&#39;ve been discussing the impact of major historical figures on their respective societies. Some historians argue that individuals like political leaders or influential thinkers shape the course of history more than broader social and economical forces. Others believe social and economical events are the primary drivers of historical change. What do you think has a greater impact on shaping history: individual actions or broader social and economic forces? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685440/aed915b77c5f4a93bbfc4743114e5678.png\" style=\"width: 197px;\" /><br /><strong>Andrew</strong><br />I believe individuals and their actions have a greater impact on shaping history. Leaders and influential thinkers can inspire movements, create significant changes, and leave a lasting legacy. Their decisions and actions often alter the course of events in profound ways.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685440/32768e1e86714d3ea3bdc8a321735952.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><br />In my opinion, broader social and economic events are more significant in shaping history. While individuals can influence events, it is the underlying conditions and trends that drive major changes. These forces affect large groups of people and create the context in which individuals operate.</p>"
+          },
+          "klbS": "169561,169572,169577,169606",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13489,
+          "nextQuestionId": 13491
+        }
+      }
+    },
+    {
+      "questionId": 13491,
+      "list": {
+        "questionId": 13491,
+        "questionCode": "TOEFL--write for an Academic Discussion-35",
+        "questionName": "【学术讨论】#35",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13491,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-35",
+          "questionName": "【学术讨论】#35",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on sociology.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685441/30ddf07b87034f80880cd4c04b932a54.png\" style=\"width: 200px;\" /><br /><strong>Dr. Diaz</strong><br />We often discuss the influence of social media on modern society. Social media platforms can connect people globally and promote the exchange of ideas. However, they can also lead to misinformation and negatively impact mental health. Do you think social media has a more positive or negative impact on society? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685441/1be57231cb6b449d90ea7c2fba54ce65.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><br />I believe social media has a positive impact on society. It allows people to stay connected with friends and family, share experiences, and access information quickly. Social media can also be a powerful tool for raising awareness about important issues.<br /><img alt=\"\" src=\"/upload/ti/sardine/2685000-2686000/2685441/e188f62d08a44e0a92d6d19931baba3e.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />In my opinion, social media has a negative impact on society. It can spread misinformation quickly and contribute to mental health problems like anxiety and depression. People often compare themselves to others on social media, which can lead to feelings of inadequacy.</p>"
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13490,
+          "nextQuestionId": 13492
+        }
+      }
+    },
+    {
+      "questionId": 13492,
+      "list": {
+        "questionId": 13492,
+        "questionCode": "TOEFL--write for an Academic Discussion-36",
+        "questionName": "【学术讨论】#36",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13492,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-36",
+          "questionName": "【学术讨论】#36",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on psychology.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong><br />&bull;&nbsp;Express and support your opinion.<br />&bull;&nbsp;Make a contribution to the discussion in&nbsp;your own words.</p><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2686000-2687000/2686740/025f8484162a4ef1ab8757a84ab7ef49.png\" style=\"width: 200px;\" /><br /><strong>Dr. Gupta</strong><br />We&#39;ve been talking about the role of emotional intelligence in personal and professional settings. Emotional intelligence involves the ability to recognize, understand, and manage our own emotions and the emotions of others. Do you think emotional intelligence is more important than technical skills in the workplace? Why or why not?<br /><img alt=\"\" src=\"/upload/ti/sardine/2686000-2687000/2686740/6f16b335e58142e7a525d6b83d3ebada.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />I think emotional intelligence is more important than technical skills in the workplace. Being able to communicate effectively, manage stress, and work well in teams can lead to better collaboration and a healthier work environment.<br /><img alt=\"\" src=\"/upload/ti/sardine/2686000-2687000/2686740/bd126e0206cd46e0a86ddfadc40a8903.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><br />In my opinion, technical skills are more important in the workplace. Without the necessary technical expertise, employees wouldn&#39;t be able to perform their tasks efficiently. Emotional intelligence is valuable, but technical skills are essential for job performance.</p>"
+          },
+          "klbS": "169561,169572,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13491,
+          "nextQuestionId": 13493
+        }
+      }
+    },
+    {
+      "questionId": 13493,
+      "list": {
+        "questionId": 13493,
+        "questionCode": "TOEFL--write for an Academic Discussion-37",
+        "questionName": "【学术讨论】#37",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13493,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-37",
+          "questionName": "【学术讨论】#37",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on literature.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2686000-2687000/2686741/9820dddc3ddc4d38925e3f4aa0e18e98.png\" style=\"width: 200px;\" /><br /><strong>Dr. Gupta</strong><br />Literature includes novels, poems, plays, and stories that express ideas and emotions. Some writers aim to inspire change by showing problems like inequality or injustice. Others focus on entertaining readers through exciting plots or imaginative worlds. Both types of literature influence readers in different ways. Think about how stories can shape how people think or feel. Which do you believe is the main purpose of literature: to inspire change or to entertain? Give reasons to support your view.<br /><img alt=\"\" src=\"/upload/ti/sardine/2686000-2687000/2686741/67e59dc53682451f931ba0a94d3e7b33.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><br />The main purpose of literature is to inspire social change. Many stories explore serious topics like historical conflicts, unfair treatment, or climate problems. When people read about these issues, they develop an understanding of other people&#39;s viewpoints and want to make improvements. Literature can open minds and help readers care about what others think and experience.<br /><img alt=\"\" src=\"/upload/ti/sardine/2686000-2687000/2686741/7162ab58b9f34a3bb03a56eb9511be9b.png\" style=\"width: 197px;\" /><br /><strong>Andrew</strong><br />Literature&#39;s primary goal is to entertain. It allows readers to enter new worlds, meet fictional characters, and enjoy surprising events. Even stories with serious themes often include exciting moments. Entertainment helps readers relax, imagine new possibilities, and appreciate creativity, which are also important benefits for individuals and society.</p>"
+          },
+          "klbS": "169561,169572,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13492,
+          "nextQuestionId": 13494
+        }
+      }
+    },
+    {
+      "questionId": 13494,
+      "list": {
+        "questionId": 13494,
+        "questionCode": "TOEFL--write for an Academic Discussion-38",
+        "questionName": "【学术讨论】#38",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13494,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-38",
+          "questionName": "【学术讨论】#38",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on social psychology.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687065/4c68d495e8b94cb185b59ab3472aebdf.png\" style=\"width: 200px;\" /><br /><strong>Dr. Diaz</strong><br />Conformity means behaving in ways that match what others in a group expect. It can influence how people dress, speak, or make choices. Some researchers believe conformity keeps society peaceful and organized. Others argue that it limits personal expression and original thinking. Think about your own experiences, what you&#39;ve seen in school, media, or daily life. Do you believe conformity is mostly helpful or mostly harmful to individuals and society? Explain your opinion clearly.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687065/53e0bcb4258a476eb9360ce1973711c7.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />I believe conformity helps maintain social harmony. When individuals conform to societal norms, it should reduce conflict and foster cooperation. This in turn leads to a more stable and cohesive community. I see this in my neighborhood, where everyone helps each other out.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687065/0cf36ac5c7954e4593c65276624ebe9c.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />I think conformity suppresses individuality. By always trying to fit in with the group, people may avoid expressing their own perspectives. This seems to happen in social media quite often, where posts often just sound like repetitions or echoes of others.</p>"
+          },
+          "klbS": "169560,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13493,
+          "nextQuestionId": 13495
+        }
+      }
+    },
+    {
+      "questionId": 13495,
+      "list": {
+        "questionId": 13495,
+        "questionCode": "TOEFL--write for an Academic Discussion-39",
+        "questionName": "【学术讨论】#39",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13495,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-39",
+          "questionName": "【学术讨论】#39",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on education.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687066/6a7fb8f137a54676b86226115fb98292.png\" style=\"width: 200px;\" /><br /><strong>Dr. Gupta</strong><br />Today we will discuss how different factors affect educational outcomes. Clearly, the quality of teaching and the school resources available to students play a significant role in their academic success. On the other hand, some people believe that a student&#39;s home environment and parental involvement are just as important&mdash;if not more important. Which do you believe plays a larger role in a student&#39;s educational outcomes? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687066/ed386996c9ed48158deefebe87f2a7db.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />I think that the home environment and parental involvement are crucial. Students who have supportive parents and a stable homelife tend to perform better academically. Parents who are involved in their child&#39;s education can provide additional support and encouragement, which can make a big difference in the student&#39;s motivation and performance.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687066/6c2d8cf062c44bbcaf445384cfdc30dc.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />I believe that the quality of teaching and the resources available at school are more important. Even if a student comes from a challenging home environment, having access to good teachers and educational resources can help that student succeed. Schools that provide a positive learning environment and the necessary tools for learning can significantly impact a student&#39;s academic achievements.</p>"
+          },
+          "klbS": "169560,169572,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13494,
+          "nextQuestionId": 13496
+        }
+      }
+    },
+    {
+      "questionId": 13496,
+      "list": {
+        "questionId": 13496,
+        "questionCode": "TOEFL--write for an Academic Discussion-40",
+        "questionName": "【学术讨论】#40",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169610,
+        "topicKlbName": "社区公共",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13496,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-40",
+          "questionName": "【学术讨论】#40",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on technology.&nbsp;Write a post responding to the professor&#39;s&nbsp;question.</p><p><strong>In your response, you should do the following.</strong></p><ol start=\"12\"><li value=\"50\">&bull; Express and support your opinion.</li><li value=\"50\">&bull; Make a contribution to the discussion in&nbsp;your own words.</li></ol><p>An effective response will contain at least 100&nbsp;words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687068/2e172206cbe342ebbfc890ab58103df0.png\" style=\"width: 200px;\" /><br /><strong>Dr. Achebe</strong><br />These days, technology plays a critical role in many aspects of life, including security. Some argue that technology used in surveillance, such as cameras and data collection software, is essential for maintaining safety and preventing fraud. Others believe it infringes on personal freedoms, as it may involve monitoring individuals without their consent. What do you think? Is the use of technology in surveillance for security purposes a necessary measure or a threat to personal freedoms? Why do you think so?<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687068/aca9ad71517d43fc8a4e779e3ff72c02.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />Yes, surveillance technology has its uses for security purposes, but it can backfire too. If it gets hacked or misused, our personal information could end up in the wrong hands. Plus, relying too much on it might make us more paranoid than safe.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687068/fb3a90a4569b43f6920010de760a08ae.png\" style=\"width: 197px;\" /><br /><strong>Andrew</strong><br />I think that, with proper regulations, surveillance technology can ensure security without significantly infringing on privacy. If clear rules define who can access the data and how it is used, technology can be a powerful tool for safety. Responsible usage is key to balancing security and privacy.</p>"
+          },
+          "klbS": "169561,169572,169577,169610",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13495,
+          "nextQuestionId": 13497
+        }
+      }
+    },
+    {
+      "questionId": 13497,
+      "list": {
+        "questionId": 13497,
+        "questionCode": "TOEFL--write for an Academic Discussion-41",
+        "questionName": "【学术讨论】#41",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169610,
+        "topicKlbName": "社区公共",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13497,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-41",
+          "questionName": "【学术讨论】#41",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on sociology.Write a post responding to the professor&rsquo;s question.</p><p><strong>In your response, you should do the following.</strong></p><p>&bull; Express and support your opinion.</p><p>&bull; Make a contribution to the discussion in your own words.</p><p>An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687296/40fdef6b6f1442129bc28a2f7062df87.png\" style=\"width: 200px;\" /><br /><strong>Dr. Achebe</strong><br />For the past few classes, we have been discussing the concept of social mobility which refers to the ability of individuals or families to move up or down the social hierarchy. Some argue that education is the key to social mobility, while others believe that networking and personal connections are more important. Which viewpoint do you agree with? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687296/eb5a26e19e464ab7b3956a3f5cb5f000.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />I believe that education is the key to social mobility. With a good education, individuals can acquire the knowledge and skills needed to access better job opportunities and improve their social status. We have always been taught that education provides a foundation for long-term success and upward mobility.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687296/16c8206b965d4ee599871587c0d81683.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />In my opinion, networking and personal connections are more crucial for social mobility. Knowing the right people can open doors to opportunities that education alone might not provide. Therefore, personal connections can lead to job offers, mentorship, and other advantages that help individuals climb the social ladder.</p>"
+          },
+          "klbS": "169560,169572,169577,169610",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13496,
+          "nextQuestionId": 13498
+        }
+      }
+    },
+    {
+      "questionId": 13498,
+      "list": {
+        "questionId": 13498,
+        "questionCode": "TOEFL--write for an Academic Discussion-42",
+        "questionName": "【学术讨论】#42",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169612,
+        "topicKlbName": "工作商业",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13498,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-42",
+          "questionName": "【学术讨论】#42",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on economics.Write a post responding to the professor&rsquo;s question.</p><p><strong>In your response, you should do the following.</strong></p><p>&bull; Express and support your opinion.</p><p>&bull; Make a contribution to the discussion in your own words.</p><p>An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687297/c8f3a31f24f645b69f84d7c50907d453.png\" style=\"width: 200px;\" /><br /><strong>Dr. Gupta</strong><br />We&#39;ve been discussing the concept of a universal basic income (UBI) in our class as a solution to economic inequality. Some argue that UBI with everyone getting a similar income can provide financial security and reduce poverty, while others believe it can discourage people from working and can negatively impact the economy. Do you think implementing UBI is a good idea? Why or why not?<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687297/d57fd41564374f3ab0197bc98d9e32c5.png\" style=\"width: 197px;\" /><br /><strong>Alice</strong><br />I think UBI is a good idea because it can provide a safety net for people who are struggling financially. It would help reduce poverty and give everyone a basic level of security, allowing them to focus on improving their lives without the constant fear of financial instability.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687297/65727f6ef3e245269ba212c4bff36c91.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />I don&#39;t think UBI is a good idea because it might discourage people from working. If people receive money without having to work for it, they might lose motivation to find jobs, which could lead to lower productivity and negatively impact the economy as a whole.</p>"
+          },
+          "klbS": "169561,169572,169577,169612",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13497,
+          "nextQuestionId": 13499
+        }
+      }
+    },
+    {
+      "questionId": 13499,
+      "list": {
+        "questionId": 13499,
+        "questionCode": "TOEFL--write for an Academic Discussion-43",
+        "questionName": "【学术讨论】#43",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13499,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-43",
+          "questionName": "【学术讨论】#43",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on philosophy.Write a post responding to the professor&rsquo;s question.</p><p><strong>In your response, you should do the following.</strong></p><p>&bull; Express and support your opinion.</p><p>&bull; Make a contribution to the discussion in your own words.</p><p>An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687298/15cf3d66acb94b7dafb34a42ed3546cf.png\" style=\"width: 200px;\" /><br /><strong>Dr.Achebe</strong></p><p>We&#39;ve been discussing the concept of free will in philosophy. Some argue that free will is an illusion and that our choices are determined by factors beyond our control, such as genetics and environment. Others believe that individuals have the ability to make free choices regardless of external influences. What are your thoughts on the existence of free will?<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687298/767b3b86dd8d4387b7a693826d9848de.png\" style=\"width: 197px;\" /><br /><strong>Claire</strong><br />I believe that free will is an illusion. Our decisions are heavily influenced by factors such as our upbringing, social environment, and biological predispositions. These factors shape our choices, leaving little room for true free will.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687298/0ff1d030cbb64ef088e072c5dc6c2f89.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />I think individuals have the ability to make free choices. While external influences play a role, people can still exercise their own judgment and take actions that are not predetermined by their circumstances. Free will enables personal responsibility and autonomy.</p>"
+          },
+          "klbS": "169560,169572,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13498,
+          "nextQuestionId": 13500
+        }
+      }
+    },
+    {
+      "questionId": 13500,
+      "list": {
+        "questionId": 13500,
+        "questionCode": "TOEFL--write for an Academic Discussion-44",
+        "questionName": "【学术讨论】#44",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13500,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-44",
+          "questionName": "【学术讨论】#44",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on anthropology.Write a post responding to the professor&rsquo;s question.</p><p>In your response, you should do the following.</p><p>&bull; Express and support your opinion.</p><p>&bull; Make a contribution to the discussion in your own words.</p>An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687299/7e42dad2ee794243813f8d8ac84dc54c.png\" style=\"width: 200px;\" /><p><strong>Dr. Achebe</strong></p><p>As we have discussed in class, anthropologists are scientists who usually study cultural rituals and traditions to understand the values and beliefs of different societies. Some believe that anthropologists should participate in these rituals, while others argue that they should observe these rituals from a distance rather than participate in them. What is your perspective on this issue? Why?<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687299/cf12ea2a88164fc3857128d4a641b50e.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><br />I believe that participating in cultural rituals is essential because it helps anthropologists gain deep insights about the community. By actively engaging in these practices, anthropologists can experience firsthand the emotions and significance behind them, leading to a more authentic understanding of the culture.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687299/8c3ce8333a604fe28638f851dc1e77ef.png\" style=\"width: 197px;\" /><br /><strong>Andrew</strong><br />I think observation from a distance is sufficient and more ethical. Participating in rituals can sometimes be intrusive and disrespectful to the community. Observing allows anthropologists to study cultural practices while minimizing their impact on the society.</p>"
+          },
+          "klbS": "169561,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13499,
+          "nextQuestionId": 13501
+        }
+      }
+    },
+    {
+      "questionId": 13501,
+      "list": {
+        "questionId": 13501,
+        "questionCode": "TOEFL--write for an Academic Discussion-45",
+        "questionName": "【学术讨论】#45",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13501,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-45",
+          "questionName": "【学术讨论】#45",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on urban planning. Write a post responding to the professor&#39;s question.<br /><strong>In your response, you should do the following.</strong><br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687300/b3f607d530204bfc8cbb1fd9fc0ea404.png\" style=\"width: 200px;\" /><br /><strong>Dr. Gupta</strong><br />We&#39;ve recently been discussing the concept of smart cities, which use technology to improve urban living. Some believe that investing in smart city technology, such as smart traffic lights and energy-efficient buildings, is essential for the future. Others think that these investments should be directed to immediate social issues. What is your opinion on this?<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687300/f812a44c7d3c456796e8373fc677a544.png\" style=\"width: 197px;\" /><br /><strong>Paul</strong><br />I believe that investing in smart city technology is essential for the future. Smart&nbsp;technologies&nbsp;can improve the efficiency of city services, reduce energy consumption, and enhance the quality of life for residents. This long-term investment will ultimately benefit the city.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687300/f1a6a1afcbf64ca3b6da64372840db64.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><br />I think funds should be directed to immediate social issues including housing and education. While smart city technology might have its benefits in the long run, addressing urgent social needs will have a more immediate and significant impact on improving people&#39;s lives. We should prioritize solving these pressing issues first.</p>"
+          },
+          "klbS": "169560,169572,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13500,
+          "nextQuestionId": 13502
+        }
+      }
+    },
+    {
+      "questionId": 13502,
+      "list": {
+        "questionId": 13502,
+        "questionCode": "TOEFL--write for an Academic Discussion-46",
+        "questionName": "【学术讨论】#46",
+        "difficultyKlbId": 169561,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169612,
+        "topicKlbName": "工作商业",
+        "labelId": 1330,
+        "labelName": "学术讨论",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13502,
+          "labelId": 1330,
+          "questionCode": "TOEFL--write for an Academic Discussion-46",
+          "questionName": "【学术讨论】#46",
+          "qtiObj": {
+            "reference": "&nbsp;",
+            "stander": "&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your professor is teaching a class on marketing.&nbsp;Write a post responding to the professor&rsquo;s question.<br /><strong>In your response, you should do the following.</strong><br />&bull; Express and support your opinion.<br />&bull; Make a contribution to the discussion in your own words.<br />An effective response will contain at least 100 words.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687301/21cd0ef198e949a38a149e1412beea03.png\" style=\"width: 200px;\" /><br /><strong>Dr. Achebe</strong><br />Next week we&#39;ll be discussing the role of social media influencers in marketing campaigns. Some marketers believe that influencers are essential for marketing products. Others argue that traditional advertising methods are more effective than social media influencers. What are your thoughts on this issue?<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687301/3a98478921754ff19126ef0f81e434e6.png\" style=\"width: 197px;\" /><br /><strong>Kelly</strong><br />I believe that social media influencers are essential for reaching target audiences. Influencers have a loyal following and their recommendations can be very persuasive. This personal connection makes influencer marketing a powerful tool for promoting products and increasing brand awareness.<br /><img alt=\"\" src=\"/upload/ti/sardine/2687000-2688000/2687301/df0b15a63b1b4a9da592bf0f95cb39be.png\" style=\"width: 197px;\" /><br /><strong>Andrew</strong><br />I think traditional advertising methods are still more reliable. While influencers can be effective, there is a risk of their followers being skeptical of sponsored content. Traditional advertising methods, such as TV and print ads, have proven track records and can reach a broader audience.</p>"
+          },
+          "klbS": "169561,169572,169577,169612",
+          "labelQuestionType": "write",
+          "questionType": "academic_writing",
+          "previousQuestionId": 13501
+        }
+      }
+    }
+  ]
+}

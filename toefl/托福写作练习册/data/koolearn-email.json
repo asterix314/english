@@ -1,0 +1,2358 @@
+{
+  "labelId": 1329,
+  "count": 42,
+  "list": [
+    {
+      "questionId": 12451,
+      "questionCode": "TOEFL--write an email-1",
+      "questionName": "【邮件】#1",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12463,
+      "questionCode": "TOEFL--write an email-2",
+      "questionName": "【邮件】#2",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12452,
+      "questionCode": "TOEFL--write an email-3",
+      "questionName": "【邮件】#3",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169608,
+      "topicKlbName": "工作职业",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12453,
+      "questionCode": "TOEFL--write an email-4",
+      "questionName": "【邮件】#4",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169610,
+      "topicKlbName": "社区公共",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12454,
+      "questionCode": "TOEFL--write an email-5",
+      "questionName": "【邮件】#5",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169608,
+      "topicKlbName": "工作职业",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12455,
+      "questionCode": "TOEFL--write an email-6",
+      "questionName": "【邮件】#6",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12456,
+      "questionCode": "TOEFL--write an email-7",
+      "questionName": "【邮件】#7",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12457,
+      "questionCode": "TOEFL--write an email-8",
+      "questionName": "【邮件】#8",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169608,
+      "topicKlbName": "工作职业",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12458,
+      "questionCode": "TOEFL--write an email-9",
+      "questionName": "【邮件】#9",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169608,
+      "topicKlbName": "工作职业",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12459,
+      "questionCode": "TOEFL--write an email-10",
+      "questionName": "【邮件】#10",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12460,
+      "questionCode": "TOEFL--write an email-11",
+      "questionName": "【邮件】#11",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12461,
+      "questionCode": "TOEFL--write an email-12",
+      "questionName": "【邮件】#12",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12462,
+      "questionCode": "TOEFL--write an email-13",
+      "questionName": "【邮件】#13",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12796,
+      "questionCode": "TOEFL--write an email-14",
+      "questionName": "【邮件】#14",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169605,
+      "topicKlbName": "日常生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12797,
+      "questionCode": "TOEFL--write an email-15",
+      "questionName": "【邮件】#15",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12798,
+      "questionCode": "TOEFL--write an email-16",
+      "questionName": "【邮件】#16",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12799,
+      "questionCode": "TOEFL--write an email-17",
+      "questionName": "【邮件】#17",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169606,
+      "topicKlbName": "学术场景",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12800,
+      "questionCode": "TOEFL--write an email-18",
+      "questionName": "【邮件】#18",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169610,
+      "topicKlbName": "社区公共",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12801,
+      "questionCode": "TOEFL--write an email-19",
+      "questionName": "【邮件】#19",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169606,
+      "topicKlbName": "学术场景",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 12802,
+      "questionCode": "TOEFL--write an email-20",
+      "questionName": "【邮件】#20",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13503,
+      "questionCode": "TOEFL--write an email-21",
+      "questionName": "【邮件】#21",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13504,
+      "questionCode": "TOEFL--write an email-22",
+      "questionName": "【邮件】#22",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13505,
+      "questionCode": "TOEFL--write an email-23",
+      "questionName": "【邮件】#23",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13506,
+      "questionCode": "TOEFL--write an email-24",
+      "questionName": "【邮件】#24",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13507,
+      "questionCode": "TOEFL--write an email-25",
+      "questionName": "【邮件】#25",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13508,
+      "questionCode": "TOEFL--write an email-27",
+      "questionName": "【邮件】#27",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169605,
+      "topicKlbName": "日常生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13509,
+      "questionCode": "TOEFL--write an email-28",
+      "questionName": "【邮件】#28",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13510,
+      "questionCode": "TOEFL--write an email-29",
+      "questionName": "【邮件】#29",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169605,
+      "topicKlbName": "日常生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13511,
+      "questionCode": "TOEFL--write an email-30",
+      "questionName": "【邮件】#30",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169613,
+      "topicKlbName": "社会生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13512,
+      "questionCode": "TOEFL--write an email-31",
+      "questionName": "【邮件】#31",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169612,
+      "topicKlbName": "工作商业",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13513,
+      "questionCode": "TOEFL--write an email-32",
+      "questionName": "【邮件】#32",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13514,
+      "questionCode": "TOEFL--write an email-33",
+      "questionName": "【邮件】#33",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169610,
+      "topicKlbName": "社区公共",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13515,
+      "questionCode": "TOEFL--write an email-34",
+      "questionName": "【邮件】#34",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169605,
+      "topicKlbName": "日常生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13516,
+      "questionCode": "TOEFL--write an email-35",
+      "questionName": "【邮件】#35",
+      "difficultyKlbId": 169559,
+      "difficultyKlbName": "易",
+      "topicKlbId": 169609,
+      "topicKlbName": "教育学术",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13517,
+      "questionCode": "TOEFL--write an email-36",
+      "questionName": "【邮件】#36",
+      "difficultyKlbId": 169559,
+      "difficultyKlbName": "易",
+      "topicKlbId": 169605,
+      "topicKlbName": "日常生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13518,
+      "questionCode": "TOEFL--write an email-37",
+      "questionName": "【邮件】#37",
+      "difficultyKlbId": 169559,
+      "difficultyKlbName": "易",
+      "topicKlbId": 169605,
+      "topicKlbName": "日常生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13519,
+      "questionCode": "TOEFL--write an email-38",
+      "questionName": "【邮件】#38",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169606,
+      "topicKlbName": "学术场景",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13520,
+      "questionCode": "TOEFL--write an email-39",
+      "questionName": "【邮件】#39",
+      "difficultyKlbId": 169559,
+      "difficultyKlbName": "易",
+      "topicKlbId": 169605,
+      "topicKlbName": "日常生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13521,
+      "questionCode": "TOEFL--write an email-40",
+      "questionName": "【邮件】#40",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169607,
+      "topicKlbName": "个人生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13522,
+      "questionCode": "TOEFL--write an email-41",
+      "questionName": "【邮件】#41",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169606,
+      "topicKlbName": "学术场景",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13523,
+      "questionCode": "TOEFL--write an email-42",
+      "questionName": "【邮件】#42",
+      "difficultyKlbId": 169560,
+      "difficultyKlbName": "中",
+      "topicKlbId": 169605,
+      "topicKlbName": "日常生活",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    },
+    {
+      "questionId": 13524,
+      "questionCode": "TOEFL--write an email-43",
+      "questionName": "【邮件】#43",
+      "difficultyKlbId": 169559,
+      "difficultyKlbName": "易",
+      "topicKlbId": 169606,
+      "topicKlbName": "学术场景",
+      "labelId": 1329,
+      "labelName": "邮件",
+      "userTestResult": "--"
+    }
+  ],
+  "results": [
+    {
+      "questionId": 12451,
+      "list": {
+        "questionId": 12451,
+        "questionCode": "TOEFL--write an email-1",
+        "questionName": "【邮件】#1",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12451,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-1",
+          "questionName": "【邮件】#1",
+          "qtiObj": {
+            "reference": "Hello David, &nbsp;<br /><br />I love staying at your Hotel specially for the location near the hiking trails and the restaurant. I usually don&#39;t like vegan food but yours was outstanding. As I said to your frontdesk staff the only problem that I had was the heater that made an awfull amount of noise during the night. I understand that there were no other rooms available, but that doesn&#39;t really make the noise less loud.Eventhoug I kinda clinged to the noise thing on this email I&#39;d choose your hotel for an eventual return trip, I&#39;d just ask for a room with a quiet heater if that&#39;s the case. &nbsp;<br /><br />Best regards",
+            "stander": "Your Response:<br /><br />To: David Hodge.<br />Subject: Hotel feedback on your stay.",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<span style=\"font-size:18px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\">You recently stayed for three nights at the Springfield Hotel. The hotel manager, David Hodge, has written you an email asking for your stay.<br />You liked:<br />&bull; Location close to hiking trails<br />&bull; Restaurant, especially vegan options<br /><br />One problem:<br />&bull; the heater in your room made a loud noise at night<br /><br />Write a response email. Tell the manager:<br />&bull; What you liked<br />&bull; What was a problem<br />&bull; If you would return to the hotel for another stay<br /><br />Write as much as you can and in complete sentences.</span></span>"
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "nextQuestionId": 12463
+        }
+      }
+    },
+    {
+      "questionId": 12463,
+      "list": {
+        "questionId": 12463,
+        "questionCode": "TOEFL--write an email-2",
+        "questionName": "【邮件】#2",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12463,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-2",
+          "questionName": "【邮件】#2",
+          "qtiObj": {
+            "reference": "Dear Sir or Madam,<br /><br />I am writing to inform you that I wish to move into a new room next term. I would prefer a single room, as I find the present sharing arrangement inconvenient.&nbsp;<br />I must explain that the reason for my dissatisfaction is my roommate&rsquo;s inconsiderate behavior. For one thing, his friends are constantly visiting him; for another, he regularly holds noisy parties. In addition, he sometimes borrows my things without asking me. In these circumstances, I find it difficult to concentrate on my studies, and I am falling behind in my assignments.&nbsp;<br />I am sure you will agree that the only solution is for me to move into a room of my own, where I will be free from such distractions. Therefore, I would be grateful if you could find a single room for me.<br /><br />Yours sincerely",
+            "stander": "Your Response:<br /><br />To: Accommodation Office&nbsp;<br />Subject: Requirement for a new room next term",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<span style=\"font-family:Arial,Helvetica,sans-serif;\">You live in a room in college which you share with another student. You find it very difficult to work there because he or she always has friends visiting. They have parties in the room and sometimes borrow your things without asking you.&nbsp;<br /><br />Write a email to the Accommodation Office at the college. In your email, do the following.<br /><br />&bull; State your purpose of the writing email<br />&bull; Describe the dilemma you experienced<br />&bull; Ask for a new room next term, and you would prefer a single room.<br /><br />Write as much as you can and in complete sentences.</span>"
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12451,
+          "nextQuestionId": 12452
+        }
+      }
+    },
+    {
+      "questionId": 12452,
+      "list": {
+        "questionId": 12452,
+        "questionCode": "TOEFL--write an email-3",
+        "questionName": "【邮件】#3",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169608,
+        "topicKlbName": "工作职业",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12452,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-3",
+          "questionName": "【邮件】#3",
+          "qtiObj": {
+            "reference": "Hi Sam, &nbsp;<br /><br />It is really nice to hear that your family is visiting you! Although I&#39;d love to take your shift on Saturday, I already told my parents that I would go to visit them on Saturday. They were really excited and prepared for the family reunion for a long time. I don&#39;t want to let them down for that. I was thinking maybe you could ask the manager to see if she has anyone available on Saturday. I am sure someone will be taking your shift since the weekend rate is higher than that of weekdays. Again, I am really sorry that I can&#39;t help you out. I hope you have a great weekend with your family! &nbsp;<br /><br />Best, &nbsp;<br /><br />Qiyue",
+            "stander": "Your Response:<br /><br />To: SamF@umail<br />Subject: Saturday",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Sam is your coworker at a restaurant. On Saturday, his family will come to visit him. Sam wants to spend the whole day with his family, but he is scheduled to work. He asked you to work for him, instead. However, you already have important plans for Saturday.<br /><br />Write an email to your coworker Sam:&nbsp;<br />(a) Refuse Sam&rsquo;s request &nbsp;<br />(b) Explain your plans for Saturday, and<br />(c) Suggest an alternative solution&nbsp;<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169608",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12463,
+          "nextQuestionId": 12453
+        }
+      }
+    },
+    {
+      "questionId": 12453,
+      "list": {
+        "questionId": 12453,
+        "questionCode": "TOEFL--write an email-4",
+        "questionName": "【邮件】#4",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169610,
+        "topicKlbName": "社区公共",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12453,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-4",
+          "questionName": "【邮件】#4",
+          "qtiObj": {
+            "reference": "Dear Grand Kabwe Theater,<br /><br />This morning I took a tour of the theater with a friend and we thoroughly enjoyed it. We learned a lot about the history of the theater from the pictures showing the theater&#39;s construction, and it was exciting to see actors rehearsing for the upcoming play. However, somehow during the tour, my friend lost her mobile phone. Can you tell me has anybody seen it? &nbsp; &nbsp;<br /><br />Thank you, &nbsp;<br /><br />Eddie &nbsp;",
+            "stander": "Your Response:<br /><br />To: the theater<br />Subject: letter of thanks and the search for the mobile phone",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<span style=\"font-family:Arial,Helvetica,sans-serif;\">You recently took a tour of the city&rsquo;s Grand Kabwe Theater with some friends. You observed the following.<br />&bull; Pictures on display showing the theater&rsquo;s construction.<br />&bull; Actors rehearsing for the opening of a new play.</span><br /><br />Write an email to the theater. In your email, do the following:<br /><span style=\"font-family:Arial,Helvetica,sans-serif;\">-a) Thank the tour guide for the tour.<br />-b) Describe something you remember seeing at the theater.<br />-c) Ask whether your friend&rsquo;s mobile phone has been found.&nbsp;<br /><br />Write as much as you can and in complete sentences.</span>"
+          },
+          "klbS": "169560,169571,169577,169610",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12452,
+          "nextQuestionId": 12454
+        }
+      }
+    },
+    {
+      "questionId": 12454,
+      "list": {
+        "questionId": 12454,
+        "questionCode": "TOEFL--write an email-5",
+        "questionName": "【邮件】#5",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169608,
+        "topicKlbName": "工作职业",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12454,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-5",
+          "questionName": "【邮件】#5",
+          "qtiObj": {
+            "reference": "Dear Manager,&nbsp;<br /><br />I have received the $800 cheque which you pay to me as a part-time software programmer in your company during my latest summer vacation. However, I am at a loss why the amount is $ 100 less than you promised to pay me.&nbsp;<br />It was contracted that a part-time software programmer&rsquo;s weekly wage is $ 300. I signed the contract with you and consequently worked in your company for a total of 3 weeks. In the period, I went to and from work on time and to your satisfaction, I completed each task that you assigned me without any errors. &nbsp;So my total income should be $ 900, which is $ 100 more than that I gained from you. I firmly insist on your kind explanation of the difference and making it up as soon as possible.&nbsp;<br /><br />Yours sincerely",
+            "stander": "Your Response:<br /><br />To: the manager of the unit<br />Subject: Demand for the pay promised",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "You have received your pay for your summer holiday part-time job, but your pay is less than you were promised. &nbsp;<br /><br /><strong>Write a email to the manager of the unit. In your email, do the following.</strong><br /><br />&bull; Tell the manager that your pay is less.<br />&bull; State what work you have done and how long your work took.<br />&bull; Put forward your demand and suggestion.&nbsp;<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169608",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12453,
+          "nextQuestionId": 12455
+        }
+      }
+    },
+    {
+      "questionId": 12455,
+      "list": {
+        "questionId": 12455,
+        "questionCode": "TOEFL--write an email-6",
+        "questionName": "【邮件】#6",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12455,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-6",
+          "questionName": "【邮件】#6",
+          "qtiObj": {
+            "reference": "Dear Sir,&nbsp;<br /><br />I am organizing a group of students to pay a visit to the historical exhibition in your town. This visit will be part of our school&rsquo;s activities to encourage the students to take part in social surveys. Therefore, I would be grateful if you could supply me with the following information.&nbsp;<br /><br />First of all, what are the dates between which the exhibition will be held, and what are the daily opening hours? Secondly, what is the size of the exhibition, what is its theme and what objects are on display? Thirdly, are there any other activities being held in connection with the exhibition?<br /><br />I must point out that I hope to bring over students to the exhibition. So I would like to inquire if there is any discount available on entrance tickets for students. If so, how much is the discount and what is the minimum number of students necessary to qualify for it?<br /><br />I look forward to your reply.&nbsp;<br /><br />Yours sincerely",
+            "stander": "Your Response:<br /><br />To: the person in charge<br />Subject: Asking for information regarding the historical exhibition",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "As part of a student social survey project, you are organizing a group to visit a historical exhibition in a small town.&nbsp;<br /><br />Write a email to the person in charge. In your email, ask for information regarding such things as：<br /><br />&bull; The contents of the exhibition.<br />&bull; The dates of its opening and closing.<br />&bull; If there are any discounts available.<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12454,
+          "nextQuestionId": 12456
+        }
+      }
+    },
+    {
+      "questionId": 12456,
+      "list": {
+        "questionId": 12456,
+        "questionCode": "TOEFL--write an email-7",
+        "questionName": "【邮件】#7",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12456,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-7",
+          "questionName": "【邮件】#7",
+          "qtiObj": {
+            "reference": "Dear Mary,<br /><br />I am very much looking forward to your visit to my city, but I regret to inform you that I will not be able to meet you at the airport as soon as you arrive.&nbsp;<br /><br />The reason is that your flight will arrive early in the morning, and the quickest I can get to the airport will be about an hour after you land. Please wait for me in the arrival lounge. You should be able to have breakfast there while you wait.&nbsp;<br /><br />By the way, as we have never met I must tell you how to recognize me: I am medium height and have a small mustache. In addition, I will be carrying a copy of the morning newspaper tucked under my left arm. Looking forward to out first meeting.&nbsp;<br /><br />Yours sincerely",
+            "stander": "Your Response:<br /><br />To: One of your pen pals<br />Subject: Apologizing for failing to &nbsp;meet her at the airport on time",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "One of your pen pals will shortly be visiting your city. For some reasons, you cannot manage to meet her at the airport on time.<br /><br />Write a email to your pen pal. In your email, Write a letter tell her&nbsp;<br /><br />&bull; The reasons why you will be late.<br />&bull; To wait for you at the airport.<br />&bull; How to identify you.<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12455,
+          "nextQuestionId": 12457
+        }
+      }
+    },
+    {
+      "questionId": 12457,
+      "list": {
+        "questionId": 12457,
+        "questionCode": "TOEFL--write an email-8",
+        "questionName": "【邮件】#8",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169608,
+        "topicKlbName": "工作职业",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12457,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-8",
+          "questionName": "【邮件】#8",
+          "qtiObj": {
+            "reference": "Dear Robert,<br /><br />I am very sorry for the problem with the recent delivery of the office cabinets. We understand that the screws were missing, and this must have caused you a lot of trouble.<br /><br />There are two possible reasons for this mistake. First, it might have been a packaging error, and the screws were accidentally left out. Second, the screws may have been packed separately and sent to the wrong address by mistake.<br /><br />To fix the problem, we will send the missing screws to you by express delivery today. You should receive them within two days.<br /><br />Once again, I am truly sorry for this mistake. Thank you for your patience and understanding.<br /><br />Best regards,<br /><br />Bruce Miller<br /><br />Anzety Software",
+            "stander": "Your Response:<br /><br />To: Robert Green, Office Supplies<br />Subject: Apologizing for Missing Screws in Recent Delivery",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your colleague received a delivery of office cabinets from you, but the screws were missing.<br /><br />Write an email to your colleague. In your email, tell them:<br /><br />-Why the screws are missing.<br />-How to resolve the issue.<br />-Apologize for the inconvenience.<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169608",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12456,
+          "nextQuestionId": 12458
+        }
+      }
+    },
+    {
+      "questionId": 12458,
+      "list": {
+        "questionId": 12458,
+        "questionCode": "TOEFL--write an email-9",
+        "questionName": "【邮件】#9",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169608,
+        "topicKlbName": "工作职业",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12458,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-9",
+          "questionName": "【邮件】#9",
+          "qtiObj": {
+            "reference": "Dear Sammy,<br />I am writing to clarify why your attendance at next Friday&rsquo;s computer workshop is compulsory and to request your prompt confirmation.<br /><br />The session will train staff on the critical security patch released on 1 December. This update was not covered in the workshop you completed three months ago and must be applied to all corporate devices before year-end.<br /><br />Please reply to this e-mail no later than Wednesday, 14 December, indicating either:<br />&bull; &ldquo;Confirmed &ndash; will attend&rdquo; or<br />&bull; &ldquo;Unable to attend &ndash; on business travel.&rdquo;<br />Anyone unable to attend will be scheduled for the January makeup session.<br /><br />&bull; Bring your fully charged company laptop with the latest office suite already installed.<br />&bull; Arrive at Training Room 3B by 09:15 for a 09:30 start; materials and network credentials will be distributed on site.<br /><br />Thank you for your cooperation.<br />Best regards,<br />Kelly Well<br />Head of Personnel",
+            "stander": "Your Response: &nbsp;<br /><br />To: One of your colleagues &nbsp;<br />Subject: Clarifying next Friday&rsquo;s computer workshop &nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "One of your colleagues has just received a mandatory invitation to attend a computer workshop next Friday. For some reasons, he is unsure whether he needs to go.<br /><br />Write an email to your colleague. In your email, tell him &nbsp;<br /><br />&bull; The reasons why the new workshop is required. &nbsp;<br />&bull; To confirm his attendance or absence. &nbsp;<br />&bull; How to prepare for the session.<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169608",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12457,
+          "nextQuestionId": 12459
+        }
+      }
+    },
+    {
+      "questionId": 12459,
+      "list": {
+        "questionId": 12459,
+        "questionCode": "TOEFL--write an email-10",
+        "questionName": "【邮件】#10",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12459,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-10",
+          "questionName": "【邮件】#10",
+          "qtiObj": {
+            "reference": "Dear Mary,&nbsp;<br />I am writing this letter to thank you for the guidance you gave me. I was a perfect stranger when arriving at this city. Once I lost myself for not knowing the way in a downtown street, although I stopped to ask some people for direction.&nbsp;<br /><br />The streets and shops puzzled me so much that I would rather stay indoors. It is your valuable guidance that has enabled me to go about the city without losing myself. I thank you very much for your kind help. Now I begin to know how to take the proper trolley buses. Yesterday I went downtown with some of my schoolmates to buy some stationery.&nbsp;<br /><br />Lesson will begin in a few days. I will come over to see you some day next week and tell you everything that has happened to me.&nbsp;<br /><br />Sincerely yours&nbsp;<br />Julia Noel",
+            "stander": "Your Response:<br /><br />To: Your friend Mary<br />Subject: Expressing thanks.&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "You have just arrived in the city where you are going to spend two years for your master&rsquo;s degree. You have a lot preparation to do before the new term starts, but you do not know how to go round the city. A friend you have newly acquainted offered you guidance and helped you through difficulties.&nbsp;<br /><br />Write a email to your friend. In your email,&nbsp;<br /><br />&bull; To introduce some of your difficulties as a new comer.<br />&bull; To express your thanks.&nbsp;<br />&bull; To express your wish to meet her<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12458,
+          "nextQuestionId": 12460
+        }
+      }
+    },
+    {
+      "questionId": 12460,
+      "list": {
+        "questionId": 12460,
+        "questionCode": "TOEFL--write an email-11",
+        "questionName": "【邮件】#11",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12460,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-11",
+          "questionName": "【邮件】#11",
+          "qtiObj": {
+            "reference": "Dear Susan,&nbsp;<br />I will hold a dinner party at my house on June 23, 2000(Saturday) to celebrate my father&rsquo;s being awarded the Pulitzer Prize for journalism this year. As you are a close friend of our family, my parents and I would very much like you to participate in the celebration and share our joy.&nbsp;<br /><br />The occasion will star at five o&rsquo;clock in the afternoon, with the showing of the documentary film of the 1999 Kosovo war produced by my father, which secured the prize for him. This will be followed by a dinner party. At around eight o&rsquo;clock, we will hold a small musical party, at which a band will perform some works by Bach and Strauss.&nbsp;<br /><br />If you do not have any prior appointment on June 23, my family and I look forward to the pleasure of your company.&nbsp;<br /><br />Cordially yours,",
+            "stander": "Your Response:<br /><br />To: Your friends<br />Subject: Invitation &nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your father has been awarded the Pulitzer Prize for journalism，and you want to invite some friends to a party. Write an invitation letter to them individually。 &nbsp;and what activities will be arranged for them.&nbsp;<br /><br />Write a invitation email to your friend. In your email, Write a letter&nbsp;<br /><br />&bull; To elaborating on the reason why such a party should be held.<br />&bull; To tell what activities will be arranged for them.<br />&bull; To express your wish to see them.<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12459,
+          "nextQuestionId": 12461
+        }
+      }
+    },
+    {
+      "questionId": 12461,
+      "list": {
+        "questionId": 12461,
+        "questionCode": "TOEFL--write an email-12",
+        "questionName": "【邮件】#12",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12461,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-12",
+          "questionName": "【邮件】#12",
+          "qtiObj": {
+            "reference": "Dear [Friend&#39;s Name],<br /><br />I&#39;m so excited to tell you that after months of rehearsals, my theater group is finally bringing &quot;Oscar Darling&quot; to life at the Sabana Civic Center from August 14&ndash;17! This show is extra special to me because I&#39;ve been working as [your role, e.g., lead actor/set designer/choreographer], and I can&#39;t wait for you to see what we&#39;ve created.<br /><br />The performance will feature a live orchestra, breathtaking costumes, and even a post-show cast meet-and-greet on opening night! Trust me, you won&rsquo;t want to miss it.<br /><br />Tickets are selling fast&mdash;they always do for our shows&mdash;so book yours ASAP at [booking link/website]. Let me know which date you prefer, and we can even go together!<br /><br />I&rsquo;d love to celebrate this with you. Hope to see you there!<br /><br />Warmly,<br />[Your Name]<br />[Your Contact Info, if needed]",
+            "stander": "Your Response:<br /><br />To: Your friends<br />Subject: Invitation &nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "This summer, your theater group is performing the musical &quot;Oscar Darling&quot; at the Sabana Civic Center from August 14&ndash;17. As you know, tickets for your shows are very popular. You want to invite friends to attend and encourage them to book early.<br /><br />Write an email to a friend:<br /><br />&bull; Explain why the event is special (e.g., your involvement, the hard work behind it).<br />&bull; Mention exciting activities (e.g., live orchestra, post-show meetup, etc.).<br />&bull; Urge them to reserve tickets soon to avoid missing out.<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12460,
+          "nextQuestionId": 12462
+        }
+      }
+    },
+    {
+      "questionId": 12462,
+      "list": {
+        "questionId": 12462,
+        "questionCode": "TOEFL--write an email-13",
+        "questionName": "【邮件】#13",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12462,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-13",
+          "questionName": "【邮件】#13",
+          "qtiObj": {
+            "reference": "Dear Customer Service Team,<br /><br />I hope this email finds you well. I am writing to follow up on an order I placed on your website one week ago (Order #12345, placed on [date]). The product was intended as a Christmas gift, and the expected delivery time was five days. While the payment has already been debited from my account, I have yet to receive the order or any shipping confirmation.<br /><br />Could you please provide an update on the status of my order? I would appreciate an explanation for the delay, as well as information about when I can expect delivery. If there are any issues, I would like to explore possible solutions, such as tracking details, a reshipment, or a refund if necessary.<br /><br />Thank you for your prompt attention to this matter. I look forward to your response.<br /><br />Best regards,<br />[Your Full Name]<br />[Your Contact Information]<br />[Order Number: #12345]",
+            "stander": "Your Response:<br /><br />To: customer service department<br />Subject: complaint&nbsp;",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<span style=\"color:null;\">One week ago, you ordered a product from a company&#39;s website as a Christmas gift. The money has been debited from your account, and the expected delivery time was five days. However, you have not received your order yet.<br /><br />Write an email to the company&#39;s customer service:<br /><br />&bull; State the issue clearly (order not received despite payment and expected delivery time).<br />&bull; Request an explanation for the delay.<br />&bull; Ask for a solution (e.g., tracking information, refund, or reshipment).</span><br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12461,
+          "nextQuestionId": 12796
+        }
+      }
+    },
+    {
+      "questionId": 12796,
+      "list": {
+        "questionId": 12796,
+        "questionCode": "TOEFL--write an email-14",
+        "questionName": "【邮件】#14",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169605,
+        "topicKlbName": "日常生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12796,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-14",
+          "questionName": "【邮件】#14",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "Your Response:<br /><br />To: Kevin<br />Subject: Team Lunch Experience",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your coworker, Kevin, recently recommended a new restaurant for your team to visit. You took the team there, but everyone was disappointed. The food was not as good as expected, and the service was slow. You need to inform Kevin about the situation and discuss future lunch options.</p><p>Write an email to Kevin. In your email, do the following.</p><p>&bull; Explain what was wrong with the restaurant.<br />&bull; Describe the team&rsquo;s reaction to the visit.<br />&bull; Suggest alternative lunch arrangements.</p><p>Write as much as you can and in complete sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169605",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12462,
+          "nextQuestionId": 12797
+        }
+      }
+    },
+    {
+      "questionId": 12797,
+      "list": {
+        "questionId": 12797,
+        "questionCode": "TOEFL--write an email-15",
+        "questionName": "【邮件】#15",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12797,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-15",
+          "questionName": "【邮件】#15",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p><span style=\"font-size:18px;\">Your Response:<br /><br />To: editor@sunshinepoetrymagazine.com<br />Subject: Problem using submission form</span></p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>A new poetry magazine has asked its readers for submissions, and you decided to submit two of your poems. However, you had a problem using the online submission form, and you are not certain that your submissions were received.</p><p>Write an email to the editor of the magazine. In your email, do the following.</p><p>&bull; Tell the editor what you like about the new magazine.<br />&bull; Describe the problem you experienced.<br />&bull; Ask about the status of your submissions.</p><p>Write as much as you can and in complete sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12796,
+          "nextQuestionId": 12798
+        }
+      }
+    },
+    {
+      "questionId": 12798,
+      "list": {
+        "questionId": 12798,
+        "questionCode": "TOEFL--write an email-16",
+        "questionName": "【邮件】#16",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12798,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-16",
+          "questionName": "【邮件】#16",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p><span style=\"font-size:16px;\">Your Response:</span><br /><br />&nbsp;</p><p><span style=\"font-size:16px;\">To: Maria </span></p><p><span style=\"font-size:16px;\">Subject: Recommendations for Upcoming Business Trip </span></p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p><span style=\"font-size:16px;\">You are planning a business trip to another city. Your colleague, Maria, recently traveled to the same city for work. You want to ask her recommendations for places to eat and things to do during your free time. </span></p><p><span style=\"font-size:16px;\">&nbsp;</span></p><p><span style=\"font-size:16px;\">Write an email to Maria. In your email, do the following.</span><br />&nbsp;</p><ul><li>&bull; <span style=\"font-size:16px;\">Explain why you are traveling to the city.</span><br />&bull; <span style=\"font-size:16px;\">Ask for her recommendations about restaurants and activities.</span><br />&bull; <span style=\"font-size:16px;\">Mention what you&rsquo;d most like to do and what you&rsquo;d like to avoid.</span></li></ul><p><span style=\"font-size:16px;\">&nbsp;</span></p><p><span style=\"font-size:16px;\">Write as much as you can and in complete sentences.</span></p>"
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12797,
+          "nextQuestionId": 12799
+        }
+      }
+    },
+    {
+      "questionId": 12799,
+      "list": {
+        "questionId": 12799,
+        "questionCode": "TOEFL--write an email-17",
+        "questionName": "【邮件】#17",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169606,
+        "topicKlbName": "学术场景",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12799,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-17",
+          "questionName": "【邮件】#17",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p><span style=\"font-size:16px;\">Your Response:</span><br /><br />&nbsp;</p><p><span style=\"font-size:16px;\">To: Alex </span></p><p><span style=\"font-size:16px;\">Subject: Group Project Participation </span></p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p><span style=\"font-size:16px;\">You have been working on a group project with several classmates for a course. One of your group members, Alex, has not been participating actively and has missed several assignments. You want to address this issue and find a solution. </span></p><p><span style=\"font-size:16px;\">&nbsp;</span></p><p><span style=\"font-size:16px;\">Write an email to Alex. In your email, do the following.</span><br />&bull; <span style=\"font-size:16px;\">Describe the current progress of the group project.</span><br />&bull; <span style=\"font-size:16px;\">Explain how his lack of participation is affecting the group.</span><br />&bull; <span style=\"font-size:16px;\">Suggest ways he can contribute to the project moving forward.</span></p><p><span style=\"font-size:16px;\">&nbsp;</span></p><p><span style=\"font-size:16px;\">Write as much as you can and in complete sentences. </span></p>"
+          },
+          "klbS": "169560,169571,169577,169606",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12798,
+          "nextQuestionId": 12800
+        }
+      }
+    },
+    {
+      "questionId": 12800,
+      "list": {
+        "questionId": 12800,
+        "questionCode": "TOEFL--write an email-18",
+        "questionName": "【邮件】#18",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169610,
+        "topicKlbName": "社区公共",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12800,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-18",
+          "questionName": "【邮件】#18",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<span style=\"font-size:16px;\">Your Response:<br /><br /><br />To: Mr. Williams<br />Subject: Concern about park maintenance</span>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p><span style=\"font-size:16px;\">You are a member of the neighborhood association, and you have noticed that the local park needs some maintenance. You decide to contact the association president, Mr. Williams, to discuss the issues and offer a suggestion.<br /><br />Write an email to Mr. Williams. In your email, do the following:<br />&bull; Describe the maintenance issue you have observed in the park.<br />&bull; Explain why it is important to address the issue.<br />&bull; Make a suggestion for how to deal with the issue.<br /><br />Write as much as you can and in complete sentences.</span></p>"
+          },
+          "klbS": "169560,169571,169577,169610",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12799,
+          "nextQuestionId": 12801
+        }
+      }
+    },
+    {
+      "questionId": 12801,
+      "list": {
+        "questionId": 12801,
+        "questionCode": "TOEFL--write an email-19",
+        "questionName": "【邮件】#19",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169606,
+        "topicKlbName": "学术场景",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12801,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-19",
+          "questionName": "【邮件】#19",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<span style=\"font-size:16px;\">Your Response:<br /><br /><br />To: Classmates<br />Subject: Invitation to join study group</span>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<span style=\"font-size:16px;\">You are a student organizing a study group for an upcoming exam. You want to invite your classmates to join the group and explain to them your ideas about how the group should proceed.<br /><br />Write an email to your classmates. In your email, do the following:<br />&bull; Explain the purpose of the study group.<br />&bull; Describe the topics you plan to cover during the study sessions and other ideas you have for the sessions.<br />&bull; Suggest a time and location for the first meeting<br /><br />Write as much as you can and in complete sentences.</span>"
+          },
+          "klbS": "169560,169571,169577,169606",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12800,
+          "nextQuestionId": 12802
+        }
+      }
+    },
+    {
+      "questionId": 12802,
+      "list": {
+        "questionId": 12802,
+        "questionCode": "TOEFL--write an email-20",
+        "questionName": "【邮件】#20",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 12802,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-20",
+          "questionName": "【邮件】#20",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<span style=\"font-size:16px;\">Your Response:<br /><br /><br />To: Ms. Clark<br />Subject: Appreciation and request for additional resources</span>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<span style=\"font-size:16px;\">You recently attended a workshop on digital marketing and found it to be veryinformative. You want to thank the presenter, Ms. Clark, and ask for additional resourcesto further your understanding of the topic.<br /><br />Write an email to Ms. Clark. In your email, do the following:<br />&bull; Thank her for the workshop.<br />&bull; Provide a detailed explanation of why you found the workshop to be informative.<br />&bull; Ask for additional resources or recommendations for further study.<br /><br />Write as much as you can and in complete sentences.</span>"
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12801,
+          "nextQuestionId": 13503
+        }
+      }
+    },
+    {
+      "questionId": 13503,
+      "list": {
+        "questionId": 13503,
+        "questionCode": "TOEFL--write an email-21",
+        "questionName": "【邮件】#21",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13503,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-21",
+          "questionName": "【邮件】#21",
+          "qtiObj": {
+            "reference": "<p>Dear Julia,</p><p></p><p>I hope this email finds you well. I know that our student organization is currently planning an event focused on recycling and reducing waste, and I am writing to share a few ideas for activities.</p><p></p><p>One idea is to organize a short workshop to teach students how to properly sort recyclable materials and reduce waste in daily life. We could set up interactive booths with simple games or quizzes to make the whole event more engaging. In addition, inviting a guest speaker to talk about the environmental benefits of recycling could help raise awareness.</p><p></p><p>I believe these activities will be effective because they encourage active participation and help students better understand the importance of recycling. I would be happy to help organize and implement these activities if needed. I look forward to hearing from you.</p><p></p><p>Best regards,</p><p>Kelly</p>",
+            "stander": "<p>Your Response:<br /><br /><br />To:Julia&nbsp;</p><p>Subject: Ideas for recycling awareness event</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You recently joined a student organization at your&nbsp;university that focuses on environmental&nbsp;conservation. The group is planning an upcoming&nbsp;event to raise awareness about recycling and&nbsp;reducing waste. You have some ideas for activities&nbsp;and would like to share them with the group&nbsp;leader, Julia.</p><p><br />Write an email to Julia. In your email, do the&nbsp;following:</p><ol start=\"12\"><li value=\"50\">&bull; Describe your ideas for the awareness&nbsp;event.</li><li value=\"50\">&bull; Explain why you believe these activities will&nbsp;be effective.</li><li value=\"50\">&bull; Offer to help organize and implement the&nbsp;activities.</li></ol><p><br />Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 12802,
+          "nextQuestionId": 13504
+        }
+      }
+    },
+    {
+      "questionId": 13504,
+      "list": {
+        "questionId": 13504,
+        "questionCode": "TOEFL--write an email-22",
+        "questionName": "【邮件】#22",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13504,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-22",
+          "questionName": "【邮件】#22",
+          "qtiObj": {
+            "reference": "<p>Dear Jasmine,</p><p></p><p>I hope this email finds you well. I am writing to you because I just thought of two activities for our fundraising event for the local children&#39;s hospital. The first activity is for children to make and sell simple artworks, and the second is to hold a live show by local students who are music majors.</p><p></p><p>I believe these activities can be successful because they cater to different groups&mdash;crafts will attract families with children, while a live show can be appealing to adults and couples. Simultaneously, these activities are low-cost yet engaging, helping boost participation and fundraising results.</p><p></p><p>Then, we need to find a time to discuss more details. Could we meet this Saturday at 2 PM at the community cafe to finalize the details? Please let me know if this time suits you, and I&nbsp;look forward to hearing from you.</p><p></p><p>Best regards,</p><p>Alfonso</p>",
+            "stander": "<p>Your Response:</p><p><br /><br /><br />To:&nbsp;Jasmine&nbsp;</p><p>Subject: Fundraising event planning</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You and your friend, Jasmine, are planning to host&nbsp;a fundraising event for a local children&#39;s hospital.&nbsp;You have some ideas for activities and&nbsp;entertainment to include in the event, but you&nbsp;need Jasmine&#39;s input to finalize the plans. You also&nbsp;want to discuss the best time to meet and organize&nbsp;the details.</p><p><br />Write an email to Jasmine. In your email, do the&nbsp;following:</p><ol start=\"12\"><li value=\"50\">&bull; Describe your ideas for the fundraising&nbsp;event.</li><li value=\"50\">&bull; Explain why you think&nbsp;these activities will&nbsp;be successful.</li><li value=\"50\">&bull; Suggest a time to meet and discuss the&nbsp;plans in more detail.</li><li></li></ol><p>Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13503,
+          "nextQuestionId": 13505
+        }
+      }
+    },
+    {
+      "questionId": 13505,
+      "list": {
+        "questionId": 13505,
+        "questionCode": "TOEFL--write an email-23",
+        "questionName": "【邮件】#23",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13505,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-23",
+          "questionName": "【邮件】#23",
+          "qtiObj": {
+            "reference": "<p>Dear Mr. Thompson,</p><p></p><p>I hope this email finds you well. I am writing to inform you of two issues I have encountered&nbsp;in the apartment since moving in last week. The heating system in the living room is not working properly. Also, the bedroom window does not close fully, allowing cold air to enter at night.</p><p></p><p>These conditions are negatively affecting my studies. I just caught a cold because of the bad heating system and the cold air entering my bedroom through the broken window. Therefore, I am not able to focus on my studies because I have been having headaches these days.</p><p></p><p>I would greatly appreciate it if you could arrange for a repair technician to address these issues as soon as possible. Thank you for your attention, and I look forward to hearing from you.</p><p></p><p>Sincerely,</p><p>Alfonso</p>",
+            "stander": "Your Response:<br /><br /><br />To:Mr.Thompson<br />Subject:Request for apartment repairs",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "You are a university student who has recently moved into a new apartment.You have noticed some issues with the apartment. You want to inform your landlord, Mr.Thompson,about these problems.<br /><br />write an email to Mr.Thompson.In your email,do the following:<br />&bull; Describe the issues you have encountered in the apartment.<br />&bull; Explain how conditions negatively affect your studies.<br />&bull; Request that he make arrangements to address these issues soon.<br /><br />write as much as you can and in complete sentences"
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13504,
+          "nextQuestionId": 13506
+        }
+      }
+    },
+    {
+      "questionId": 13506,
+      "list": {
+        "questionId": 13506,
+        "questionCode": "TOEFL--write an email-24",
+        "questionName": "【邮件】#24",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13506,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-24",
+          "questionName": "【邮件】#24",
+          "qtiObj": {
+            "reference": "<p>Dear Dr. Smith,</p><p></p><p>I hope this email finds you well. I am writing to share the issue with the group project you recently assigned to us. Overall, the progress is acceptable, but two of the five group members are unwilling to complete their parts.</p><p></p><p>I talked to the two members twice about the importance of getting the full score of this project, but they still do not want to finish their part. Given the tight deadline, I need to distribute the remaining project parts to three other members, including me.</p><p></p><p>I think this issue cannot be solved because they spend most of their time doing part-time jobs outside school, and they also do not want to finish other projects assigned by other professors.</p><p></p><p>I really need your help to solve this issue my group are facing. Thank you for your time, and I look forward to hearing from you soon.</p><p></p><p>Sincerely,</p><p>Alfonso</p>",
+            "stander": "Your Response:<br /><br /><br />To:Dr.Smith<br />Subject:Issues with group project",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "Your professor,Dr.Smith,recently assigned a group project due in two weeks.You are frustrated because not all of your group members are contributing equally to the project.<br /><br />Write an email to Dr.Smith.In your email,do the following:<br />&bull; Describe the issue you are facing with your group members.<br />&bull; Describe your specific contribution to the project.<br />&bull; Explain why you and the group have been unable to address this issue.<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169606,169609",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13505,
+          "nextQuestionId": 13507
+        }
+      }
+    },
+    {
+      "questionId": 13507,
+      "list": {
+        "questionId": 13507,
+        "questionCode": "TOEFL--write an email-25",
+        "questionName": "【邮件】#25",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13507,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-25",
+          "questionName": "【邮件】#25",
+          "qtiObj": {
+            "reference": "<p>Dear Mr. Bridges,</p><p></p><p>I hope this email finds you well. I am writing to provide feedback on the university orchestra concert I recently attended. Overall, I greatly enjoyed the concert, especially the rhythm of the concertos. However, the sound quality at the venue was disappointing, with loud static and crackling from the audio system disrupting the performance.</p><p></p><p>To fix this, I suggest fully testing and adjusting all audio equipment before the concert starts, including checking sound balance across different seating areas. In addition, the venue&rsquo;s audio equipment can be upgraded. These would ensure that every section of the orchestra is heard clearly.</p><p></p><p>Thank you for your time to read this email, and I look forward to hearing from you.</p><p></p><p>Sincerely,</p><p>Alfonso</p>",
+            "stander": "Your Response:<br /><br /><br />To:Mr.Bridges<br />Subject:Feedback on concert sound quality",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "You recently attended a university orchestra concert.While you enjoyed the performance greatly,the sound quality at the venue was poor,making it difficult to fully appreciate the music.You would like to provide feedback to the sound engineer,Mr.Bridges,in hopes of improving future events.<br /><br />Write an email to Mr.Bridges.In your email,do the following:<br />&bull; Describe what you enjoyed about the concert.<br />&bull; Explain the issue you had with the sound quality.<br />&bull; Suggest ways the venue could improve the sound experience for future concerts.<br /><br />Write as much as you can and in complete sentences."
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13506,
+          "nextQuestionId": 13508
+        }
+      }
+    },
+    {
+      "questionId": 13508,
+      "list": {
+        "questionId": 13508,
+        "questionCode": "TOEFL--write an email-27",
+        "questionName": "【邮件】#27",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169605,
+        "topicKlbName": "日常生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13508,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-27",
+          "questionName": "【邮件】#27",
+          "qtiObj": {
+            "reference": "<p>Dear Ms. Clark,</p><p></p><p>I hope this email finds you well. My name is Alfonso, an event coordinator from&nbsp;XDF&nbsp;school&rsquo;s drama club. We are hosting our annual spring play, a key community event that showcases student talent and brings together students, parents, and local residents. To boost attendance, we need high-quality posters and flyers for campus and neighborhood distribution.</p><p></p><p>I am writing to inquire about your printing services for these promotional materials, including available paper stock, size options, and full-color printing capabilities. Could you also share the cost estimates for 50 posters and 200 flyers, as well as your typical turnaround time for this order?</p><p></p><p>Thank you for your time, and&nbsp;I look forward to your prompt reply.</p><p></p><p>Sincerely,</p><p>Alfonso</p>",
+            "stander": "<p>Your Response:</p><p><br /><br />To: Ms. Clark</p><p>Subject: Printing Services for Upcoming Play</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You are part of your school&#39;s drama club and have&nbsp;been assigned the role of event coordinator for an&nbsp;upcoming play. You need to arrange for&nbsp;promotional materials, such as posters and flyers,&nbsp;to be printed and distributed. You want to contact&nbsp;a local print shop to discuss this.</p><p><br />Write an email to the print shop manager, Ms.Clark. In your email, do the following:</p><ol start=\"12\"><li value=\"50\">&bull; Describe the event and its importance.</li><li value=\"50\">&bull; Ask about their services for printing&nbsp;promotional materials.</li><li value=\"50\">&bull; Inquire about the costs and turnaround&nbsp;time for printing.</li><li></li></ol><p>Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169605",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13507,
+          "nextQuestionId": 13509
+        }
+      }
+    },
+    {
+      "questionId": 13509,
+      "list": {
+        "questionId": 13509,
+        "questionCode": "TOEFL--write an email-28",
+        "questionName": "【邮件】#28",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13509,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-28",
+          "questionName": "【邮件】#28",
+          "qtiObj": {
+            "reference": "<p>Dear Ms. Taylor,</p><p></p><p>I hope this email finds you well. I&nbsp;am Alfonso, responsible for organizing a class team-building retreat for 35 students&nbsp;and 2 teachers. The retreat aims to enhance class unity and relieve academic pressure, and we chose your resort for its peaceful environment, convenient location,&nbsp;and team-friendly facilities that fit our needs.</p><p></p><p>I&rsquo;m writing to inquire about two things.&nbsp;The first one is about&nbsp;special dietary options for students with vegetarian, gluten-free,&nbsp;and dairy-free restrictions.&nbsp;The second one is about on-site recreational activities suitable for our class, such as group games or outdoor spaces.&nbsp;I wonder if your resort&nbsp;can provide these.</p><p></p><p>Thank you for your time to read this email, and&nbsp;I look forward to hearing from you.</p><p></p><p>Sincerely,</p><p>Alfonso</p>",
+            "stander": "<p>Your Response:<br /><br />&nbsp;</p><p>To: Ms. Taylor</p><p>Subject: Resort Inquiry</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You are organizing a team-building retreat for the&nbsp;whole class. You have found a suitable resort for&nbsp;the event and need to contact the resort manager,&nbsp;Ms. Taylor, to discuss the reservation details.</p><p><br />Write an email to Ms. Taylor. In your email, do the following:</p><ol start=\"12\"><li value=\"50\">&bull; Explain the purpose of the retreat and why&nbsp;you chose this particular resort.</li><li value=\"50\">&bull; Ask about the special dietary options&nbsp;offered.</li><li value=\"50\">&bull; Inquire about the recreational activities&nbsp;offered at the resort.</li></ol><p><br />Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13508,
+          "nextQuestionId": 13510
+        }
+      }
+    },
+    {
+      "questionId": 13510,
+      "list": {
+        "questionId": 13510,
+        "questionCode": "TOEFL--write an email-29",
+        "questionName": "【邮件】#29",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169605,
+        "topicKlbName": "日常生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13510,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-29",
+          "questionName": "【邮件】#29",
+          "qtiObj": {
+            "reference": "<p>Hi&nbsp;Lisa,</p><p></p><p>I hope you&nbsp;are doing well. I&rsquo;m writing to sincerely thank you for your excellent work on our recent marketing group project. Your contribution was vital to our team&rsquo;s success, and I truly appreciate your hard work and dedication throughout the process.</p><p></p><p>What impressed me most was your market research and data analysis, and your accurate, well-organized work helped us identify target audiences and refine our strategy, which directly led to our good grade. I really enjoyed collaborating with you and wonder if you&rsquo;d be open to working together on future projects. What are&nbsp;your thoughts&nbsp;about this opinion?</p><p></p><p>Thank you again for your great effort, and&nbsp;I look forward to hearing from you.</p><p></p><p>Sincerely,</p><p>Alfonso</p>",
+            "stander": "<p>Your Response:</p><p><br /><br />To:&nbsp;Lisa</p><p>Subject: Appreciation for group project contribution</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You are a student who recently participated in a&nbsp;group project for your marketing class. One of&nbsp;your group members, Lisa, did an excellent job on&nbsp;her part of the project.</p><p><br />Write an email to Lisa. In your email, do the following:</p><ol start=\"12\"><li value=\"50\">&bull; Thank her for her excellent contribution to&nbsp;the group project.</li><li value=\"50\">&bull; Explain what part of Lisa&#39;s contribution&nbsp;you appreciated most and how her&nbsp;efforts helped&nbsp;the team succeed.</li><li value=\"50\">&bull; Suggest working together on future&nbsp;projects and ask for her opinion.</li><li></li></ol><p>Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169605",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13509,
+          "nextQuestionId": 13511
+        }
+      }
+    },
+    {
+      "questionId": 13511,
+      "list": {
+        "questionId": 13511,
+        "questionCode": "TOEFL--write an email-30",
+        "questionName": "【邮件】#30",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169613,
+        "topicKlbName": "社会生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13511,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-30",
+          "questionName": "【邮件】#30",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:<br /><br />&nbsp;</p><p>To:&nbsp;Ms. Taylor</p><p>Subject: Suggestion for updating gym equipment</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You are a member of a local gym called Fitness&nbsp;Zone. Recently, you have noticed that some of the&nbsp;exercise equipment is problematic. You want to&nbsp;suggest this to the gym manager, Ms. Taylor.<br />&nbsp;</p><p>Write an email to Ms. Taylor. In your email, do the following:</p><ol start=\"12\"><li value=\"50\">&bull; Describe the issues you have noticed with&nbsp;the current equipment.</li><li value=\"50\">&bull; Provide reasons for why adding new&nbsp;equipment would improve the gym&nbsp;experience.</li><li value=\"50\">&bull; Explain the consequences on membership of not improving the services.</li><li></li></ol><p>Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169613",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13510,
+          "nextQuestionId": 13512
+        }
+      }
+    },
+    {
+      "questionId": 13512,
+      "list": {
+        "questionId": 13512,
+        "questionCode": "TOEFL--write an email-31",
+        "questionName": "【邮件】#31",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169612,
+        "topicKlbName": "工作商业",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13512,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-31",
+          "questionName": "【邮件】#31",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:</p><p><br /><br /><br />To:&nbsp;Ms. Lopez</p><p>Subject: Feedback on Recent Cake Purchase</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You are a regular customer at a local bakery and&nbsp;have always enjoyed their products. Recently, you&nbsp;bought a cake for your favorite professor, but it did&nbsp;not meet your expectations. You want to provide&nbsp;feedback to the bakery owner, Ms. Lopez, and&nbsp;suggest improvements.</p><p><br />Write an email to Ms. Lopez. In your email, do the following:</p><ol start=\"12\"><li value=\"50\">&bull; Explain what you usually enjoy about their&nbsp;products.</li><li value=\"50\">&bull; Describe the issues you had with your&nbsp;recent cake purchase.</li><li value=\"50\">&bull; Suggest how they could improve the&nbsp;quality of their cakes..</li></ol><p><br />Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169612",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13511,
+          "nextQuestionId": 13513
+        }
+      }
+    },
+    {
+      "questionId": 13513,
+      "list": {
+        "questionId": 13513,
+        "questionCode": "TOEFL--write an email-32",
+        "questionName": "【邮件】#32",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13513,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-32",
+          "questionName": "【邮件】#32",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:</p><p><br /><br /><br />To:&nbsp;Alex</p><p>Subject: Managing stress and workload</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your friend, Alex, has been feeling overwhelmed&nbsp;with university assignments. You have noticed that&nbsp;he is struggling to keep up with his workload and is&nbsp;not taking proper care of his health. You want to&nbsp;offer some helpful advice.</p><p><br />In your email, do the following:</p><ol start=\"12\"><li value=\"50\">&bull; Describe to Alex what you have recently&nbsp;noticed about him.</li><li value=\"50\">&bull; Explain why it is important to maintain&nbsp;good health.</li><li value=\"50\">&bull; Suggest some specific strategies Alex can use to manage his stress and workload.</li></ol><p><br />Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13512,
+          "nextQuestionId": 13514
+        }
+      }
+    },
+    {
+      "questionId": 13514,
+      "list": {
+        "questionId": 13514,
+        "questionCode": "TOEFL--write an email-33",
+        "questionName": "【邮件】#33",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169610,
+        "topicKlbName": "社区公共",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13514,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-33",
+          "questionName": "【邮件】#33",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:</p><p><br /><br /><br />To:&nbsp;Mr. Davis</p><p>Subject: Request for rescheduling yoga classes</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You recently joined a new yoga class at your local&nbsp;community center. The instructor, Mr. Davis, has&nbsp;been very welcoming and helpful. However, you&nbsp;find the class schedule inconvenient and would&nbsp;prefer if the classes were held at a different time&nbsp;that fits better with your daily routine.</p><p><br />Write an email to Mr. Davis. In your email, do the following:</p><ol start=\"12\"><li value=\"50\">&bull; Thank him for his support and guidance in&nbsp;the yoga class.</li><li value=\"50\">&bull; Explain why the current class schedule is inconvenient for you.</li><li value=\"50\">&bull; Suggest alternative times that would work better for you and possibly other participants.</li></ol><p><br />Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169610",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13513,
+          "nextQuestionId": 13515
+        }
+      }
+    },
+    {
+      "questionId": 13515,
+      "list": {
+        "questionId": 13515,
+        "questionCode": "TOEFL--write an email-34",
+        "questionName": "【邮件】#34",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169605,
+        "topicKlbName": "日常生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13515,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-34",
+          "questionName": "【邮件】#34",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:</p><p><br /><br /><br />To:&nbsp;Ms. Brown</p><p>Subject: Damaged furniture item</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You recently purchased a piece of furniture for&nbsp;your dorm room from an online store called &#39;Home&nbsp;Comforts.&#39; When the item arrived, you discovered&nbsp;that it was damaged during shipping. You are&nbsp;disappointed because you were looking forward to&nbsp;using the new furniture. You need to contact&nbsp;customer service to resolve the issue.<br />&nbsp;</p><p>Write an email to the customer service representative, Ms. Brown. In your email, do the following:</p><ol start=\"12\"><li>&bull; Describe the item you purchased and the&nbsp;damage it sustained</li><li value=\"50\">&bull; Explain why you are disappointed with the&nbsp;situation.</li><li value=\"50\">&bull; Request a replacement or a refund for the damaged item.</li><li></li></ol><p>Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169605",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13514,
+          "nextQuestionId": 13516
+        }
+      }
+    },
+    {
+      "questionId": 13516,
+      "list": {
+        "questionId": 13516,
+        "questionCode": "TOEFL--write an email-35",
+        "questionName": "【邮件】#35",
+        "difficultyKlbId": 169559,
+        "difficultyKlbName": "易",
+        "topicKlbId": 169609,
+        "topicKlbName": "教育学术",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13516,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-35",
+          "questionName": "【邮件】#35",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:<br /><br /><br />&nbsp;</p><p>To:&nbsp;Maria</p><p>Subject: Request for Lecture Notes</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You are a student who missed an important lecture&nbsp;in your biology class. You need to catch up on the&nbsp;material and want to ask a classmate, Maria, for&nbsp;her notes and any key information you missed.&nbsp;You also want to thank her in advance for her help.<br />&nbsp;</p><p>Write an email to Maria. In your email, do the following:</p><ol start=\"12\"><li value=\"50\">&bull; Explain why you did not attend the lecture.</li><li value=\"50\">&bull; Request her help and ask her if she has&nbsp;time available to help you catch up.</li><li value=\"50\">&bull; Thank her in advance for her assistance.</li><li></li></ol><p>Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169559,169571,169577,169609",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13515,
+          "nextQuestionId": 13517
+        }
+      }
+    },
+    {
+      "questionId": 13517,
+      "list": {
+        "questionId": 13517,
+        "questionCode": "TOEFL--write an email-36",
+        "questionName": "【邮件】#36",
+        "difficultyKlbId": 169559,
+        "difficultyKlbName": "易",
+        "topicKlbId": 169605,
+        "topicKlbName": "日常生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13517,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-36",
+          "questionName": "【邮件】#36",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:</p><p><br /><br /><br />To:&nbsp;Maria</p><p>Subject: Request for Lecture Notes</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You recently rented a car for a weekend trip with&nbsp;your dorm mate and were satisfied with the&nbsp;vehicle&#39;s performance. However, you had a bad&nbsp;experience with the customer service at the rental&nbsp;office. You want to provide feedback to the rental&nbsp;company manager, Ms. Turner.<br />&nbsp;</p><p>Write an email to Ms. Turner. In your email, do the following:</p><ol start=\"12\"><li value=\"50\">&bull; Explain what features of the car you liked&nbsp;most.</li><li value=\"50\">&bull; Describe the issues that occurred during&nbsp;your customer service experience.</li><li value=\"50\">&bull; Suggest ways to improve the pick-up and drop-off process</li><li></li></ol><p>Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169559,169571,169577,169605",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13516,
+          "nextQuestionId": 13518
+        }
+      }
+    },
+    {
+      "questionId": 13518,
+      "list": {
+        "questionId": 13518,
+        "questionCode": "TOEFL--write an email-37",
+        "questionName": "【邮件】#37",
+        "difficultyKlbId": 169559,
+        "difficultyKlbName": "易",
+        "topicKlbId": 169605,
+        "topicKlbName": "日常生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13518,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-37",
+          "questionName": "【邮件】#37",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:</p><p><br /><br /><br /><br />To:&nbsp;Mr. Carter</p><p>Subject: Trip Accommodation Inquiry</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You are planning a trip with your classmates to a&nbsp;popular tourist destination during your semester&nbsp;break. You need to book accommodations and&nbsp;ensure the hotel can meet your group&#39;s needs.&nbsp;You want to contact the hotel to confirm these&nbsp;details.<br />&nbsp;</p><p>Write an email to Mr. Carter. In your email, do the following:</p><ol start=\"12\"><li value=\"50\">&bull; Explain the purpose of your trip and the&nbsp;number of people in your group.</li><li value=\"50\">&bull; Explain your group&#39;s specific&nbsp;requirements.</li><li value=\"50\">&bull; Request the hotel send any additional information needed.</li></ol>&nbsp;<p>Write as much as you can and in complete&nbsp;sentences.</p>"
+          },
+          "klbS": "169559,169571,169577,169605",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13517,
+          "nextQuestionId": 13519
+        }
+      }
+    },
+    {
+      "questionId": 13519,
+      "list": {
+        "questionId": 13519,
+        "questionCode": "TOEFL--write an email-38",
+        "questionName": "【邮件】#38",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169606,
+        "topicKlbName": "学术场景",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13519,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-38",
+          "questionName": "【邮件】#38",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:<br /><br />&nbsp;</p><p>To: Jake</p><p>Subject: Need your contribution to the group project</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You are a university student working on a group project for one of your classes. One of your group members, Jake, has not been contributing to the project and has missed several meetings. This is affecting the progress of the project, and you need to address the issue with him.<br /><br />Write an email to Jake. In your email, do the following:<br />&bull; Describe the importance of the project.<br />&bull; Explain how his absence has affected the group&rsquo;s progress.<br />&bull; Suggest ways he can help the group.<br /><br />Write as much as you can and in complete sentences.</p>"
+          },
+          "klbS": "169560,169571,169606",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13518,
+          "nextQuestionId": 13520
+        }
+      }
+    },
+    {
+      "questionId": 13520,
+      "list": {
+        "questionId": 13520,
+        "questionCode": "TOEFL--write an email-39",
+        "questionName": "【邮件】#39",
+        "difficultyKlbId": 169559,
+        "difficultyKlbName": "易",
+        "topicKlbId": 169605,
+        "topicKlbName": "日常生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13520,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-39",
+          "questionName": "【邮件】#39",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:<br />&nbsp;</p><p>To: Emma</p><p>Subject: Tips for settling into a new city</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>Your friend Emma has recently moved to a new city and is feeling a bit overwhelmed. She has reached out to you for advice on how to adjust to her new environment and make new friends. You have lived in several cities before, and you have experience with finding ways to settle into new places.</p><p></p><p>Write an email to Emma. In your email, do the following:</p><p>&bull; Describe how you adjusted to a new city.</p><p>&bull; Give Emma suggestions on how she can make new friends.</p><p>&bull; Offer different ways to help her if she needs more advice.</p><p></p>Write as much as you can and in complete sentences."
+          },
+          "klbS": "169559,169571,169577,169605",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13519,
+          "nextQuestionId": 13521
+        }
+      }
+    },
+    {
+      "questionId": 13521,
+      "list": {
+        "questionId": 13521,
+        "questionCode": "TOEFL--write an email-40",
+        "questionName": "【邮件】#40",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169607,
+        "topicKlbName": "个人生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13521,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-40",
+          "questionName": "【邮件】#40",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:</p><p><br /><br />To: Mr. Harris</p><p>Subject: Feedback on recent concert</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You recently attended a concert by your favorite band at a local venue. You want to thank the event organizer, Mr. Harris, for arranging the event and provide feedback on what you enjoyed most.</p><p></p><p>Write an email to Mr. Harris. In your email, do the following:</p><p>&bull; Thank him for organizing the concert.</p><p>&bull; Describe what you enjoyed most about the event.</p><p>&bull; Suggest any improvements for future events.</p><p></p><p>Write as much as you can and in complete sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169607",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13520,
+          "nextQuestionId": 13522
+        }
+      }
+    },
+    {
+      "questionId": 13522,
+      "list": {
+        "questionId": 13522,
+        "questionCode": "TOEFL--write an email-41",
+        "questionName": "【邮件】#41",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169606,
+        "topicKlbName": "学术场景",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13522,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-41",
+          "questionName": "【邮件】#41",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:<br />&nbsp;</p><p>To: Dr. Jones</p><p>Subject: Request for extension on research project deadline</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You are a student who has been working on a research project and need to request an extension on the deadline from your professor, Dr. Jones. You have encountered some unexpected challenges that have delayed your progress.</p><p></p><p>Write an email to Dr. Jones. In your email, do the following:</p><p>&bull; Ask for an extension on the deadline.</p><p>&bull; Provide details about the challenges you have encountered.</p><p>&bull; Suggest a new deadline and offer to provide updates on your progress.</p><p></p><p>Write as much as you can and in complete sentences.</p>"
+          },
+          "klbS": "169560,169571,169606",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13521,
+          "nextQuestionId": 13523
+        }
+      }
+    },
+    {
+      "questionId": 13523,
+      "list": {
+        "questionId": 13523,
+        "questionCode": "TOEFL--write an email-42",
+        "questionName": "【邮件】#42",
+        "difficultyKlbId": 169560,
+        "difficultyKlbName": "中",
+        "topicKlbId": 169605,
+        "topicKlbName": "日常生活",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13523,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-42",
+          "questionName": "【邮件】#42",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:<br /><br /><br />To: Ms. Green<br />Subject: Heating system repair request</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You have recently moved into a new apartment and are experiencing issues with the heating system. You need to contact the property manager, Ms. Green, to report the problem and request a repair.</p><p></p><p>Write an email to Ms. Green. In your email, do the following:<br />&bull;&nbsp;Describe the issues you are experiencing with the heating system.</p><p>&bull;&nbsp;Explain how these issues are affecting your daily life.</p><p>​​​​​​​&bull;&nbsp;Request a repair and ask for a timeline for when it will be fixed.</p><p></p><p>Write as much as you can and in complete sentences.</p>"
+          },
+          "klbS": "169560,169571,169577,169605",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13522,
+          "nextQuestionId": 13524
+        }
+      }
+    },
+    {
+      "questionId": 13524,
+      "list": {
+        "questionId": 13524,
+        "questionCode": "TOEFL--write an email-43",
+        "questionName": "【邮件】#43",
+        "difficultyKlbId": 169559,
+        "difficultyKlbName": "易",
+        "topicKlbId": 169606,
+        "topicKlbName": "学术场景",
+        "labelId": 1329,
+        "labelName": "邮件",
+        "userTestResult": "--"
+      },
+      "info": {
+        "status": 0,
+        "message": "SUCCESS",
+        "data": {
+          "questionId": 13524,
+          "labelId": 1329,
+          "questionCode": "TOEFL--write an email-43",
+          "questionName": "【邮件】#43",
+          "qtiObj": {
+            "reference": "/",
+            "stander": "<p>Your Response:<br /><br />&nbsp;</p><p>To: Dr. Adams</p><p>Subject: Request for additional course information</p>",
+            "type": "writing",
+            "analysis": "",
+            "validation": {
+              "correct_type": "SUBJECTIVE",
+              "keywords": [],
+              "valid_response": {
+                "score": "0.0"
+              }
+            },
+            "stem": "<p>You are a student starting a new semester, and you would like some additional information about a course you are interested in that is taught by Dr. Adams. You want to ensure that the course is suitable for you.</p><p></p><p>Write an email to Dr. Adams. In your email, do the following:</p><p>&bull; Explain why you are interested in the course.</p><p>&bull; Ask for the additional information you would like to have about the course.</p><p>&bull; Thank Dr. Adams for taking the time to respond.</p><p></p><p>Write as much as you can and in complete sentences.</p>"
+          },
+          "klbS": "169559,169571,169577,169606",
+          "labelQuestionType": "write",
+          "questionType": "mail",
+          "previousQuestionId": 13523
+        }
+      }
+    }
+  ]
+}
