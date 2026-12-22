@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 
 #show: chapter.with(
   title: [词汇、搭配、句型],

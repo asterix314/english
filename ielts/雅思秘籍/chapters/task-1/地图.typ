@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 #import "../../utils.typ": *
 
 #set figure(placement: auto)

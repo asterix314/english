@@ -1,9 +1,14 @@
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 #import "../utils.typ": *
 
 #show: chapter.with(
   title: [大作文（Task 2）],
   abstract: [
+    #place(
+      top + left,
+      dy: -3em,
+      image("../images/task-2.svg", width: 40%))
+
     大作文是雅思写作的主战场，占总分的 2/3。它不考你知道多少，倒要看你能不能在一道给定的题目上把立场说清楚、把道理讲明白。这一章先讲清五种题型各自要什么答案，再讲 40 分钟怎么分配、段落怎么搭、观点怎么展开，最后落到六类常考话题的现成框架上。书中50篇范文逐篇附评，评的不是好坏，而是可以照着改的地方。
   ],
 )

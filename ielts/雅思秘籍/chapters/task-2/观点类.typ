@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 #import "../../utils.typ": *
 
 观点类（Opinion Essay）是大作文中最常见的题型之一，要求考生针对一个给定观点表明同意或不同意的程度。写作的关键在于立场清晰、贯穿全文，用两到三个理由支撑判断，而不是罗列各方看法。
