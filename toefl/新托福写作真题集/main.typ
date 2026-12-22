@@ -5,11 +5,11 @@
 // 编译：typst compile main.typ out/新托福写作练习册.pdf
 // ============================================================================
 
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 #import "lib.typ": *
 
 #show: bookly.with(
-  title: "新托福写作练习册",
+  title: "新托福写作真题集（草稿）",
   author: "张晨晖",
   theme: modern, // classic, fancy, obook, orly, pretty
   lang: "zh",
@@ -29,6 +29,7 @@
     subtitle: "Write an Email · Write for an Academic Discussion",
     edition: datetime.today().display(),
     logo: image("images/huahua-logo.svg"),
+    cover: image("images/book-cover.svg", width: 80%),
     show-cover-author: false,
     copyright: "仅供练习使用 · 题目来自公开考情回忆",
     version-usage: [
@@ -44,12 +45,12 @@
 )
 
 
-#set figure(placement: auto)
-#show figure: set text(font: ("Fira Sans", "Source Han Sans SC"), size: 9.5pt, weight: "light")
-#show figure.where(kind: table): set block(breakable: true)
-#show figure.where(kind: image): set figure(supplement: [图])
-#show figure.where(kind: table): set figure(supplement: [表])
+// 封面与标题页（bookly 在前置内容之前生成）不加水印，从正文样式起生效
+#set page(foreground: place(center + horizon, rotate(-30deg, {
+  text(fill: red.transparentize(80%), weight: "bold", size: 72pt)[CONFIDENTIAL]
+})))
 
+#show table: set text(font: ("Fira Sans", "Source Han Sans SC"), size: 9.5pt, weight: "light")
 
 // ---- 前置部分 ----
 #show: front-matter
@@ -87,5 +88,5 @@
 #show: appendix
 
 #include "90-来源.typ"
-#include "91-重复与变体.typ"
-#include "92-koolearn核对.typ"
+// #include "91-重复与变体.typ"
+// #include "92-新东方在线核对.typ"

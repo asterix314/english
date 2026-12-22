@@ -19,6 +19,7 @@
 
 #let zh-font = ("Fira Sans", "Source Han Sans SC")
 #let en-font = ("Georgia", "Source Han Serif SC")
+#let handwriting-font = ("Bad Script", "LXGW WenKai")
 
 // ---------------------------------------------------------------------------
 // 小标签
@@ -35,10 +36,8 @@
   if fidelity == "原文" {
     badge([#fa-icon("circle-check", solid: true, size: 0.95em) #h(0.2em) 考场原文], color: teal)
   } else if fidelity == "整理" {
-    badge([#fa-icon("pen", solid: true, size: 0.95em) #h(0.2em) 据回忆整理], color: amber)
-  } else if fidelity == "题库版" {
-    badge([#fa-icon("database", solid: true, size: 0.95em) #h(0.2em) 题库版], color: blue)
-  } else {
+    badge([#fa-icon("pen", solid: true, size: 0.95em) #h(0.2em) 回忆整理], color: amber)
+    } else {
     badge([#fa-icon("language", solid: true, size: 0.95em) #h(0.2em) 中文回忆], color: crimson)
   }
 }
@@ -52,18 +51,14 @@
 }
 
 // ---------------------------------------------------------------------------
-// 来源行
+// 来源（行内，置于标题行右侧）
 // ---------------------------------------------------------------------------
-#let source-line(source: none, url: none) = {
-  if source != none {
-    block(above: 0.35em, text(size: 0.64em, fill: mute, {
-      fa-icon("link", solid: true, size: 0.95em, fill: mute)
-      h(0.25em)
-      [来源：]
-      if url != none { link(url)[#source] } else { source }
-    }))
-  }
-}
+#let source-inline(source) = text(size: 0.64em, fill: mute, {
+  fa-icon("link", solid: true, size: 0.95em, fill: mute)
+  h(0.25em)
+  [来源：]
+  source
+})
 
 // ---------------------------------------------------------------------------
 // 题目框
@@ -79,169 +74,92 @@
 )
 
 // ---------------------------------------------------------------------------
-// 思路提示框
-// ---------------------------------------------------------------------------
-#let note-box(body) = block(
-  width: 100%,
-  fill: amber.lighten(93%),
-  radius: 3pt,
-  inset: (x: 9pt, y: 6pt),
-  breakable: false,
-  {
-    fa-icon("lightbulb", solid: true, size: 0.95em)
-    h(0.35em)
-    text(size: 0.78em, fill: ink, body)
-  },
-)
-
-// ---------------------------------------------------------------------------
 // 参考范文框
 // ---------------------------------------------------------------------------
-#let sample-box(body, source: none, title: "参考范文（本书编写，非官方）") = block(
+#let sample(body, source: none, title: "练习") = block(
   width: 100%,
   fill: green.lighten(94%),
   radius: 3pt,
   stroke: (left: 2.4pt + green, rest: 0.5pt + rule),
   inset: (x: 10pt, y: 8pt),
   breakable: false,
+  below: 1.35em,
   {
-    block(below: 3pt, text(size: 0.72em, weight: "bold", fill: green, {
-      fa-icon("pen-to-square", solid: true, size: 0.95em)
-      h(0.25em)
-      title
-    }))
-    set text(font: en-font, size: 0.84em, lang: "en")
+    grid(
+      columns: (1fr, auto),
+      align: (left + horizon, right + horizon),
+      column-gutter: 10pt,
+      text(size: 0.72em, weight: "bold", fill: green, {
+        fa-icon("pen-to-square", solid: true, size: 0.95em)
+        h(0.25em)
+        title
+      }),
+      if source != none { source-inline(source) },
+    )
+    set text(font: handwriting-font, size: 0.84em, lang: "en")
     body
-    if source != none {
-      block(above: 4pt, text(size: 0.64em, fill: mute, source))
-    }
   },
 )
 
 // ---------------------------------------------------------------------------
 // 题目头部
 // ---------------------------------------------------------------------------
-#let q-header(id: "", date: "", title: "", fidelity: "原文", icon: "envelope", icon-color: ink) = {
+#let q-header(title: "", fidelity: "原文", icon: "envelope", icon-color: ink, source: none) = {
   line(length: 100%, stroke: 0.6pt + rule)
   v(0.3em)
   grid(
     columns: (1fr, auto),
-    align: (left + bottom, right + bottom),
+    align: (left + horizon, right + horizon),
     column-gutter: 10pt,
     text(size: 0.95em, weight: "bold", fill: navy, {
       fa-icon(icon, solid: true, fill: icon-color, size: 0.95em)
       h(0.4em)
-      [#id #h(0.45em) #title]
+      title
+      h(0.5em)
+      fidelity-badge(fidelity)
     }),
-    text(size: 0.66em, fill: mute, date),
+    if source != none { source-inline(source) },
   )
   v(0.3em)
-  fidelity-badge(fidelity)
-  v(0.25em)
 }
 
 // ---------------------------------------------------------------------------
-// 邮件题
+// 写作题（邮件与学术讨论统一）
+// 讨论题的 prompt 用术语列表写出教授与同学发言：
+//   / Professor: …
+//   / Kelly: …
 // ---------------------------------------------------------------------------
+
 #let email-q(
-  id: "",
-  date: "",
   title: "",
-  to: none,
   prompt: [],
-  tasks: (),
   fidelity: "原文",
   source: none,
-  url: none,
-  note: none,
-  sample: none,
-  sample-source: none,
-  sample-title: "参考范文（本书编写，非官方）",
-  extra-sample: none,
-  extra-sample-source: none,
-  extra-sample-title: "参考范文（题库，非官方）",
+  icon: "envelope",
 ) = {
   block(breakable: false, width: 100%, below: 1.35em, {
-    q-header(id: id, date: date, title: title, fidelity: fidelity, icon: "envelope")
-    prompt-box({
-      if to != none {
-        block(below: 3pt, text(size: 0.7em, fill: mute)[To: #to])
-      }
+    q-header(title: title, fidelity: fidelity, icon: icon, source: source)
+    prompt-box(accent: if icon == "comments" { blue } else { navy }, {
       set text(font: en-font, size: 0.86em, lang: "en")
       prompt
-      if tasks.len() > 0 {
-        v(0.3em)
-        for t in tasks {
-          block(below: 1.5pt, text(size: 0.84em)[- #t])
-        }
-      }
     })
-    if note != none {
-      v(0.3em)
-      note-box(note)
-    }
-    if sample != none {
-      v(0.35em)
-      sample-box(sample, source: sample-source, title: sample-title)
-    }
-    if extra-sample != none {
-      v(0.35em)
-      sample-box(extra-sample, source: extra-sample-source, title: extra-sample-title)
-    }
-    source-line(source: source, url: url)
   })
 }
 
-// ---------------------------------------------------------------------------
-// 学术讨论题
-// ---------------------------------------------------------------------------
 #let disc-q(
-  id: "",
-  date: "",
   title: "",
-  professor: (name: "", text: []),
-  students: (),
+  prompt: [],
   fidelity: "原文",
   source: none,
-  url: none,
-  note: none,
-  sample: none,
-  sample-source: none,
-  sample-title: "参考范文（本书编写，非官方）",
-  extra-sample: none,
-  extra-sample-source: none,
-  extra-sample-title: "参考范文（题库，非官方）",
+  icon: "comments",
 ) = {
   block(breakable: false, width: 100%, below: 1.35em, {
-    q-header(id: id, date: date, title: title, fidelity: fidelity, icon: "comments")
-    prompt-box(accent: blue, {
+    q-header(title: title, fidelity: fidelity, icon: icon, source: source)
+    prompt-box(accent: if icon == "comments" { blue } else { navy }, {
       set text(font: en-font, size: 0.86em, lang: "en")
-      block(below: 5pt, {
-        text(weight: "bold", size: 0.84em, professor.name)
-        v(0.18em)
-        professor.text
-      })
-      for s in students {
-        block(below: 4pt, {
-          text(weight: "bold", size: 0.84em, s.name)
-          v(0.15em)
-          s.text
-        })
-      }
+      set terms(separator: [: ])
+      prompt
     })
-    if note != none {
-      v(0.3em)
-      note-box(note)
-    }
-    if sample != none {
-      v(0.35em)
-      sample-box(sample, source: sample-source, title: sample-title)
-    }
-    if extra-sample != none {
-      v(0.35em)
-      sample-box(extra-sample, source: extra-sample-source, title: extra-sample-title)
-    }
-    source-line(source: source, url: url)
   })
 }
 
