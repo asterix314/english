@@ -19,27 +19,19 @@
 )
 
 #sample[
-    Hi Daniel,
+  Hi Chris,
 
-    I'm sorry I missed today's biology lesson. I had a dentist appointment that could not be rescheduled, so I was not able to attend class. Could you possibly share your notes with me, especially the part on cell division? I also have a few questions about the diagrams, so if you have time, I would really appreciate a short explanation.
+  How are you doing? 
 
-    I can meet you in the library any afternoon this week, or we could talk online. I'm happy to return the favor by sharing my chemistry notes or helping you with the next lab report. Thank you so much for your help!
+  I had a really bad migraine yesterday and I missed the biology class because I had to pay a visit to the doctor -- yes, it was that bad. Such excruciating headache!
 
-    Best,
-    Lily
-  ]
+  Anyway, I know it's near the end of the semester and the professor must have covered a lot of ground in the class for the final exam -- she told us in her email. So I'm writing to ask if you could help me with the handout which the professor gave in the lesson. The PDF is 50 pages long, and I'm confused about which part is relevant to the final exam.
 
-#email-q(
-  title: "Missed Biology Lecture",
-  prompt: [
-    You are a student who missed an important lecture in your biology class. You need to catch up on the material and want to ask a classmate, Maria, for her notes and any key information you missed. You also want to thank her in advance for her help. Write an email to Maria. In your email, do the following:
+  We can meet anytime this week, at your place or mine. Your help would be much appreciated. A million thanks!
 
-    - Explain why you did not attend the lecture.
-    - Request her help and ask her if she has time available to help you catch up.
-    - Thank her in advance for her assistance.
-  ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育 2026-04-29 托福考情回忆]],
-)
+  Best,\
+  Rob
+]
 
 #email-q(
   title: "Low Grade on an Assignment",
@@ -53,6 +45,21 @@
   source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育 2026-04-29 托福考情回忆]],
 )
 
+#sample[
+  Dear Prof. Murry,
+
+  My name is Jeffry, one of the students in your electrodynamics class. 
+  
+  The grades of the final exam came out this morning and I was mortified to find out that I got 58 out of 100 points, failing the course. I am deeply ashamed, professor, for the lack of serious work that I should have put into this course. Moreover, this is my second failed course for the semester, and there is a good chance I will be expelled from MIT because of it.
+
+  Therefore I am writing to ask for your guidance, Prof. Murry, on how I can salvage the situation. Any suggestions would be appreciated. Admittedly, electrodynamics is not my favorite course, but I'm willing to put all I have to the study of it if there could be a second chance. May I ask if I could do anything to make up for the sorry grade that I have? This is very important to me. 
+
+  I'm looking forward to hearing from you.
+
+  Sincerely,\
+  Jeffry Lee
+]
+
 #email-q(
   title: "Unequal Contribution to a Group Project",
   prompt: [
@@ -65,20 +72,7 @@
   source: [#link("https://beijing.gedu.org/contents/9758/379654.html")[环球教育 2026-05-24 托福考情回忆]],
 )
 
-#sample[
-    Dear Dr. Smith,
-
-    I am writing to express my concern about the group project due in two weeks. Two members of our group have not attended our last two meetings or completed their assigned sections, while the rest of us have been working steadily.
-
-    I have completed the research summary and the outline, and I have also set up our shared document. I have tried to contact the two members several times and suggested a new schedule, but they have not responded. We do not have a clear agreement about deadlines, which has made it difficult to resolve the problem within the group.
-
-    Would it be possible for you to speak with us or to suggest how we should proceed? I want to make sure the project is completed on time.
-
-    Thank you,
-    Lily Chen
-  ]
-
-#sample(title: "参考范文（整理，非官方）", source: [#link("https://liuxue.koolearn.com/toefl/new/write/")[新东方在线托福题库]])[
+#sample(title: "范文", source: [#link("https://liuxue.koolearn.com/toefl/new/write/")[新东方在线托福题库]])[
     Dear Dr. Smith,
 
     I hope this email finds you well. I am writing to share the issue with the group project you recently assigned to us. Overall, the progress is acceptable, but two of the five group members are unwilling to complete their parts.
@@ -89,7 +83,7 @@
 
     I really need your help to solve this issue my group are facing. Thank you for your time, and I look forward to hearing from you soon.
 
-    Sincerely,
+    Sincerely,\
     Alfonso
   ]
 

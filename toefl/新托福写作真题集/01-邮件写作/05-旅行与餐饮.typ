@@ -27,7 +27,7 @@
 
     To improve the experience, I suggest having staff confirm orders before they are sent to the kitchen and checking on tables more regularly. It would also help to tell customers when the kitchen is busy. I hope these suggestions are useful, because I would like to return.
 
-    Sincerely,
+    Sincerely,\
     Lily Chen
   ]
 

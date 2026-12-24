@@ -58,7 +58,7 @@
   ]
 
 #disc-q(
-  title: "Financial Literacy: Courses vs. Hands-on Experience",
+  title: "Financial Theory vs. Experience",
   prompt: [
     / Dr. Gupta: Today, I'd like to discuss how young people develop financial literacy. On one hand, structured courses can provide a solid foundation in financial concepts and help individuals make more informed money-related decisions. On the other hand, some argue that true financial literacy is better acquired through real-world experience and personal practice. In your opinion, which approach plays a more important role in developing financial literacy: formal classroom instruction or hands-on experience? Why?
 

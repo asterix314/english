@@ -53,7 +53,7 @@ typst compile main.typ out/新托福写作练习册.pdf
 - 公开范例与官方练习示例
 - 自评流程、三稿练习法和每周练习计划
 
-讲解中使用了 Bookly 的 `tip-box`、`warning-box`、`important-box`、`info-box`、`question-box` 和 `custom-box`。
+两个概览以连贯的中文说明为主，只在评分档次、称呼方式、场景分类等需要对照查阅的地方保留表格，尽量少用彩色提示框。
 
 ## 重复检查
 

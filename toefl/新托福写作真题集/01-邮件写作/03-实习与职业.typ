@@ -18,8 +18,24 @@
   source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
 )
 
+#sample[
+  Dear Mr. Davis,
+
+  Thank you for considering my application for the summer internship. It means a lot to me.
+
+  Working in Frontier.ai has been my career goal ever since I enrolled in MIT, as you are a leading player in the super-intelligence industry. I'm sure I will learn a lot during the internship if I'm given the chance. What motivates me even more is the prospect to work alongside such luminaries in the field as Prof. Hinton and Dr. LeCun. So thank you again for moving my application process forward.
+
+  Attached are the documents that you mentioned in your previous email to complete the application: 
+  - my GPA report, 
+  - a recommendation letter from Prof. Rao (my mentor) and 
+  - a scanned copy of my social security card.
+
+  Best regards,\
+  Robert
+]
+
 #email-q(
-  title: "Internship Thank-you and Recommendation Letter",
+  title: "Internship Recommendation Letter",
   prompt: [
     You did an internship. Now you want to get a letter of recommendation from your boss at the internship. You contact your boss. In this email, you should:
 
@@ -39,7 +55,7 @@
 
     Thank you again for your guidance.
 
-    Sincerely,
+    Sincerely,\
     Lily Chen
   ]
 

@@ -27,7 +27,7 @@
 
     Could you please send me a replacement desk or give me a full refund? I can send photos of the damage and the order number if that helps. I would appreciate a prompt response.
 
-    Sincerely,
+    Sincerely,\
     Lily Chen
   ]
 

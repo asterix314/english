@@ -1,4 +1,3 @@
-#import "@preview/fontawesome:0.6.2": *
 // ============================================================================
 // main.typ —— 新托福写作练习册（2026 改革后真题合集）
 // 使用 Bookly 模板：https://typst.app/universe/package/bookly
@@ -6,6 +5,7 @@
 // ============================================================================
 
 #import "@preview/bookly:5.3.2": *
+#import "@preview/fontawesome:0.6.2": *
 #import "lib.typ": *
 
 #show: bookly.with(
@@ -15,8 +15,8 @@
   lang: "zh",
   fonts: (
     size: 10.5pt,
-    body: ("Libertinus Serif", "Source Han Serif SC"),
-    math: "New Computer Modern Math",
+    body: ("Noto Serif", "Source Han Serif SC"),
+    math: "Fira Math",
     raw: ("Fira Code", "LXGW WenKai Mono"),
   ),
   colors: (
@@ -29,12 +29,10 @@
     subtitle: "Write an Email · Write for an Academic Discussion",
     edition: datetime.today().display(),
     logo: image("images/huahua-logo.svg"),
-    cover: image("images/book-cover.svg", width: 80%),
+    cover: image("images/book-cover.svg", width: 75%),
     show-cover-author: false,
     copyright: "仅供练习使用 · 题目来自公开考情回忆",
-    version-usage: [
-      本书为练习资料，不是官方出版物。题目来自公开考情回忆，版权归原作者所有。
-    ],
+    version-usage: [],
   ),
   config-options: (
     open-right: false,
@@ -44,13 +42,13 @@
   ),
 )
 
-
 // 封面与标题页（bookly 在前置内容之前生成）不加水印，从正文样式起生效
 #set page(foreground: place(center + horizon, rotate(-30deg, {
   text(fill: red.transparentize(80%), weight: "bold", size: 72pt)[CONFIDENTIAL]
 })))
 
-#show table: set text(font: ("Fira Sans", "Source Han Sans SC"), size: 9.5pt, weight: "light")
+#show table: set text(font: ("Noto Sans", "Source Han Sans SC"), size: 9.5pt, weight: "light")
+
 
 // ---- 前置部分 ----
 #show: front-matter

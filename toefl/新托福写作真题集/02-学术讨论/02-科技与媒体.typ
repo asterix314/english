@@ -15,6 +15,12 @@
   source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 首考复盘]],
 )
 
+#sample[
+  Of the many issues that AI has raised, I'm most worried by unclear responsibility of mistakes. 
+  
+  This not to make light of other issues -- I share Student A and Student B's concerns over algorithmic bias and job displacement, too -- but AI-made mistakes highlighted by war-zone civilian   humanitarian crisis
+]
+
 #disc-q(
   title: "Personalized Services Based on User Data",
   prompt: [

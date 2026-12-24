@@ -17,11 +17,11 @@
   stroke: (x, y) => if y == 0 { none } else { 0.5pt + rule },
   fill: (x, y) => if y == 0 { navy } else if calc.odd(y) { wash } else { white },
   align: (left + horizon, left + horizon, left + horizon, left + horizon),
-  table.header(
-    th([题型]),
-    th([题量]),
-    th([#fa-icon("clock", solid: true, size: 0.9em)]),
-    th([要求]),
+  th(
+    [题型],
+    [题量],
+    [#fa-icon("clock", solid: true, size: 0.9em)],
+    [要求],
   ),
   [Build a Sentence], [约 10 题], [约 6 分钟], [把打乱的词块排成语法正确的句子；不在本书范围],
   [Write an Email], [1 题], [约 7 分钟], [按情境写一封完整邮件，完成题目列出的 3 个左右任务；无字数上限],

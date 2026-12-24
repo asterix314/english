@@ -19,7 +19,9 @@
 
 #let zh-font = ("Fira Sans", "Source Han Sans SC")
 #let en-font = ("Georgia", "Source Han Serif SC")
-#let handwriting-font = ("Bad Script", "LXGW WenKai")
+#let handwriting-font = ("Edu QLD Beginner", "LXGW WenKai")
+
+// #text(font: "Edu QLD Beginner")
 
 // ---------------------------------------------------------------------------
 // 小标签
@@ -37,17 +39,14 @@
     badge([#fa-icon("circle-check", solid: true, size: 0.95em) #h(0.2em) 考场原文], color: teal)
   } else if fidelity == "整理" {
     badge([#fa-icon("pen", solid: true, size: 0.95em) #h(0.2em) 回忆整理], color: amber)
-    } else {
-    badge([#fa-icon("language", solid: true, size: 0.95em) #h(0.2em) 中文回忆], color: crimson)
-  }
+  } 
 }
 
 // ---------------------------------------------------------------------------
-// 表头单元格（深色底、白字、水平垂直居中）
+// 
 // ---------------------------------------------------------------------------
-#let th(body) = {
-  set align(center + horizon)
-  text(fill: white, weight: "bold", body)
+#let th(..headers) = {
+  table.header(..headers.pos().map(h => align(center, strong(h))))
 }
 
 // ---------------------------------------------------------------------------
@@ -78,25 +77,25 @@
 // ---------------------------------------------------------------------------
 #let sample(body, source: none, title: "练习") = block(
   width: 100%,
-  fill: green.lighten(94%),
-  radius: 3pt,
-  stroke: (left: 2.4pt + green, rest: 0.5pt + rule),
+  // fill: green.lighten(94%),
+  // radius: 3pt,
+  stroke: (y: 0.5pt + rule),
   inset: (x: 10pt, y: 8pt),
-  breakable: false,
+  // breakable: false,
   below: 1.35em,
   {
     grid(
       columns: (1fr, auto),
       align: (left + horizon, right + horizon),
       column-gutter: 10pt,
-      text(size: 0.72em, weight: "bold", fill: green, {
+      text(weight: "bold", fill: green, {
         fa-icon("pen-to-square", solid: true, size: 0.95em)
         h(0.25em)
         title
       }),
       if source != none { source-inline(source) },
     )
-    set text(font: handwriting-font, size: 0.84em, lang: "en")
+    set text(font: handwriting-font, lang: "en")
     body
   },
 )

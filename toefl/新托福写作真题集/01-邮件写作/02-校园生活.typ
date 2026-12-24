@@ -18,20 +18,7 @@
   source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育 2026-06-27 托福考情回忆]],
 )
 
-#sample[
-    Dear Mr. Thompson,
-
-    I am writing to report several problems in the apartment I recently rented at 24 Oak Street. The kitchen tap has been leaking for a week, and the heating system often stops working at night. In addition, the bedroom window does not close properly, so cold air comes in.
-
-    These problems make it difficult for me to study. The dripping tap is noisy at night, and the cold room makes it hard to concentrate on my reading and assignments. I have tried to fix the window myself, but the problem is beyond what I can handle.
-
-    Could you please arrange for someone to repair the tap and the heating system this week? I would be happy to be at home any afternoon. Thank you for your help.
-
-    Sincerely,
-    Lily Chen
-  ]
-
-#sample(title: "参考范文（整理，非官方）", source: [#link("https://liuxue.koolearn.com/toefl/new/write/")[新东方在线托福题库]])[
+#sample(title: "范文", source: [#link("https://liuxue.koolearn.com/toefl/new/write/")[新东方在线托福题库]])[
     Dear Mr. Thompson,
 
     I hope this email finds you well. I am writing to inform you of two issues I have encountered in the apartment since moving in last week. The heating system in the living room is not working properly. Also, the bedroom window does not close fully, allowing cold air to enter at night.
@@ -40,21 +27,9 @@
 
     I would greatly appreciate it if you could arrange for a repair technician to address these issues as soon as possible. Thank you for your attention, and I look forward to hearing from you.
 
-    Sincerely,
+    Sincerely,\
     Alfonso
   ]
-
-#email-q(
-  title: "Heating System Malfunction",
-  prompt: [
-    You recently moved into a new apartment off campus and discovered that the heating system is not working properly. You need to contact the building maintenance manager, Mr. Smith, to report the issue. Write an email to Mr. Smith. In your email, do the following:
-
-    - Describe the issue with the heating system.
-    - Explain how the problem is affecting your daily life.
-    - Suggest a resolution for the problem.
-  ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育 2026-07-05 托福考情回忆]],
-)
 
 #email-q(
   title: "Dormitory Internet Problem",
@@ -68,6 +43,19 @@
   fidelity: "整理",
   source: [#link("https://toefl.zhan.com/rumen121900.html")[小站教育 2026-01-21 新托福全球首考解析]],
 )
+
+#sample[
+  Dear Mr. Brown,
+
+  I'm writing to report an issue with the Wi-Fi connection in my dorm (D203). The connection has been on-and-off for 3 days and even when it connects, the speed is extremely low (\~2kbps).
+
+  The bad Wi-Fi in our dorm has made the computers virtually useless, and as a result, 2 students (me included) have missed important emails from the professors. For the moment, we are forced to use our phones for school work, which is a bad substitute besides adding quickly to our living cost. As far as I know, the problem is not restricted to only Room D203.
+
+  Therefore could you or someone come down and check the modem in our room? I would appreciate it if you could give me a time so that I can be there to meet you. 
+
+  Thanks.\
+  Roberto
+]
 
 #email-q(
   title: "Printer Malfunction",
