@@ -2,9 +2,7 @@
 
 = #fa-icon("cart-shopping", solid: true) 购物与售后
 
-#lead[
-  这类邮件的收信人是客服或店主，核心是“说明问题 → 说明影响 → 提出诉求”。要提供足够的订单与商品细节（买了什么、什么时候到、哪里坏了），但不要写成情绪宣泄。提出解决方案时要具体：换货、退款、维修、补发零件，或改进建议。
-]
+这类邮件的收信人是客服或店主，核心是“说明问题 → 说明影响 → 提出诉求”。要提供足够的订单与商品细节（买了什么、什么时候到、哪里坏了），但不要写成情绪宣泄。提出解决方案时要具体：换货、退款、维修、补发零件，或改进建议。
 
 #email-q(
   title: "Damaged Furniture",
@@ -19,30 +17,17 @@
 )
 
 #sample[
-    Dear Ms. Brown,
+  Dear Ms. Brown,
 
-    I recently ordered a wooden desk from Home Comforts for my dorm room. When it arrived, I found that the top corner was cracked and the drawer was missing. The box itself was also badly dented.
+  I recently ordered a sofa-in-a-box from Home Comforts (order ID CPS-20348) and it arrived today. Upon inspection, I found that one corner of the box had been chipped during shipping. After it finished expanding, the bottom part of the sofa failed to expand fully, leaving it out of proportion to the top part.
 
-    I was very disappointed because I had been looking forward to using the desk for my studies, and I had waited two weeks for delivery. I had already moved my old desk out of my room, so I have nowhere to work now.
+  The fact is, my roommates and I had been looking forward to using the new sofa tonight, as the old sofa had been moved out already, knowing the new one would be delivered today. Now we've got nowhere to sit while playing video games or watching TV. I'm quite disappointed by this.
 
-    Could you please send me a replacement desk or give me a full refund? I can send photos of the damage and the order number if that helps. I would appreciate a prompt response.
+  Attached is the video I took of the chipped parts of the compressed box followed by its expansion, for your review. I would like a replacement as soon as possible, or at least a refund. A prompt reply would be appreciated.
 
-    Sincerely,\
-    Lily Chen
-  ]
-
-#email-q(
-  title: "Online Furniture Feedback",
-  prompt: [
-    You recently bought furniture online for your dorm. Overall you are satisfied, but some pieces have problems. Write an email to customer service. In your email, do the following:
-
-    - Describe what you like about the furniture.
-    - Explain the specific issues.
-    - Suggest possible solutions.
-  ],
-  fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379655.html")[环球教育 2026-05-16 托福考情回忆]],
-)
+  Thanks,\
+  Jimmy Yao
+]
 
 #email-q(
   title: "Kitchen Appliance Order",

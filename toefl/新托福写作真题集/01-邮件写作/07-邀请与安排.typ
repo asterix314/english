@@ -2,9 +2,7 @@
 
 = #fa-icon("calendar-check", solid: true) 邀请、约见与活动安排
 
-#lead[
-  这一类的收信人是朋友、同学或同事，语气可以轻松，但信息要完整：时间、地点、目的、对方需要做什么。邀请类邮件最好给出一个明确的选择（例如“周六上午或周日下午”），并提醒对方回复。
-]
+这一类的收信人是朋友、同学或同事，语气可以轻松，但信息要完整：时间、地点、目的、对方需要做什么。邀请类邮件最好给出一个明确的选择（例如“周六上午或周日下午”），并提醒对方回复。
 
 #email-q(
   title: "Weekend Walk Invitation",
@@ -19,19 +17,19 @@
 )
 
 #sample[
-    Hi Alex,
+  Hi Alex,
 
-    I recently found a beautiful park near campus called Willow Creek Park, and I think you would love it. It has a long shaded trail along a small lake, and there are benches where we can sit and watch birds. It is much quieter than the campus gym, so it is a great place to relax.
+  How are you doing lately? 
+  
+  Given that our debate on machine consciousness is still unresolved, why don't you join me for a walk in the park? I'm sure we'll have a heated discussion and a lot to learn from each other.
 
-    Would you like to go for a walk there this Saturday morning? We could meet at the bus stop at 9 a.m. and stay for about two hours. If Saturday does not work, Sunday afternoon is also fine.
+  I stumbled upon this park by accident. It's just a 10-minute bike ride from my university. There is a lot of greenery and winding trails with no shortage of comfortable benches in this beautiful park that covers a huge area. Because of its location, few people go there and so it's very quiet there, the perfect spot for philosophy enthusiasts like us.
 
-    You should wear comfortable shoes and bring a water bottle. Since the trail is mostly shaded, you may not need sunscreen, but a light jacket would be useful in case it gets windy.
+  We can easily spend the whole morning there. You can bring your notes, bottled water, and a picnic basket if you like. Meet me at the north gate of my university at 9 am next Sunday morning, and I'll take you there by bike. Please reply before Friday if you're interested.
 
-    Let me know if you can make it!
-
-    Best,
-    Lily
-  ]
+  Best,\
+  Chris
+]
 
 #email-q(
   title: "Group Project First Meeting",
