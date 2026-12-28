@@ -1,10 +1,17 @@
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 #import "../utils.typ": *
 
 
 #show: chapter.with(
   title: [小作文（Task 1）],
-  abstract: [小作文考的是读图与取舍：一张图摆在面前，谁的概况抓得准、谁的主次分得清、谁能把数字说成句子。四项标准里，Task Achievement 最容易失分，也最容易补——判断题型、写好概述、挑出值得写的特征，剩下的就是把趋势、比较和数字组织成一段流畅的英文。本章先分清七类图表各自的写法，再讲时间、结构、词汇与句式，最后给出五十篇分图型的范文与逐篇评注。],
+  abstract: [
+    #place(
+      top + left,
+      dy: -3em,
+      image("../images/task-1.svg", width: 40%))
+
+    小作文考的是读图与取舍：一张图摆在面前，谁的概况抓得准、谁的主次分得清、谁能把数字说成句子。四项标准里，Task Achievement 最容易失分，也最容易补——判断题型、写好概述、挑出值得写的特征，剩下的就是把趋势、比较和数字组织成一段流畅的英文。本章先分清七类图表各自的写法，再讲时间、结构、词汇与句式，最后给出五十篇分图型的范文与逐篇评注。
+  ],
 )
 
 #show heading.where(level: 4): set heading(numbering: none, outlined: false)

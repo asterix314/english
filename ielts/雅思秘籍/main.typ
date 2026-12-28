@@ -1,45 +1,31 @@
-#import "@preview/bookly:5.3.1": *
+#import "@preview/bookly:5.3.2": *
 #import "utils.typ": *
 
-#let config-colors = (
-  primary: rgb("#1d90d0"),
-  secondary: rgb("#dddddd").darken(15%)
-)
-
-#let version-usage = [
-  #set text(size: 0.75em)
-  最近更新：2026年12月9日
-]
+// #text(font: "Fira Math")
 
 #show: bookly.with(
   title: "雅思作文秘籍（草稿）",
   author: "张晨晖",
+  lang: "zh",
+  theme: orly, // classic, fancy, obook, orly, pretty
   fonts: (
-    size: 11pt,
-    body: ("Noto Serif", "Noto Serif SC"),
-    //  math: ("Fira Math", "LXGW WenKai"),
+    size: 10.5pt,
+    body: ("Noto Serif", "Source Han Serif SC"),
+    math: "Fira Math",
     raw: ("Fira Code", "LXGW WenKai Mono"),
   ),
-  // theme: custom,
-  // theme: classic,
-  // theme: fancy,
-  // theme: modern,
-  // theme: obook,
-  theme: orly,
-  // theme: pretty,
   // tufte: true,
-  lang: "zh",
   // colors: config-colors,
   title-page: book-title-page(
-    series: none, //"华华雅思系列",
+    series: "IELTS Writing · 2026",
     institution: "华华留美",
-    subtitle: "内功与招式",
-    edition: none, // "2026年11月9日更新",
-    logo: image("images/huahua.png"),
-    // cover: image("images/book-cover.jpg", width: 45%),
+    subtitle: "内功 · 招式 · 真题库",
+    edition: datetime.today().display(),
+    logo: image("images/huahua-logo.svg"),
+    cover: image("images/book-cover.svg", width: 60%),
     show-cover-author: false,
-    version-usage: version-usage,
-    copyright: "张晨晖" // "© 2024 Author Name. All rights reserved."
+    version-usage: "",
+    copyright: "供自学使用 · 题目来自公开考情回忆",
   ),
   config-options: (
     open-right: false,
@@ -51,14 +37,14 @@
   )
 )
 
-#set page(background: rotate(-24deg,
-  text(72pt, fill: color.red.lighten(80%))[
+#set page(foreground: rotate(-24deg,
+  text(72pt, fill: color.fuchsia.transparentize(85%))[
     *CONFIDENTIAL*
   ]
 ))
 
 #set figure(placement: auto)
-#show figure: set text(font: ("Noto Sans", "Noto Sans SC"), size: 10pt)
+#show figure: set text(font: ("Noto Sans", "Noto Sans SC"), size: 9.5pt, weight: "light")
 #show figure.where(kind: table): set block(breakable: true)
 #show figure.where(kind: image): set figure(supplement: [图])
 #show figure.where(kind: table): set figure(supplement: [表])
@@ -74,7 +60,9 @@
 
 // #include "front_matter/front_main.typ"
 
+
 #show: main-matter
+
 
 #tableofcontents
 
