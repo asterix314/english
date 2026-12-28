@@ -100,7 +100,7 @@ In today's plan, the old fountain at the center is replaced by a big, square ros
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/学校场地改建规划.svg"),
+  image("../../images/学校场地改建规划.svg", width: 100%),
   caption: [学校场地改建规划])<学校场地改建规划>
 
 #resp(src: "某考生")[
@@ -143,7 +143,7 @@ As the third building and a second car park will be built on the site of the ori
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/医院道路通达变化.svg"),
+  image("../../images/医院道路通达变化.svg", width: 100%),
   caption: [城市医院的变迁])<城市医院的变迁>
 
 #resp[
@@ -185,7 +185,7 @@ In 2010, a number of improvements were made to the road system. First, a new bus
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/机场改扩建布局.svg"),
+  image("../../images/机场改扩建布局.svg", width: 80%),
   caption: [机场规划])<机场规划>
 
 #resp[
@@ -269,7 +269,7 @@ Today, a new dock has been added next to the older two. Also, the castle is conv
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/农场今昔布局变化.svg"),
+  image("../../images/农场今昔布局变化.svg", width: 100%),
   caption: [农场的变迁])<农场的变迁>
 
 #resp[
