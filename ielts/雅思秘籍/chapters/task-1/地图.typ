@@ -227,7 +227,7 @@ In the departures hall, a new bag drop platform will be added where the old chec
   Summarise the information by selecting and reporting the main features, and make comparisons where relevant.]
 
 #figure(
-  image("../../images/港口今昔布局变化.svg"),
+  image("../../images/港口今昔布局变化.svg", width: 100%),
   caption: [海港的变迁])<海港的变迁>
 
 #resp[
