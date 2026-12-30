@@ -14,7 +14,7 @@
     - ask if he/she has time to help you with the materials covered in the lesson
     - express your thanks
   ],
-  source: [#link("https://mtoutiao.xdf.cn/toefl/202603/15135265.html")[新东方 2026-03-14 新托福考情回顾]],
+  source: [#link("https://mtoutiao.xdf.cn/toefl/202603/15135265.html")[新东方2026-03-14新托福考情回顾]],
 )
 
 #sample[
@@ -41,7 +41,7 @@
     - Ask your professor for suggestions or guidance.
     - Ask for ways that you can improve your grade or make up for this low grade.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育 2026-04-29 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育2026-04-29托福考情回忆]],
 )
 
 #sample[
@@ -68,7 +68,7 @@
     - Describe your specific contribution to the project.
     - Explain why you and the group have been unable to address this issue.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379654.html")[环球教育 2026-05-24 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379654.html")[环球教育2026-05-24托福考情回忆]],
 )
 
 #sample(title: "范文", source: [#link("https://liuxue.koolearn.com/toefl/new/write/")[新东方在线托福题库]])[
@@ -95,7 +95,7 @@
     - Suggest a time and place for the meeting.
     - Provide some suggestions for an effective study session.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育 2026-06-27 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育2026-06-27托福考情回忆]],
 )
 
 #email-q(
@@ -108,7 +108,7 @@
     - Explain what he should cover in the presentation.
   ],
   fidelity: "整理",
-  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 新托福首考复盘]],
+  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟2026-02-01新托福首考复盘]],
 )
 
 #email-q(
@@ -121,7 +121,7 @@
     - Request a meeting at a convenient time.
   ],
   fidelity: "整理",
-  source: [#link("https://mtoutiao.xdf.cn/toefl/202604/15147322.html")[新东方 2026-03-29 新托福考情回顾]],
+  source: [#link("https://mtoutiao.xdf.cn/toefl/202604/15147322.html")[新东方2026-03-29新托福考情回顾]],
 )
 
 #email-q(
@@ -134,7 +134,7 @@
     - Inquire about the costs and turnaround time for printing.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379651.html")[环球教育 2026-04-11 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379651.html")[环球教育2026-04-11托福考情回忆]],
 )
 
 #email-q(
@@ -146,7 +146,7 @@
     - ask for further reading recommendations
     - request a short meeting (first meeting) to discuss your ideas
   ],
-  source: [#link("https://mp.weixin.qq.com/s?__biz=MzU3Njg3NTY5Mg==&mid=2247498435&idx=1&sn=c4f32406829063eb99f39aa66f80a705")[微信公众号 2026-04-11 B 卷托福邮件真题]],
+  source: [#link("https://mp.weixin.qq.com/s?__biz=MzU3Njg3NTY5Mg==&mid=2247498435&idx=1&sn=c4f32406829063eb99f39aa66f80a705")[微信公众号2026-04-11 B卷托福邮件真题]],
 )
 
 #email-q(
@@ -158,7 +158,7 @@
     - Mention what you found most helpful about the course.
     - Suggest what aspect of the course could be improved and how.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -170,7 +170,7 @@
     - Ask for her notes and explain why you need them.
     - Suggest what you could do for her in return.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -182,7 +182,7 @@
     - Describe why maintaining good health is important, and explain how his current state could negatively impact his schoolwork.
     - Suggest what he could do to adjust his state and improve his well-being.
   ],
-  source: [#link("https://sz.xhd.cn/m//toefl/xwdt/964363.html")[新航道 2026-02-01 新托福首考真题回顾]],
+  source: [#link("https://sz.xhd.cn/m//toefl/xwdt/964363.html")[新航道2026-02-01新托福首考真题回顾]],
 )
 
 #email-q(
@@ -195,7 +195,7 @@
     - Request a change to a different lab session.
   ],
   fidelity: "整理",
-  source: [#link("https://m.sohu.com/a/1080914149_100292709")[搜狐 2026-09-23 新托福复盘]],
+  source: [#link("https://m.sohu.com/a/1080914149_100292709")[搜狐2026-09-23新托福复盘]],
 )
 
 #email-q(
@@ -207,5 +207,5 @@
     - Offer some suggestions for improving the visit in the future.
   ],
   fidelity: "整理",
-  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 新托福首考复盘]],
+  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟2026-02-01新托福首考复盘]],
 )

@@ -12,7 +12,7 @@
     / Student B: Multitasking makes it hard to focus. When I try to do several things at once, I make more mistakes and feel more stressed.
   ],
   fidelity: "整理",
-  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 首考复盘]],
+  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟2026-02-01首考复盘]],
 )
 
 #disc-q(
@@ -25,7 +25,7 @@
     / Student B: Hiring local people is better because they understand the community and are more likely to stay. It also supports the local economy.
   ],
   fidelity: "整理",
-  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 首考复盘]],
+  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟2026-02-01首考复盘]],
 )
 
 #disc-q(
@@ -38,7 +38,7 @@
     / Student B: Collaborative leadership is better because team members feel valued and are more committed to the decisions they help make. It also brings more ideas.
   ],
   fidelity: "整理",
-  source: [#link("https://mtoutiao.xdf.cn/toefl/202604/15147322.html")[新东方 2026-03-29 托福考情回顾]],
+  source: [#link("https://mtoutiao.xdf.cn/toefl/202604/15147322.html")[新东方2026-03-29托福考情回顾]],
 )
 
 #disc-q(
@@ -50,7 +50,7 @@
 
     / Student B: Honestly, I think it's very difficult. When you have a demanding job, you're often exhausted after work. Many people end up sacrificing social activities just to catch up on sleep. Companies need to promote better work-life balance instead of putting all the responsibility on employees.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24托福考情回忆]],
 )
 
 #disc-q(
@@ -62,7 +62,7 @@
 
     / Claire: I believe remote work can have a negative impact because employees may feel isolated from their coworkers. Online meetings cannot fully replace face-to-face communication, especially when teams need to solve problems together. Over time, weaker relationships may reduce collaboration and make employees feel less connected.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育 2026-06-27 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育2026-06-27托福考情回忆]],
 )
 
 #sample[
@@ -78,5 +78,5 @@
 
     / Andrew: I believe that technical skills are more critical for professional success. All jobs require technical skills in at least some ways. For example, knowing how to use statistics to analyze data and guide decision-making is usually more important than having emotional intelligence.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379775.html")[环球教育 2026-07-04 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379775.html")[环球教育2026-07-04托福考情回忆]],
 )

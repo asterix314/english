@@ -12,8 +12,19 @@
     / Paul: I think project-based learning is better because students actually do things and learn how to solve problems. They remember more when they apply what they learn.
   ],
   fidelity: "整理",
-  source: [#link("https://mtoutiao.xdf.cn/toefl/202603/15135265.html")[新东方 2026-03-14 考情]],
+  source: [#link("https://mtoutiao.xdf.cn/toefl/202603/15135265.html")[新东方2026-03-14考情]],
 )
+
+#sample[
+  I believe both approaches are valid depending on the subject matter.
+
+  Some subjects such as math and science lend themselves well to a lecture-oriented approach. Students need to have a firm grasp of the theory before they can apply it with confidence. As is explained by Kelly, lecturing is indispensable in this regard.
+
+  On the other hand, subjects that require a great deal of practice such as language learning are more suited to a project-based, hands-on methodology. In this case, pedagogy must give way to the student's own trials and errors, and Paul's point about learning by doing is key.
+
+  I think the real question is how we can best combine these two approaches in any given subject.
+]
+
 
 #disc-q(
   title: "Assessing Students: Projects vs. Traditional Exams",
@@ -25,7 +36,7 @@
     / Paul: In my opinion, traditional exams and standardized tests are still the best way to assess student performance. They provide a consistent and objective measure of what students have learned and allow for easy comparison across different groups of students.
   ],
   fidelity: "整理",
-  source: [2026-01-24 新托福考情汇总],
+  source: [2026-01-24新托福考情汇总],
 )
 
 #disc-q(
@@ -38,7 +49,7 @@
     / Paul: In my opinion, excessive use of technology in the classroom can be harmful. It can distract students from their studies and reduce face-to-face interactions with teachers and peers. A balance approach is necessary to ensure that technology enhances, rather than hinders learning.
   ],
   fidelity: "整理",
-  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 首考复盘]],
+  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟2026-02-01首考复盘]],
 )
 
 #disc-q(
@@ -50,7 +61,7 @@
 
     / Kelly: I believe universities need to be more flexible. Society is evolving at a rapid pace, and schools cannot afford to stay the same. Colleges need to establish a teaching system that can respond to market demands in a timely manner. This would help students acquire the skills that employers actually need and better adapt to the future work environment.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24托福考情回忆]],
 )
 
 #sample[
@@ -66,7 +77,7 @@
 
     / Andrew: While courses are useful, I think hands-on experience matters more. Managing your own income, paying bills, and learning from actual financial setbacks teach lessons that textbooks simply cannot replicate.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24托福考情回忆]],
 )
 
 #disc-q(
@@ -79,5 +90,5 @@
     / Student B: Lectures are more efficient. A teacher can explain complex ideas clearly and cover more material, while discussions can be slow and unfocused.
   ],
   fidelity: "整理",
-  source: [2026-09-23 新托福考情],
+  source: [2026-09-23新托福考情],
 )

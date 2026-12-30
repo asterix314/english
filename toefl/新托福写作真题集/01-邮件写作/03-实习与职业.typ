@@ -13,7 +13,7 @@
     - Explain what interests you most about the job for which you are applying.
     - List the additional documents and information you are sending.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #sample[
@@ -41,7 +41,7 @@
     - Explain why these things that you learned are important for your future career.
     - Ask him for a letter of recommendation.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育 2026-04-29 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育2026-04-29托福考情回忆]],
 )
 
 #sample[
@@ -67,7 +67,7 @@
     - Express your appreciation for the organizer's deep understanding of the field.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379652.html")[环球教育 2026-04-18 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379652.html")[环球教育2026-04-18托福考情回忆]],
 )
 
 #email-q(
@@ -79,7 +79,7 @@
     - Describe the problems you found with the workshop organization.
     - Suggest ways to avoid these issues in future events.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -91,7 +91,7 @@
     - Request additional information about one of the topics he discussed.
     - Express your appreciation for his time and insight.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -103,7 +103,7 @@
     - Ask for details about the seminar, such as the schedule, content, and registration process.
     - Ask if there are any specific requirements or materials needed to attend the seminar.
   ],
-  source: [#link("http://sh.yuloo.com/waiyu/xdfgj/news/386650.shtml")[育路 2026-09-13 新托福考情回顾]],
+  source: [#link("http://sh.yuloo.com/waiyu/xdfgj/news/386650.shtml")[育路2026-09-13新托福考情回顾]],
 )
 
 #email-q(
@@ -115,7 +115,7 @@
     - Ask for additional resources on communication skills.
     - Express your appreciation for her insights.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -128,5 +128,5 @@
     - Suggest how the presentation could be improved.
   ],
   fidelity: "整理",
-  source: [#link("https://sz.xhd.cn/m//toefl/xwdt/964974.html")[新航道苏州 2026-03-08 托福考情]],
+  source: [#link("https://sz.xhd.cn/m//toefl/xwdt/964974.html")[新航道苏州2026-03-08托福考情]],
 )

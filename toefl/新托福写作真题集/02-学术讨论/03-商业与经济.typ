@@ -11,11 +11,15 @@
 
     / Andrew: Increasing the minimum wage can lead to job losses and higher costs for businesses. Employers may cut jobs or reduce hours to offset the increased wages, which can negatively impact workers and the economy. The economy works best when prices and wages are determined by supply and demand, not by laws. So on the whole, minimum wage laws do more harm than good.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育 2026-07-05 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育2026-07-05托福考情回忆]],
 )
 
 #sample[
-    I believe minimum wage laws are good for the economy overall, although I understand Andrew's concern about small businesses. A minimum wage ensures that people who work full-time can afford basic necessities such as food, rent, and medicine. Without it, some employers would pay workers as little as possible, and those workers would need government assistance to survive. That shifts the cost to taxpayers. A higher wage also means workers have more money to spend at local businesses, which can support the economy. However, I agree that increases should be gradual and should consider the size of the business. Governments can give small businesses tax relief or training support to help them adjust. In this way, minimum wage laws can protect workers without causing the widespread job losses Andrew fears.
+    While I understand Andrew's concern about job loss and costs for business, I still agree with Claire that minimum wage laws are good for the economy overall.
+
+    The notion of a minimum wage does not come out of a vacuum. A purely supply-and-demand based economy tends to result in an extreme form of wealth disparity, a hotbed for abject poverty and even social upheaval. So in the end, both workers and businesses are much worse off.
+
+    On the other hand, the economic inefficiency that Andrew attributes to minimum wages could be alleviated by tax relief or other forms of subsidies that the government can channel to small- or medium-sized businesses. This in fact is what governments should do: balancing economic vitality with equitable distribution.
   ]
 
 #disc-q(
@@ -27,11 +31,15 @@
 
     / Andrew: In my opinion, too much government intervention can hinder economic growth and innovation. Businesses need the freedom to operate without excessive regulations, which can be costly and create inefficiencies. The economy would benefit more from government with a limited role.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379655.html")[环球教育 2026-05-16 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379655.html")[环球教育2026-05-16托福考情回忆]],
 )
 
-#sample(title: "参考范文（整理，非官方）", source: [#link("https://liuxue.koolearn.com/toefl/new/write/")[新东方在线托福题库]])[
-    From my perspective, moderate government intervention is the most effective role for governments in the economy. While Andrew correctly points out that excessive regulations can hinder innovation, I argue that completely unregulated markets often lead to exploitation and instability. As Claire emphasizes, government oversight is essential for maintaining economic stability and protecting consumers. Without basic rules, businesses may engage in harmful practices, such as false advertising or monopolies, that undermine fair competition and public welfare. These regulations do not strangle innovation; instead, they create a level playing field where ethical businesses can thrive. A balanced intervention strategy ensures sustainable growth. It sets clear standards to prevent crises while allowing industries the flexibility to adapt. Therefore, moderate government intervention is the most effective role for governments in the economy.
+#sample(title: "参考范文", source: [#link("https://liuxue.koolearn.com/toefl/new/write/")[新东方在线托福题库]])[
+    From my perspective, moderate government intervention is the most effective role for governments in the economy. 
+    
+    While Andrew correctly points out that excessive regulations can hinder innovation, I argue that completely unregulated markets often lead to exploitation and instability. As Claire emphasizes, government oversight is essential for maintaining economic stability and protecting consumers. Without basic rules, businesses may engage in harmful practices, such as false advertising or monopolies, that undermine fair competition and public welfare. 
+    
+    These regulations do not strangle innovation; instead, they create a level playing field where ethical businesses can thrive. A balanced intervention strategy ensures sustainable growth. It sets clear standards to prevent crises while allowing industries the flexibility to adapt. Therefore, moderate government intervention is the most effective role for governments in the economy.
   ]
 
 #disc-q(
@@ -43,10 +51,10 @@
 
     / Andrew: In my opinion, certain information should be kept confidential to protect competitive advantages. While transparency is important, businesses need to safeguard proprietary information and strategic plans to stay competitive. Complete transparency could potentially harm a company's position in the market.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379775.html")[小站教育 2026-01-21 首考解析]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379775.html")[小站教育2026-01-21首考解析]],
 )
 
-#sample(title: "参考范文（整理，非官方）", source: [#link("https://liuxue.koolearn.com/toefl/new/write/")[新东方在线托福题库]])[
+#sample(title: "参考范文", source: [#link("https://liuxue.koolearn.com/toefl/new/write/")[新东方在线托福题库]])[
     I agree with the proposal that corporate transparency is essential, but it must be balanced with the protection of sensitive business information. On the one hand, transparency builds trust with consumers and stakeholders, as Claire noted. When companies are open about their ethical practices and operations, they foster stronger customer loyalty and long-term success. This trust is a valuable asset that differentiates businesses in the market. On the other hand, Paul's concern about competitive advantages is valid. Proprietary information, such as strategic plans or trade secrets, must remain confidential to safeguard a company's position. Complete transparency could expose these assets to competitors, leading to lost advantages. That is to say, selective transparency is the best choice. Businesses should share values, sustainability efforts, and financial health to build trust, while keeping core strategic information confidential. Companies can gain transparency benefits without compromising competitiveness through this balance.
   ]
 
@@ -60,7 +68,7 @@
     / Andrew: In my opinion, while personalization is important, it's not the only factor in building brand loyalty. Other aspects like customer service, product quality, and pricing also play a significant role. A balanced approach is needed to maintain strong brand loyalty.
   ],
   fidelity: "整理",
-  source: [小站教育 2026-01-21 首考解析],
+  source: [小站教育2026-01-21首考解析],
 )
 
 #disc-q(
@@ -72,7 +80,7 @@
 
     / Kelly: I believe adapting to trends is more effective. Customer interests change quickly, so companies need to update their image to stay attractive and competitive. For instance, brands that modernize their design and advertising can appeal to younger consumers and avoid looking outdated in a fast-changing market.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379775.html")[新航道 2026-03-08 考情]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379775.html")[新航道2026-03-08考情]],
 )
 
 #disc-q(
@@ -84,7 +92,7 @@
 
     / Student B: I think relying too much on customer feedback can limit creativity. Customers don't always know what new technologies or designs are possible. Companies like Apple succeeded by creating products people didn't even know they needed. Innovation requires vision, not just surveys.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24托福考情回忆]],
 )
 
 #disc-q(
@@ -97,7 +105,7 @@
     / Student B: Expanding internationally offers more growth. New markets can bring more customers and revenue, and competition abroad can make the company stronger.
   ],
   fidelity: "整理",
-  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 首考复盘]],
+  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟2026-02-01首考复盘]],
 )
 
 #disc-q(
@@ -109,7 +117,7 @@
 
     / Claire: Profit should come first in business decisions, especially in cases when the business is new and needs to grow. Companies need to be financially healthy to continue operating and providing jobs. Ethical practices are important, but they should not compromise a company's ability to be profitable.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379775.html")[环球教育 2026-07-04 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379775.html")[环球教育2026-07-04托福考情回忆]],
 )
 
 #disc-q(
@@ -121,7 +129,7 @@
 
     / Kelly: I think that globalization tends to have a negative impact on local economies. It can hurt local businesses and lead to job losses as companies outsource production to countries where labor costs are lower. My parents own a store and have difficulty competing with global delivery services.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育 2026-06-27 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育2026-06-27托福考情回忆]],
 )
 
 #disc-q(
@@ -133,5 +141,5 @@
 
     / Claire: I believe advertisements mainly manipulate consumer choices. They often create unrealistic expectations and encourage materialism, leading people to buy things they don't need and fostering a culture of overconsumption.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育 2026-06-27 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育2026-06-27托福考情回忆]],
 )

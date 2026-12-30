@@ -13,7 +13,7 @@
     - Explain why you are disappointed with the situation.
     - Request a replacement or a refund for the damaged item.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育 2026-07-05 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育2026-07-05托福考情回忆]],
 )
 
 #sample[
@@ -38,7 +38,7 @@
     - Explain why this issue is problematic for you.
     - Request a replacement or repair for the appliance.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -50,7 +50,7 @@
     - Suggest a solution for the problem.
     - Provide feedback on your online shopping experience.
   ],
-  source: [#link("https://m.sohu.com/a/1080914149_100292709")[搜狐 2026-09-23 新托福复盘]],
+  source: [#link("https://m.sohu.com/a/1080914149_100292709")[搜狐2026-09-23新托福复盘]],
 )
 
 #email-q(
@@ -62,7 +62,7 @@
     - Suggest a solution.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379651.html")[环球教育 2026-04-11 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379651.html")[环球教育2026-04-11托福考情回忆]],
 )
 
 #email-q(
@@ -75,7 +75,7 @@
     - Suggest a solution.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育 2026-07-05 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育2026-07-05托福考情回忆]],
 )
 
 #email-q(
@@ -88,5 +88,5 @@
     - Request an exchange for a new pair or another suitable solution.
   ],
   fidelity: "整理",
-  source: [#link("http://mp.weixin.qq.com/s?__biz=MjM5NjMyNTY2Mg==&mid=2656288810&idx=1&sn=904d6c085707d88663d5fb33cb08bbd3")[微信公众号 2026-03-14 托福考试回顾与完整 6 套写作分析]],
+  source: [#link("http://mp.weixin.qq.com/s?__biz=MjM5NjMyNTY2Mg==&mid=2656288810&idx=1&sn=904d6c085707d88663d5fb33cb08bbd3")[微信公众号2026-03-14托福考试回顾与完整6套写作分析]],
 )

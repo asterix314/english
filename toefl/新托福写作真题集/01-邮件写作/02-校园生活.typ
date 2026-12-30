@@ -2,7 +2,7 @@
 
 = #fa-icon("building", solid: true) 校园生活与住宿
 
-这一类的收信人通常是房东、宿管、维修人员、IT 部门或场馆管理员。写作重点是：把问题说具体（什么坏了、什么时候开始、影响什么），再提出一个可执行的请求。语气要礼貌，但不必过度道歉。
+这一类的收信人通常是房东、宿管、维修人员、IT部门或场馆管理员。写作重点是：把问题说具体（什么坏了、什么时候开始、影响什么），再提出一个可执行的请求。语气要礼貌，但不必过度道歉。
 
 #email-q(
   title: "Apartment Issues",
@@ -13,7 +13,7 @@
     - Explain how these conditions negatively affect your studies.
     - Request that he make arrangements to address these issues soon.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育 2026-06-27 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育2026-06-27托福考情回忆]],
 )
 
 #sample(title: "范文", source: [#link("https://liuxue.koolearn.com/toefl/new/write/")[新东方在线托福题库]])[
@@ -39,7 +39,7 @@
     - Suggest a solution or request a repair.
   ],
   fidelity: "整理",
-  source: [#link("https://toefl.zhan.com/rumen121900.html")[小站教育 2026-01-21 新托福全球首考解析]],
+  source: [#link("https://toefl.zhan.com/rumen121900.html")[小站教育2026-01-21新托福全球首考解析]],
 )
 
 #sample[
@@ -64,7 +64,7 @@
     - Explain how these issues are affecting your work.
     - Suggest a possible solution to the problem.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -76,7 +76,7 @@
     - Describe the back pain you are experiencing.
     - Ask for advice on how to modify your practice to prevent discomfort.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -89,7 +89,7 @@
     - Suggest alternative times that would work better for you and possibly other participants.
   ],
   fidelity: "整理",
-  source: [#link("https://sz.xhd.cn/m//toefl/xwdt/964974.html")[新航道苏州 2026-03-08 托福考情]],
+  source: [#link("https://sz.xhd.cn/m//toefl/xwdt/964974.html")[新航道苏州2026-03-08托福考情]],
 )
 
 #email-q(
@@ -101,5 +101,5 @@
     - explain what your coat looks like
     - suggest a solution
   ],
-  source: [#link("https://mtoutiao.xdf.cn/toefl/202603/15135265.html")[新东方 2026-03-14 新托福考情回顾]],
+  source: [#link("https://mtoutiao.xdf.cn/toefl/202603/15135265.html")[新东方2026-03-14新托福考情回顾]],
 )

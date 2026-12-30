@@ -2,9 +2,7 @@
 
 = #fa-icon("users", solid: true) 社区、活动与课程
 
-#lead[
-  这一类的场景包括公园反馈、社区中心咨询、慈善活动、烹饪课和志愿服务。写作时要区分收信人：给管理者写建议要具体、可行；给组织者写感谢要写出真实收获；给朋友或成员写邀请要轻松、明确。
-]
+这一类的场景包括公园反馈、社区中心咨询、慈善活动、烹饪课和志愿服务。写作时要区分收信人：给管理者写建议要具体、可行；给组织者写感谢要写出真实收获；给朋友或成员写邀请要轻松、明确。
 
 #email-q(
   title: "Park Feedback",
@@ -15,7 +13,7 @@
     - Point out specific problems you observed, such as litter and a lack of drinking water facilities.
     - Provide concrete suggestions for how these issues could be addressed.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-06-27 考情]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-06-27考情]],
 )
 
 #sample[
@@ -40,7 +38,7 @@
     - Ask about the total price for renting the venue.
     - Inquire whether the venue can provide the facilities you need.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 考情]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24考情]],
 )
 
 #email-q(
@@ -52,7 +50,7 @@
     - Ask for her advice on how to further improve your cooking skills and request recommendations for learning resources.
     - Express your gratitude to her.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 考情]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24考情]],
 )
 
 #sample[
@@ -77,7 +75,7 @@
     - Describe the issues that occurred during the event.
     - Suggest how these issues could be resolved in future events.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -89,7 +87,7 @@
     - Explain how what you learned in the workshop can be applied to future events in your local club.
     - Request a meeting to discuss further.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379775.html")[环球教育 2026-07-04 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379775.html")[环球教育2026-07-04托福考情回忆]],
 )
 
 #email-q(
@@ -101,7 +99,7 @@
     - Identify a recreational activity that the community should add to its current offerings.
     - Explain why adding this activity would benefit community members.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -114,7 +112,7 @@
     - Ask for additional tips on portrait photography.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379651.html")[环球教育 2026-04-11 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379651.html")[环球教育2026-04-11托福考情回忆]],
 )
 
 #email-q(
@@ -127,7 +125,7 @@
     - Offer to help organize and implement the activities.
   ],
   fidelity: "整理",
-  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 新托福首考复盘]],
+  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟2026-02-01新托福首考复盘]],
 )
 
 #email-q(
@@ -140,5 +138,5 @@
     - Suggest a time to meet and discuss the plans in more detail.
   ],
   fidelity: "整理",
-  source: [#link("https://toefl.zhan.com/rumen121900.html")[小站教育 2026-01-21 新托福全球首考解析]],
+  source: [#link("https://toefl.zhan.com/rumen121900.html")[小站教育2026-01-21新托福全球首考解析]],
 )

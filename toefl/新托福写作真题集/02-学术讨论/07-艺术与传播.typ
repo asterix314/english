@@ -12,7 +12,7 @@
     / Student B: Temporary art is better because it allows the city to show new ideas and give more artists opportunities. It also keeps the city's cultural scene fresh and exciting.
   ],
   fidelity: "整理",
-  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 首考复盘]],
+  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟2026-02-01首考复盘]],
 )
 
 #disc-q(
@@ -25,7 +25,7 @@
     / Student B: Advertising is mostly negative because it creates artificial needs and encourages people to buy things they do not need. It can also present misleading information.
   ],
   fidelity: "整理",
-  source: [#link("https://mtoutiao.xdf.cn/toefl/202604/15147322.html")[新东方 2026-03-29 托福考情回顾]],
+  source: [#link("https://mtoutiao.xdf.cn/toefl/202604/15147322.html")[新东方2026-03-29托福考情回顾]],
 )
 
 #disc-q(
@@ -37,7 +37,7 @@
 
     / Andrew: While literature has some impact, other forms of media like television and social media are more influential in shaping societal values today. These platforms reach a broader audience and can quickly spread ideas and trends. Most people prefer these newer forms of media because they are less challenging than literary works are.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育 2026-04-29 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育2026-04-29托福考情回忆]],
 )
 
 #disc-q(
@@ -49,7 +49,7 @@
 
     / Paul: Factual, straightforward communication is more effective. Clear and concise information ensures that the audience understands the message without any ambiguity. While stories can be engaging, they may sometimes distract from the main points. Successful communication is determined more by its ability to convey a message than it is to entertain an audience.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育 2026-07-05 考情]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育2026-07-05考情]],
 )
 
 #sample[
@@ -65,5 +65,5 @@
 
     / Paul: I think people like Claire overestimate the impact that the arts have on society. Obviously, the arts can provide a sense of joy and relaxation, offering an escape from the stresses of everyday life. But there are many disciplines and fields that play a much more vital role in promoting communication and growth, such as journalism and psychology.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 考情]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24考情]],
 )

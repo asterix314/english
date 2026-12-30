@@ -41,7 +41,11 @@
     badge([#fa-icon("circle-check", solid: true, size: 0.95em) #h(0.2em) 考场原文], color: teal)
   } else if fidelity == "整理" {
     badge([#fa-icon("pen", solid: true, size: 0.95em) #h(0.2em) 回忆整理], color: amber)
-  } 
+  } else if fidelity == "官方" {
+    badge([#fa-icon("landmark", solid: true, size: 0.95em) #h(0.2em) 官方样题], color: navy)
+  } else if fidelity == "模拟" {
+    badge([#fa-icon("book", solid: true, size: 0.95em) #h(0.2em) 模拟题], color: blue)
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -163,6 +167,61 @@
     })
   })
 }
+
+// ---------------------------------------------------------------------------
+// 造句题（Build a Sentence）
+//   title: 上一位说话人的句子（题干语境）
+//   pattern: 待补回应句，用下划线表示空格、保留预填词
+//   bank: 词块列表（可含干扰词块）
+// ---------------------------------------------------------------------------
+#let bs-blank() = box(width: 1.9em, stroke: (bottom: 0.5pt + ink), baseline: 0.1em)
+#let bs-q(
+  title: "",
+  pattern: [],
+  bank: (),
+  fidelity: "模拟",
+  source: none,
+) = {
+  block(breakable: false, width: 100%, below: 0.15em, {
+    q-header(title: title, fidelity: fidelity, icon: "puzzle-piece", icon-color: ink, source: source)
+    prompt-box(accent: teal, {
+      set text(font: en-font, size: 0.86em, lang: "en")
+      text(fill: mute, size: 0.82em)[回应：]
+      h(0.3em)
+      pattern
+      v(0.35em)
+      text(font: zh-font, size: 0.78em, fill: mute, lang: "zh")[词块：]
+      h(0.3em)
+      bank.join(" / ")
+    })
+  })
+}
+
+#let bs-answer(answer: "", cn: "", note: "") = block(
+  width: 100%,
+  stroke: (y: 0.5pt + rule),
+  inset: (x: 10pt, y: 8pt),
+  breakable: false,
+  below: 1.15em,
+  {
+    text(weight: "bold", fill: green, size: 0.9em, {
+      fa-icon("pen-to-square", solid: true, size: 0.95em)
+      h(0.25em)
+      [参考答案]
+    })
+    v(0.25em)
+    set text(font: en-font, size: 0.86em, lang: "en")
+    answer
+    if cn != "" {
+      v(0.2em)
+      text(font: zh-font, size: 0.78em, fill: mute, lang: "zh", cn)
+    }
+    if note != "" {
+      v(0.2em)
+      text(font: zh-font, size: 0.78em, fill: slate, lang: "zh", [*要点：*] + note)
+    }
+  },
+)
 
 // ---------------------------------------------------------------------------
 // 章节导语

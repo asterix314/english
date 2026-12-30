@@ -11,7 +11,7 @@
 
     / Andrew: Technical skills are essential in combating climate change. They provide tangible solutions to environmental issues. Education should prioritize teaching these skills, as they directly address and solve problems like renewable energy development and waste reduction. A practical approach like this can ensure a better future for all.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24托福考情回忆]],
 )
 
 #disc-q(
@@ -23,7 +23,7 @@
 
     / Paul: Ecologically-friendly agriculture is better for the environment because farmland covers much larger areas than parks and wildlife preserves. When farmers reduce harmful pesticides and plant trees along field borders, they create wildlife habitats and cleaner water systems. These farming practices also allow continued food production while protecting the environment, which is more realistic than converting all land to wilderness areas.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育 2026-07-05 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育2026-07-05托福考情回忆]],
 )
 
 #disc-q(
@@ -36,7 +36,7 @@
     / Student B: Consumers should be responsible because companies only produce what people buy. If consumers stopped buying fast fashion, companies would change.
   ],
   fidelity: "整理",
-  source: [#link("https://mtoutiao.xdf.cn/toefl/202604/15147322.html")[新东方 2026-03-29 托福考情回顾]],
+  source: [#link("https://mtoutiao.xdf.cn/toefl/202604/15147322.html")[新东方2026-03-29托福考情回顾]],
 )
 
 #disc-q(
@@ -49,7 +49,7 @@
     / Student B: Social well-being should come first because people need healthcare, education, and jobs now. Environmental protection is important, but it should not come at the cost of people's basic needs.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379652.html")[环球教育 2026-04-18 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379652.html")[环球教育2026-04-18托福考情回忆]],
 )
 
 #disc-q(
@@ -61,7 +61,7 @@
 
     / Paul: I believe improving recycling is the better solution because plastic is still useful in many industries. A ban might be difficult for businesses and consumers to follow. If cities invest in better sorting technology and public education, more plastic can be reused instead of becoming pollution.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育 2026-06-27 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育2026-06-27托福考情回忆]],
 )
 
 #disc-q(
@@ -73,7 +73,7 @@
 
     / Andrew: Individuals should lead on environmental protection because we can drive cultural change. By making green lifestyle choices—reducing energy, taking public transit, minimizing waste—we set an example and normalize sustainability. And by purchasing eco-products and ethical companies, everyday consumer decisions incentivize businesses to follow suit.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育 2026-07-05 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育2026-07-05托福考情回忆]],
 )
 
 #disc-q(
@@ -85,7 +85,7 @@
 
     / Kelly: Policy reform and corporate accountability are more effective for addressing climate change at scale. Governments can enforce emissions limits, invest in renewable energy, and regulate industries. Corporations control vast resources and supply chains, so their sustainability efforts have global impact. While individual actions matter, systemic change is necessary to meet climate goals.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育 2026-07-05 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育2026-07-05托福考情回忆]],
 )
 
 #sample[

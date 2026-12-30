@@ -12,7 +12,7 @@
     / Student B: I worry most about job displacement. Many workers may lose their jobs before they can learn new skills, and the benefits of AI may go mainly to large companies.
   ],
   fidelity: "整理",
-  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 首考复盘]],
+  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟2026-02-01首考复盘]],
 )
 
 #sample[
@@ -31,7 +31,7 @@
     / Andrew: Personalization can be manipulative. Companies may use my data to influence my choices or raise prices, and I often do not know what they know about me.
   ],
   fidelity: "整理",
-  source: [新东方 2026-03-29 考情],
+  source: [新东方2026-03-29考情],
 )
 
 #disc-q(
@@ -43,7 +43,7 @@
 
     / Paul: VR is too expensive for many schools, which could increase educational inequality. Traditional methods are low-cost and still effective.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379655.html")[环球教育 2026-05-16 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379655.html")[环球教育2026-05-16托福考情回忆]],
 )
 
 #disc-q(
@@ -56,7 +56,7 @@
     / Student B: Children may become addicted to screens and have trouble concentrating on books and face-to-face communication. Technology can also expose them to inappropriate content.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379651.html")[环球教育 2026-04-11 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379651.html")[环球教育2026-04-11托福考情回忆]],
 )
 
 #disc-q(
@@ -69,7 +69,7 @@
     / Student B: Social media is designed to keep people scrolling, so it is hard for students to focus. Much of the information on it is unreliable.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379651.html")[环球教育 2026-04-11 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379651.html")[环球教育2026-04-11托福考情回忆]],
 )
 
 #disc-q(
@@ -82,7 +82,7 @@
     / Student B: Social media allows quick communication and instant feedback from teachers. Students can also access a wide range of learning resources.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 考情]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24考情]],
 )
 
 #disc-q(
@@ -94,7 +94,7 @@
 
     / Student B: I think it's more negative than positive. The problem is that false information spreads just as fast as true news. Many people don't verify what they read before sharing it. Also, algorithms show you more of what you already agree with, which makes people more extreme in their views. It's dangerous for democracy.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24托福考情回忆]],
 )
 
 #sample[
@@ -110,7 +110,7 @@
 
     / Kelly: I worry about the psychological effects on people as AI and robots take over work. I doubt humans will really be happy with ever-greater amounts of leisure time. Many of us derive satisfaction from working and doing our jobs well. In fact, never in human history have we been able to spend large parts of our days labor-free.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育 2026-04-29 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育2026-04-29托福考情回忆]],
 )
 
 #disc-q(
@@ -123,5 +123,5 @@
     / Paul: In my opinion, social media has a negative impact on society. It can spread misinformation quickly and contribute to mental health problems like anxiety and depression. People often compare themselves to others on social media, which can lead to feelings of inadequacy.
   ],
   fidelity: "整理",
-  source: [2026-04-11 托福写作真题解析],
+  source: [2026-04-11托福写作真题解析],
 )

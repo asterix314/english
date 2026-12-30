@@ -2,9 +2,7 @@
 
 = #fa-icon("plane", solid: true) 旅行、酒店与餐饮
 
-#lead[
-  这一类的场景包括餐厅反馈、酒店投诉、行程咨询和航班变更。写作时要注意“先肯定、再指出问题、最后给建议或请求”的平衡结构；投诉类邮件要具体说明发生了什么、对你造成了什么影响、你希望对方怎么解决。
-]
+这一类的场景包括餐厅反馈、酒店投诉、行程咨询和航班变更。写作时要注意“先肯定、再指出问题、最后给建议或请求”的平衡结构；投诉类邮件要具体说明发生了什么、对你造成了什么影响、你希望对方怎么解决。
 
 #email-q(
   title: "Restaurant Service Feedback",
@@ -15,7 +13,7 @@
     - Explain the issues you faced with the service and your order.
     - Suggest ways to improve the service for future customers.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育 2026-07-04 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育2026-07-04托福考情回忆]],
 )
 
 #sample[
@@ -40,7 +38,7 @@
     - Explain your concerns about the menu.
     - Suggest ways to improve the menu and the restaurant.
   ],
-  source: [#link("https://mp.weixin.qq.com/s?__biz=MzAwMDMxMTAyNQ==&mid=2649680586&idx=1&sn=ca4c7c5c24d685af1766ecb3555b3365")[2026-09-13 新托福写作考情]],
+  source: [#link("https://mp.weixin.qq.com/s?__biz=MzAwMDMxMTAyNQ==&mid=2649680586&idx=1&sn=ca4c7c5c24d685af1766ecb3555b3365")[2026-09-13新托福写作考情]],
 )
 
 #email-q(
@@ -52,7 +50,7 @@
     - Explain the issues you had with the room and stay.
     - Suggest ways that the hotel could make a guest's stay more peaceful.
   ],
-  source: [#link("https://mp.weixin.qq.com/s?__biz=MzkxODUxMjc0OA==&mid=2247509540&idx=2&sn=a01e4cc55cf8bf6f3b3790cf45787416")[2026-03-14 托福写作真题解析]],
+  source: [#link("https://mp.weixin.qq.com/s?__biz=MzkxODUxMjc0OA==&mid=2247509540&idx=2&sn=a01e4cc55cf8bf6f3b3790cf45787416")[2026-03-14托福写作真题解析]],
 )
 
 #sample[
@@ -78,7 +76,7 @@
     - Request compensation or a solution.
   ],
   fidelity: "整理",
-  source: [2026-03-21 新托福考情汇总],
+  source: [2026-03-21新托福考情汇总],
 )
 
 #email-q(
@@ -91,7 +89,7 @@
     - Ask about the services and facilities available.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育 2026-07-05 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379776.html")[环球教育2026-07-05托福考情回忆]],
 )
 
 #email-q(
@@ -103,7 +101,7 @@
     - Describe what the travel package includes.
     - Invite Alex to join you on the trip.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24托福考情回忆]],
 )
 
 #email-q(
@@ -115,7 +113,7 @@
     - Explain why you think these destinations would be enjoyable.
     - Ask for his opinion on the suggested itinerary and any additional ideas he might have.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -128,7 +126,7 @@
     - Ask for help booking another flight or for another solution.
   ],
   fidelity: "整理",
-  source: [#link("http://hz.yuloo.com/school/lys/news/41029.shtml")[育路 2026-09-05 新托福考情回顾]],
+  source: [#link("http://hz.yuloo.com/school/lys/news/41029.shtml")[育路2026-09-05新托福考情回顾]],
 )
 
 #email-q(
@@ -141,7 +139,7 @@
     - Suggest practical measures to make the resort more environmentally friendly.
   ],
   fidelity: "整理",
-  source: [#link("http://hz.yuloo.com/school/lys/news/41029.shtml")[育路 2026-09-05 新托福考情回顾]],
+  source: [#link("http://hz.yuloo.com/school/lys/news/41029.shtml")[育路2026-09-05新托福考情回顾]],
 )
 
 #email-q(
@@ -153,5 +151,5 @@
     - Ask about available offers for large groups.
     - Request detailed information about how to meet specific travel needs and additional services.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379652.html")[环球教育 2026-04-18 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379652.html")[环球教育2026-04-18托福考情回忆]],
 )

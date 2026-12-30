@@ -12,7 +12,7 @@
     / Claire: I think conformity suppresses individuality. By always trying to fit in with the group, people may avoid expressing their own perspectives. This seems to happen in social media quite often, where posts often just sound like repetitions or echoes of others.
   ],
   fidelity: "整理",
-  source: [2026-03-14 托福写作真题解析],
+  source: [2026-03-14托福写作真题解析],
 )
 
 #sample[
@@ -29,7 +29,7 @@
     / Kelly: In my opinion, broader social and economic events are more significant in shaping history. While individuals can influence events, it is the underlying conditions and trends that drive major changes. These forces affect large groups of people and create the context in which individuals operate.
   ],
   fidelity: "整理",
-  source: [新航道 2026-03-08 考情],
+  source: [新航道2026-03-08考情],
 )
 
 #disc-q(
@@ -42,7 +42,7 @@
     / Student B: A shared culture makes a community stronger because people have common values and can celebrate the same traditions. It creates a sense of belonging.
   ],
   fidelity: "整理",
-  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟 2026-02-01 首考复盘]],
+  source: [#link("https://www.jingsailian.com/liuxue/1628760.html")[国际教育联盟2026-02-01首考复盘]],
 )
 
 #disc-q(
@@ -55,7 +55,7 @@
     / Student B: They should learn from outside cultures because outside ideas and technologies can improve their lives. They can still keep parts of their own culture.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育 2026-04-29 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育2026-04-29托福考情回忆]],
 )
 
 #disc-q(
@@ -67,7 +67,7 @@
 
     / Paul: I think participating in sports is crucial for building character and discipline. I remember the time when I played volleyball in my first year of college, and it significantly helped me develop my social skills.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育 2026-04-29 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379653.html")[环球教育2026-04-29托福考情回忆]],
 )
 
 #disc-q(
@@ -79,7 +79,7 @@
 
     / Andrew: In my opinion, networking and personal connections are more crucial for social mobility. Knowing the right people can open doors to opportunities that education alone might not provide. Therefore, personal connections can lead to job offers, mentorship, and other advantages that help individuals climb the social ladder.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育 2026-06-27 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379774.html")[环球教育2026-06-27托福考情回忆]],
 )
 
 #disc-q(
@@ -92,7 +92,7 @@
     / Student B: International organizations are often ineffective because they lack enforcement power. Countries can ignore their decisions, and slow bureaucracy makes it hard to respond to urgent problems.
   ],
   fidelity: "整理",
-  source: [小站教育 2026-01-21 首考解析],
+  source: [小站教育2026-01-21首考解析],
 )
 
 #disc-q(
@@ -105,7 +105,7 @@
     / Paul: In my opinion, nature has a more significant role. Genetics determine many aspects of our personality, intelligence, and physical abilities. While the environment can influence these traits, our genetic makeup is the primary factor in shaping who we are.
   ],
   fidelity: "整理",
-  source: [#link("https://toefl.zhan.com/rumen121900.html")[小站教育 2026-01-21 新托福全球首考解析]],
+  source: [#link("https://toefl.zhan.com/rumen121900.html")[小站教育2026-01-21新托福全球首考解析]],
 )
 
 #disc-q(
@@ -118,5 +118,5 @@
     / Student B: Social norms can be mostly negative because they pressure people to conform. They can limit creativity and make people afraid to be different.
   ],
   fidelity: "整理",
-  source: [2026-09-23 托福写作考情],
+  source: [2026-09-23托福写作考情],
 )

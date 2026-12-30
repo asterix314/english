@@ -13,7 +13,7 @@
     - Invite Alex to join you for a walk in the park during an upcoming weekend.
     - Suggest to Alex what they should prepare for the trip.
   ],
-  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育 2026-05-24 考情]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379656.html")[环球教育2026-05-24考情]],
 )
 
 #sample[
@@ -40,7 +40,7 @@
     - Explain the goals of the first meeting.
     - Ask if anyone has suggestions for the project or the meeting agenda.
   ],
-  source: [#link("https://m.isixue.com/article/455170/")[爱思学 2026 年 12 月新托福邮件机经 20 篇]],
+  source: [#link("https://m.isixue.com/article/455170/")[爱思学2026年12月新托福邮件机经20篇]],
 )
 
 #email-q(
@@ -53,7 +53,7 @@
     - Propose a meeting to finalize details.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379655.html")[环球教育 2026-05-16 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379655.html")[环球教育2026-05-16托福考情回忆]],
 )
 
 #email-q(
@@ -66,5 +66,5 @@
     - Ask for help with specific tasks.
   ],
   fidelity: "整理",
-  source: [#link("https://beijing.gedu.org/contents/9758/379655.html")[环球教育 2026-05-16 托福考情回忆]],
+  source: [#link("https://beijing.gedu.org/contents/9758/379655.html")[环球教育2026-05-16托福考情回忆]],
 )

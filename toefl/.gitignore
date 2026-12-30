@@ -12,3 +12,4 @@ research/
 **/.typst-check-*/
 *.tmp
 .DS_Store
+*.pdf
