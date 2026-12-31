@@ -66,6 +66,7 @@
 
 *核心指南与样答*
 
+- TOEFL Build a Sentence: A Complete Guide (2026)：#link("https://magoosh.com/toefl/toefl-build-a-sentence/")
 - TOEFL Write an Email: A Complete Guide (2026)：#link("https://magoosh.com/toefl/toefl-write-an-email/")
 - TOEFL Academic Discussion: A Complete Guide (2026)：#link("https://magoosh.com/toefl/toefl-academic-discussion/")
 - TOEFL Write an Email Sample Responses： #link("https://magoosh.com/toefl/toefl-write-an-email-sample-responses/")

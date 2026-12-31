@@ -101,25 +101,6 @@
 ]
 就具体多了，下文也更好展开。可以把补细节当成填空：题目给骨架，你补上真实的人会写的信息，比如“上周五的培训”“晚上7点后不看邮件”“3个新员工”“本周五之前回复”。但不要照抄题目，哪怕细节是编的，也要用自己的话回应三个任务点。
 
-下面是一封约121词的官方邮件范文。题目是：你参加了学校职业中心组织的public speaking workshop，觉得有帮助，但发现有些主题没覆盖；给协调人Ms. Nakamura写邮件，说明最有用的部分、指出缺少的主题、建议未来工作坊。
-
-#sample(title: [范文])[
-  Dear Ms. Nakamura,
-
-  Thank you for organizing last Friday's public speaking workshop. The section on managing nervousness was especially helpful for me. I have always struggled with anxiety before presentations, and the breathing exercises you demonstrated gave me something practical to try.
-
-  One area I wish the workshop had covered is how to handle questions from the audience. In my experience, the question period is often the most stressful part, and I think many students would benefit from strategies for responding when they do not know the answer.
-
-  Would it be possible to offer a follow-up session focused on that topic? I think a shorter, one-hour workshop in April or May would be great timing, since many students have final presentations around then.
-
-  Thank you again for a wonderful event.
-
-  Best regards,\
-  David
-]
-
-三个任务点各占一段，语气礼貌、感激而专业；breathing exercises、April/May、final presentations这些细节是编的，却自然贴合情境，段间用 “One area I wish…” 和 “Would it be possible…” 衔接。
-
 == 按沟通目的组织内容
 
 无论场景怎么变，三个任务点大多沿着“背景或经历 → 问题或需求 → 请求、建议或下一步”这条线走。按写信目的，邮件题能分成五类；先认出是哪一类，再照着对应的思路往下写。
@@ -168,6 +149,111 @@
   - Would it help if we \[alternative\]?
   
   衔接可用That said, I do want to find a solution / However, I also want to be honest about… / Still, I want to work with you on this。
+
+
+== 样题拆解
+
+上面的理论找一道题对照会直观得多。下面这道样题配有三篇分属不同分数档位的示例回答。文中的拼写和语法错误是示例有意保留的。
+
+#email-q(
+  title: "Tournament Funding Request",
+  prompt: [
+    You are the captain of your university's debate team. Your team has been invited to compete in a regional tournament next month, but you need funding from the university to cover travel and accommodation expenses. The deadline to register for the tournament is in two weeks.
+
+    Write an email to Dean Ramirez. In your email, do the following:
+
+    - Describe the tournament and explain why it is important.
+    - Provide a breakdown of the estimated costs.
+    - Request approval before the registration deadline.
+
+    Write as much as you can and in complete sentences.
+  ],
+  fidelity: "模拟",
+)
+
+这是一道典型的“请求帮助或行动”题：收信人是学院院长（Dean），属于权威人物，语气要正式、礼貌，三件事都要交代清楚。
+
+#sample(title: [3 分样文])[
+  Dear Dean Ramirez,
+
+  I want to let you know that our debate team had been invited to be in regional tournament in Boston, the next month. It is really important competetion because many university teams will be there, and we can make good name for our school.
+
+  For the costs, I think we need aound \$2,400. This is for the transporation, hotel, and also a regisration fee. I am not sure of exact amount but I am pretty sure it is close to the number.
+
+  Can you please aprove the funding before March 20th? That is when we need to register. Thank you for your help.
+
+  Best,\
+  Jordan Chen
+]
+
+能拿到 3 分，首先是因为*没有漏点*：比赛、费用、3 月 20 日报名截止都提到了，读者看得懂你在申请经费。问题在于每一处都差一口气：
+
+- *重要性空泛*：只说“很多大学队伍都会来”（many university teams will be there），这只能说明比赛热闹，没说明对你们队或学校有什么好处。“really important” 既笼统，对院长说又偏口语。
+
+- *费用不具体*：题目明确要 breakdown（明细），这里只给了一个总数 \$2,400，把交通、酒店、报名费混成一句，后面还补了一句 “I am not sure of exact amount... but I am pretty sure...”（我拿不准具体数，但差不多接近）。向院长要钱时主动说自己没算准，反而削弱了请求的可信度。
+
+- *语气前后不一，语言错误偏多*：称呼 Dear Dean Ramirez 没问题，正文却用 really important、pretty sure 这类随口说法，落款 Best 也偏简。错误不只是打字手滑：had been invited 时态不对（应为 has been invited），regional tournament 前漏了冠词 a，the next month 多了 the，make good name 不是自然搭配（可说 build our reputation 或 make a name for our school）。competetion、aound、transporation、regisration、aprove 这五个拼写错误，则说明这些邮件高频词本身还没记熟。
+
+因此，这篇3分答案要想往上走，一是把 really important、pretty sure 这类空话和含糊词换成具体信息；二是把 competition、registration、transportation、approve、approximately 这类高频词的拼写练扎实。
+
+
+#sample(title: [4 分样文])[
+  Dear Dean Ramirez,
+
+  I am writing because our debate team has been invited to the Northest Regional Tournament in Boston next month. It is a big opportunity for us. It would be a great exposure for our university.
+
+  The estimated costs are about \$2,400 in total. This includes \$800 for transportation, \$1,200 for hotel room and \$400 for registration and food.
+
+  We need to register by March 20th so I would appreciate it if you could approve the funding before that date. Please let me know if you need any additional information from me. I’m happy to meet in person or talk over the phone.
+
+  Best regards,\
+  Jordan Chen
+]
+
+这一篇一眼看上去就像一封正经邮件了。费用拆成了三项：\$800 交通、\$1,200 住宿、\$400 报名和吃饭；请求明确落在 3 月 20 日前批准经费（approve the funding before that date）；结尾还主动提出可以补充材料、面谈或电话沟通，礼貌且专业。落款 Best regards 也和称呼相称。
+
+对比 3 分，4 分的进步主要不在字数——两篇正文都在 100 词出头——而在于*把该给的数字给出来了，语气也不再露怯*。但它离 5 分仍有距离：
+
++ *重要性仍是口号*：“It is a big opportunity for us. It would be a great exposure for our university.” 连续两个短句，意思重复又空泛，没讲清到底能带来什么价值；另外 exposure 在这里是不可数名词，“a great exposure” 多了一个 a。
+
++ *明细还不够细*：transportation 没说具体是什么交通方式；hotel room 不仅单复数写错（应为 hotel rooms），也没交代几间房、住几晚，读者看不出 \$1,200 是怎么算出来的。
+
++ *小错累积*：第一句 Northest 拼错（应为 Northeast），加上冠词、单复数和 “March 20th so” 之间漏逗号这几处，单看都不影响理解，加起来就显得不够精致。
+
+#sample(title: [5 分样文])[
+  Dear Dean Ramirez,
+
+  I am writing to request funding for the university debate team to compete in the Northeast Regional Debate Tournament, which will be held on April 12th in Boston. This is one of the most competitive events in the region, and particpating would give our team valuable experience while raising the university’s profile among peer institutions.
+
+  We estimate the total costs will be approximately \$2,400, broken down as follows: \$800 for van rental and gas, \$1,200 for two hotel rooms for two nights, and \$400 for the registration fee and meals.
+
+  Since the registration deadline is March 20th, I would greatly appreciate it if you could let us know by then whether funding can be approved. I am happy to meet at your convenence to discuss this further.
+
+  Thank you for your time and consideration.
+
+  Sincerely,\
+  Jordan Chen
+]
+
+5 分和 4 分用的是同一笔总预算（\$2,400），结构也差不多，差别在于每一处都说得更到位：
+
+- *好处说到了点子上*：比赛不只是“重要”，而是“本地区最有竞争力的赛事之一”（one of the most competitive events in the region）；参赛既能给队伍带来实战经验（valuable experience），又能“提升学校在其他同类院校中的声誉”（raising the university’s profile among peer institutions）。院长批经费时关心的正是学校能得到什么，这一句直接答到了他的关切。
+
+- *账目清楚、可核查*：用 “We estimate ... approximately \$2,400, broken down as follows:” 开头，大方说明这是估算，但紧接着给出 \$800 面包车租赁和油费、\$1,200 两间房住两晚、\$400 报名费和餐费——几间房、几晚、包含什么都对得上。
+
+- *请求礼貌又稳当*：用 “I would greatly appreciate it if you could let us know by then whether funding can be approved” 替代直白的问句，把截止日期和“是否批准”都自然包进去，再补一句愿意配合对方时间面谈（at your convenience），正式而不生硬。
+
+- *句式连得起来*：用 which 从句把 4 月 12 日、波士顿放进第一句，用 while 把两层收益串在一句里，读起来连贯，不再是一个个短句往外蹦。
+
+还有一点很能说明评分标准：这篇 5 分样文里照样有两个拼写笔误——particpating（应为 participating）和 convenence（应为 convenience）。官方 5 分档明确允许限时写作中常见的这类小笔误。内容具体、语气得体、句式有变化，远比追求一个字母都不错重要。
+
+把三篇放在一起看，进化路线很清楚：*3 到 4 分*，先把任务点写实、把语气端稳、把高频词拼对；
+*4 到 5 分*，再把空泛的好处换成具体的收益、把粗略的数字拆到能交代来历，并用更连贯的句子串起来。三篇正文篇幅其实相差不大（不含称呼落款，分别约 103、102、134 词），真正拉开分数的是展开的深度、语气的分寸和语言的准确度。
+
+
+#v(2em)
+#align(center)[\* \* \*]
+#v(2em)
 
 
 后续章节为邮件写作真题，按以下类别组织：

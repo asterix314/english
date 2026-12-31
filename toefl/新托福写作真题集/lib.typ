@@ -74,7 +74,7 @@
   radius: 3pt,
   stroke: (left: 2.4pt + accent, rest: 0.5pt + rule),
   inset: (x: 10pt, y: 8pt),
-  breakable: false,
+//  breakable: false,
   body,
 )
 
@@ -142,12 +142,10 @@
   source: none,
   icon: "envelope",
 ) = {
-  block(breakable: false, width: 100%, below: 1.35em, {
-    q-header(title: title, fidelity: fidelity, icon: icon, source: source)
-    prompt-box(accent: if icon == "comments" { blue } else { navy }, {
-      set text(font: en-font, size: 0.86em, lang: "en")
-      prompt
-    })
+  q-header(title: title, fidelity: fidelity, icon: icon, source: source)
+  prompt-box(accent: if icon == "comments" { blue } else { navy }, {
+    set text(font: en-font, size: 0.86em, lang: "en")
+    prompt
   })
 }
 
@@ -158,15 +156,13 @@
   source: none,
   icon: "comments",
 ) = {
-  block(breakable: false, width: 100%, below: 1.35em, {
     q-header(title: title, fidelity: fidelity, icon: icon, source: source)
     prompt-box(accent: if icon == "comments" { blue } else { navy }, {
       set text(font: en-font, size: 0.86em, lang: "en")
       set terms(separator: [: ])
       prompt
     })
-  })
-}
+  }
 
 // ---------------------------------------------------------------------------
 // 造句题（Build a Sentence）
